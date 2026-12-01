@@ -188,9 +188,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000036",
-      "completion": "0.0000005",
-      "input_cache_read": "0.00000001"
+      "prompt": "0.00000002",
+      "completion": "0.0000002",
+      "input_cache_read": "0.000000001"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -206,7 +206,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 384000,
       "is_moderated": false
     },
     "reasoning": {
@@ -297,6 +297,52 @@
     }
   },
   {
+    "id": "~google/gemini-carbon-latest",
+    "name": "Google: Gemini Carbon Latest",
+    "description": "This model always redirects to the latest model in the Gemini Carbon family.",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.00001",
+      "image": "0.000002",
+      "audio": "0.000002",
+      "input_audio_cache": "0.0000001",
+      "web_search": "0.014",
+      "internal_reasoning": "0.00001",
+      "input_cache_read": "0.0000001",
+      "input_cache_write": "0.0000001875"
+    },
+    "architecture": {
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Router",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium"
+    }
+  },
+  {
     "id": "~google/gemini-flash-latest",
     "name": "Google: Gemini Flash Latest",
     "description": "This model always redirects to the latest model in the Gemini Flash family.",
@@ -330,6 +376,100 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium"
+    }
+  },
+  {
+    "id": "~google/gemini-hydrogen-latest",
+    "name": "Google: Gemini Hydrogen Latest",
+    "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.0000015",
+      "completion": "0.0000075",
+      "image": "0.0000015",
+      "audio": "0.0000015",
+      "input_audio_cache": "0.000000075",
+      "web_search": "0.014",
+      "internal_reasoning": "0.0000075",
+      "input_cache_read": "0.000000075",
+      "input_cache_write": "0.0000000833333333333333"
+    },
+    "architecture": {
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Router",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium"
+    }
+  },
+  {
+    "id": "~google/gemini-neon-latest",
+    "name": "Google: Gemini Neon Latest",
+    "description": "This model always redirects to the latest model in the Gemini Neon family.",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.000003",
+      "completion": "0.000015",
+      "image": "0.000003",
+      "audio": "0.000003",
+      "input_audio_cache": "0.00000015",
+      "web_search": "0.014",
+      "internal_reasoning": "0.000015",
+      "input_cache_read": "0.00000015",
+      "input_cache_write": "0.0000000833333333333333"
+    },
+    "architecture": {
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Router",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "reasoning": {
@@ -398,6 +538,46 @@
       "prompt": "0.0000001453",
       "completion": "0.0000122894",
       "input_cache_read": "0.00000014"
+    },
+    "architecture": {
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Router",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
+    "id": "~moonshotai/kimi-pro-latest",
+    "name": "MoonshotAI: Kimi Pro Latest",
+    "description": "This model always redirects to the latest model in the Kimi Pro family.",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.0000002403",
+      "completion": "0.0000081523",
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -2258,51 +2438,6 @@
     }
   },
   {
-    "id": "anthropic/claude-sonnet-4.5:batch",
-    "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-    "description": "Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflows. It delivers state-of-the-art performance on coding benchmarks such as SWE-bench Verified, with...",
-    "context_length": 1000000,
-    "pricing": {
-      "prompt": "0.0000015",
-      "completion": "0.0000075",
-      "web_search": "0.01",
-      "input_cache_read": "0.00000015",
-      "input_cache_write": "0.000001875",
-      "input_cache_write_1h": "0.000003",
-      "overrides": [
-        {
-          "min_prompt_tokens": 200000,
-          "prompt": "0.000003",
-          "completion": "0.00001125",
-          "input_cache_read": "0.0000003",
-          "input_cache_write": "0.00000375",
-          "input_cache_write_1h": "0.000006"
-        }
-      ]
-    },
-    "architecture": {
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Claude",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 1000000,
-      "max_completion_tokens": 64000,
-      "is_moderated": true
-    },
-    "reasoning": {
-      "mandatory": false
-    }
-  },
-  {
     "id": "anthropic/claude-sonnet-4.6",
     "name": "Anthropic: Claude Sonnet 4.6",
     "description": "Sonnet 4.6 is Anthropic's most capable Sonnet-class model yet, with frontier performance across coding, agents, and professional work. It excels at iterative development, complex codebase navigation, end-to-end project management with...",
@@ -3309,7 +3444,7 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.000000888188",
-      "completion": "0.0000015069",
+      "completion": "0.0000015082",
       "input_cache_read": "0.0000002"
     },
     "architecture": {
@@ -3344,9 +3479,9 @@
     "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000000999",
-      "completion": "0.000005",
-      "input_cache_read": "0.0000000999"
+      "prompt": "0.000000111",
+      "completion": "0.0000043",
+      "input_cache_read": "0.000000097"
     },
     "architecture": {
       "modality": "text->text",
@@ -3361,7 +3496,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -3420,90 +3555,9 @@
     "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006",
-      "overrides": [
-        {
-          "utc_days": [
-            "saturday",
-            "sunday"
-          ],
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 0,
-          "utc_end": 100,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 100,
-          "utc_end": 400,
-          "prompt": "0.0000003",
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 400,
-          "utc_end": 600,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 600,
-          "utc_end": 1000,
-          "prompt": "0.0000003",
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 1000,
-          "utc_end": 0,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        }
-      ]
+      "prompt": "0.00000002",
+      "completion": "0.0000002",
+      "input_cache_read": "0.000000001"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -3519,7 +3573,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 384000,
       "is_moderated": false
     },
     "reasoning": {
@@ -5520,7 +5574,8 @@
     "context_length": 131072,
     "pricing": {
       "prompt": "0.00000008",
-      "completion": "0.00000016"
+      "completion": "0.00000045",
+      "input_cache_read": "0.00000004"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -5536,7 +5591,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 117964,
       "is_moderated": false
     }
   },
@@ -5574,9 +5629,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000009",
-      "completion": "0.0000003",
-      "input_cache_read": "0.00000005"
+      "prompt": "0.0000000765",
+      "completion": "0.000000255",
+      "input_cache_read": "0.0000000425"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -5882,37 +5937,6 @@
     }
   },
   {
-    "id": "inclusionai/ling-3.0-tiny",
-    "name": "inclusionAI: Ling 3.0 Tiny",
-    "description": "Ling 3.0 Tiny is a mixture-of-experts model from InclusionAI, with 1.3B active parameters out of 7.9B total. It is designed for responsive agents, instruction following, and multi-turn conversations, with switchable...",
-    "context_length": 262144,
-    "pricing": {
-      "prompt": "0.000000015",
-      "completion": "0.000000045",
-      "input_cache_read": "0.000000003"
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 250000,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "default_enabled": true
-    }
-  },
-  {
     "id": "inclusionai/ling-3.1-flash",
     "name": "inclusionAI: Ling 3.1 Flash",
     "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
@@ -5936,6 +5960,38 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 262144,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true
+    }
+  },
+  {
+    "id": "inclusionai/ling-3.2-air",
+    "name": "inclusionAI: Ling 3.2 Air",
+    "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.0000005",
+      "completion": "0.000001",
+      "input_cache_read": "0.00000005"
+    },
+    "architecture": {
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 262144,
+      "max_completion_tokens": 32768,
       "is_moderated": false
     },
     "reasoning": {
@@ -7731,68 +7787,6 @@
     }
   },
   {
-    "id": "moondream/moondream3-preview",
-    "name": "Moondream: Moondream 3 Preview",
-    "description": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and visual reasoning over images, with...",
-    "context_length": 32000,
-    "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000025"
-    },
-    "architecture": {
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 32000,
-      "max_completion_tokens": 4096,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "default_enabled": false
-    }
-  },
-  {
-    "id": "moondream/moondream3.1-9b-a2b",
-    "name": "Moondream: Moondream 3.1",
-    "description": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and...",
-    "context_length": 32000,
-    "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000025"
-    },
-    "architecture": {
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 32000,
-      "max_completion_tokens": 4096,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "default_enabled": false
-    }
-  },
-  {
     "id": "moonshotai/kimi-k2-0905",
     "name": "MoonshotAI: Kimi K2 0905",
     "description": "Kimi K2 0905 is the September update of [Kimi K2 0711](moonshotai/kimi-k2). It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32...",
@@ -7887,9 +7881,9 @@
     "description": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000006",
-      "completion": "0.000003",
-      "input_cache_read": "0.00000012"
+      "prompt": "0.00000063",
+      "completion": "0.0000035",
+      "input_cache_read": "0.00000015"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -8208,116 +8202,6 @@
     }
   },
   {
-    "id": "nex-agi/nex-n2.5-mini",
-    "name": "Nex AGI: Nex-N2.5-Mini",
-    "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
-    "context_length": 262144,
-    "pricing": {
-      "prompt": "0.000000025",
-      "completion": "0.0000001",
-      "input_cache_read": "0.0000000025"
-    },
-    "architecture": {
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Qwen3",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "supported_efforts": [
-        "high",
-        "medium",
-        "none"
-      ],
-      "default_effort": "high"
-    }
-  },
-  {
-    "id": "nex-agi/nex-n2.5-pro",
-    "name": "Nex AGI: Nex-N2.5-Pro",
-    "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
-    "context_length": 262144,
-    "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.00000025",
-      "input_cache_read": "0.000000015"
-    },
-    "architecture": {
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Qwen3",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "supported_efforts": [
-        "high",
-        "medium",
-        "none"
-      ],
-      "default_effort": "high"
-    }
-  },
-  {
-    "id": "nex-agi/nex-n2.6",
-    "name": "Nex AGI: Nex-N2.6",
-    "description": "Nex-N2.6 is an agentic model from Nex AGI, built on [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash-BF16) with about 321B parameters. It is suited for computer use, coding, and long-horizon tasks that involve tools. Compared with...",
-    "context_length": 262144,
-    "pricing": {
-      "prompt": "0.00000012",
-      "completion": "0.0000004",
-      "input_cache_read": "0.000000024"
-    },
-    "architecture": {
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": true,
-      "supported_efforts": [
-        "high",
-        "medium"
-      ],
-      "default_effort": "high"
-    }
-  },
-  {
     "id": "nousresearch/hermes-4-405b",
     "name": "Nous: Hermes 4 405B",
     "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with...",
@@ -8589,7 +8473,7 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.00000015",
-      "completion": "0.00000045",
+      "completion": "0.00000047",
       "input_cache_read": "0.00000002"
     },
     "architecture": {
@@ -8607,7 +8491,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -11714,7 +11598,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": false,
@@ -14344,9 +14228,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000008",
-      "completion": "0.000000117",
-      "input_cache_read": "0.000000072"
+      "prompt": "0.000000085",
+      "completion": "0.000000125",
+      "input_cache_read": "0.0000000765"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15203,9 +15087,9 @@
     "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000003",
+      "prompt": "0.00000025",
       "completion": "0.000001",
-      "input_cache_read": "0.00000004"
+      "input_cache_read": "0.00000005"
     },
     "architecture": {
       "modality": "text->text",
@@ -15220,7 +15104,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 131072,
       "is_moderated": false
     },
     "reasoning": {
@@ -15699,9 +15583,9 @@
     }
   },
   {
-    "id": "stepfun/step-5-preview",
-    "name": "StepFun: Step 5 Preview",
-    "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
+    "id": "stepfun/step-5",
+    "name": "StepFun: Step 5",
+    "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
     "context_length": 1000000,
     "pricing": {
       "prompt": "0.000001",
@@ -15724,6 +15608,46 @@
     "top_provider": {
       "context_length": 1000000,
       "max_completion_tokens": 64000,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
+    "id": "stepfun/step-5-preview",
+    "name": "StepFun: Step 5 Preview",
+    "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.000001",
+      "completion": "0.0000027",
+      "input_cache_read": "0.0000001"
+    },
+    "architecture": {
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 262144,
+      "max_completion_tokens": 32768,
       "is_moderated": false
     },
     "reasoning": {
@@ -15911,9 +15835,9 @@
     "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000035",
-      "completion": "0.0000001405",
-      "input_cache_read": "0.0000000015"
+      "prompt": "0.00000007",
+      "completion": "0.000000281",
+      "input_cache_read": "0.000000003"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -17433,45 +17357,8 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.000000007",
-      "completion": "0.0000068",
+      "completion": "0.0000058",
       "input_cache_read": "0.000000006"
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "default_enabled": true,
-      "supported_efforts": [
-        "xhigh",
-        "high",
-        "none"
-      ],
-      "default_effort": "high"
-    }
-  },
-  {
-    "id": "z-ai/glm-5.2:batch",
-    "name": "Z.ai: GLM 5.2 (batch)",
-    "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-    "context_length": 1048576,
-    "pricing": {
-      "prompt": "0.000000322",
-      "completion": "0.000000989",
-      "input_cache_read": "0.000000109"
     },
     "architecture": {
       "modality": "text->text",
@@ -17543,9 +17430,9 @@
     "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000105",
-      "completion": "0.00000034",
-      "input_cache_read": "0.00000002"
+      "prompt": "0.0000000356",
+      "completion": "0.0000000815",
+      "input_cache_read": "0.00000003"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -17563,7 +17450,7 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 131072,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
