@@ -1,114 +1,282 @@
 /* ========================================
-   Starlight Theme Override — OpenDex
-   Matcha o design system do site principal
+   OpenDex Docs - Starlight Theme
+   Clean, modern docs look aligned with OpenDex brand
    ======================================== */
 
-/* Dark theme (padrão) — baseado no globals.css do OpenDex */
-:root {
-  /* Accent — primary indigo do site */
-  --sl-color-accent: hsl(271, 76%, 53%);
-  --sl-color-accent-high: hsl(271, 76%, 60%);
-  --sl-color-accent-low: hsl(271, 76%, 20%);
+/* Dark mode (default) */
+:root,
+::backdrop {
+  /* Accent (purple brand) */
+  --sl-color-accent-low: #2a1245;
+  --sl-color-accent: #a855f7;
+  --sl-color-accent-high: #e9d5ff;
 
-  /* Gray scale — alinhada com o theme dark do site */
-  --sl-color-gray-1: hsl(240, 10%, 97%);
-  --sl-color-gray-2: hsl(240, 8%, 88%);
-  --sl-color-gray-3: hsl(240, 6%, 70%);
-  --sl-color-gray-4: hsl(240, 5%, 45%);
-  --sl-color-gray-5: hsl(240, 4%, 22%);
-  --sl-color-gray-6: hsl(240, 4%, 14%);
+  /* Grays */
+  --sl-color-white: #f5f5f7;
+  --sl-color-gray-1: #ececf1;
+  --sl-color-gray-2: #c4c4cc;
+  --sl-color-gray-3: #8e8e9a;
+  --sl-color-gray-4: #585861;
+  --sl-color-gray-5: #2a2a30;
+  --sl-color-gray-6: #18181c;
+  --sl-color-black: #111114;
 
-  /* Backgrounds — match com bg-background e bg-card */
-  --sl-color-bg: hsl(240, 10%, 3.9%);
-  --sl-color-bg-nav: hsl(240, 10%, 5.9%);
-  --sl-color-bg-sidebar: hsl(240, 10%, 5.9%);
-  --sl-color-bg-inline-code: hsl(240, 4%, 14%);
-  --sl-color-bg-hover: hsl(240, 4%, 16%);
+  /* Surfaces */
+  --sl-color-bg: #111114;
+  --sl-color-bg-nav: #16161a;
+  --sl-color-bg-sidebar: #141417;
+  --sl-color-bg-inline-code: #1f1f25;
+  --sl-color-hairline-light: #2a2a30;
+  --sl-color-hairline: #232328;
+  --sl-color-hairline-shade: #1a1a1f;
 
-  /* Text colors */
-  --sl-color-text: hsl(0, 0%, 98%);
-  --sl-color-text-accent: hsl(271, 76%, 53%);
-  --sl-color-muted: hsl(240, 5%, 65%);
-  --sl-color-white: hsl(0, 0%, 100%);
+  --sl-color-text: #ececf1;
+  --sl-color-text-accent: #c084fc;
 
-  /* Borders */
-  --sl-color-border: hsl(240, 4%, 16%);
-
-  /* Highlight */
-  --sl-color-hairline: hsl(240, 4%, 14%);
-  --sl-color-hairline-shade: hsl(240, 4%, 18%);
-
-  /* Code blocks — bg mais escuro como o site principal */
-  --sl-color-bg-code: hsl(240, 10%, 3.9%);
-
-  /* Line heights e fontes consistentes */
-  --sl-text-body: 0.875rem;
-  --sl-text-sm: 0.8125rem;
-  --sl-text-xs: 0.75rem;
-  --sl-text-code: 0.8125rem;
+  /* Typography */
+  --sl-font: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --sl-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --sl-text-body: 1rem;
+  --sl-line-height: 1.75;
+  --sl-content-width: 50rem;
 }
 
-/* Sidebar styling */
-.sidebar-content a[aria-current="page"] {
-  background: hsl(271, 76%, 53% / 0.1) !important;
-  border-right: 2px solid hsl(271, 76%, 53%) !important;
-  color: hsl(271, 76%, 53%) !important;
-  font-weight: 600 !important;
+/* Light mode */
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+  --sl-color-accent-low: #f3e8ff;
+  --sl-color-accent: #9333ea;
+  --sl-color-accent-high: #3b0764;
+
+  --sl-color-white: #18181b;
+  --sl-color-gray-1: #27272a;
+  --sl-color-gray-2: #3f3f46;
+  --sl-color-gray-3: #71717a;
+  --sl-color-gray-4: #a1a1aa;
+  --sl-color-gray-5: #e4e4e7;
+  --sl-color-gray-6: #f4f4f5;
+  --sl-color-gray-7: #fafafa;
+  --sl-color-black: #ffffff;
+
+  --sl-color-bg: #ffffff;
+  --sl-color-bg-nav: #fafafa;
+  --sl-color-bg-sidebar: #fafafa;
+  --sl-color-bg-inline-code: #f4f4f5;
+  --sl-color-hairline-light: #e4e4e7;
+  --sl-color-hairline: #e4e4e7;
+  --sl-color-hairline-shade: #f4f4f5;
+
+  --sl-color-text: #27272a;
+  --sl-color-text-accent: #7c3aed;
 }
 
-/* Card styling no conteúdo das docs */
-.starlight-card {
-  background: hsl(240, 10%, 5.9%) !important;
-  border: 1px solid hsl(240, 4%, 16%) !important;
+/* ---------- Global polish ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------- Header ---------- */
+header.header {
+  backdrop-filter: saturate(140%) blur(10px);
+  -webkit-backdrop-filter: saturate(140%) blur(10px);
+  border-bottom: 1px solid var(--sl-color-hairline);
+}
+
+[data-theme='dark'] header.header {
+  background-color: rgba(17, 17, 20, 0.85);
+}
+[data-theme='light'] header.header {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Site title / logo */
+.site-title {
+  font-weight: 700 !important;
+  letter-spacing: -0.01em;
+  gap: 0.6rem !important;
+  color: var(--sl-color-white) !important;
+}
+.site-title img {
+  height: 1.75rem;
+  width: 1.75rem;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar-pane {
+  border-inline-end: 1px solid var(--sl-color-hairline);
+}
+
+nav.sidebar-content a {
+  border-radius: 0.5rem;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+nav.sidebar-content a:hover {
+  background-color: var(--sl-color-gray-6);
+  color: var(--sl-color-white);
+}
+
+nav.sidebar-content a[aria-current='page'],
+nav.sidebar-content a[aria-current='page']:hover {
+  background-color: var(--sl-color-accent-low);
+  color: var(--sl-color-text-accent);
+  font-weight: 600;
+}
+
+.sidebar-content .top-level > li + li {
+  margin-top: 0.25rem;
+}
+
+.sidebar-content summary {
+  font-weight: 600;
+  color: var(--sl-color-white);
+}
+
+/* ---------- Main content ---------- */
+.content-panel + .content-panel {
+  border-top: 1px solid var(--sl-color-hairline);
+}
+
+.sl-markdown-content h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.sl-markdown-content h2 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-top: 2.2em;
+  padding-bottom: 0.4em;
+  border-bottom: 1px solid var(--sl-color-hairline);
+}
+
+.sl-markdown-content h3 {
+  font-weight: 650;
+  margin-top: 1.8em;
+}
+
+.sl-markdown-content p,
+.sl-markdown-content li {
+  color: var(--sl-color-gray-2);
+}
+[data-theme='light'] .sl-markdown-content p,
+[data-theme='light'] .sl-markdown-content li {
+  color: var(--sl-color-gray-2);
+}
+
+.sl-markdown-content a:not(.sl-link-button) {
+  color: var(--sl-color-text-accent);
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, var(--sl-color-text-accent) 35%, transparent);
+  transition: text-decoration-color 0.15s ease;
+}
+.sl-markdown-content a:not(.sl-link-button):hover {
+  text-decoration-color: var(--sl-color-text-accent);
+}
+
+/* ---------- Code ---------- */
+.sl-markdown-content :not(pre) > code {
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: 0.35rem;
+  padding: 0.15em 0.4em;
+  font-size: 0.875em;
+}
+
+.expressive-code .frame {
   border-radius: 0.75rem !important;
-  padding: 1rem !important;
+  border: 1px solid var(--sl-color-hairline) !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
 }
 
-/* Botões */
-.sl-button {
-  border-radius: 0.5rem !important;
-  font-size: 0.875rem !important;
+/* ---------- Tables ---------- */
+.sl-markdown-content table {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  font-size: 0.925rem;
+}
+.sl-markdown-content th {
+  background: var(--sl-color-bg-nav);
+  color: var(--sl-color-white);
+  font-weight: 600;
+  text-align: left;
+}
+.sl-markdown-content th,
+.sl-markdown-content td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--sl-color-hairline);
+}
+.sl-markdown-content tr:last-child td {
+  border-bottom: none;
+}
+.sl-markdown-content tr:hover td {
+  background: color-mix(in srgb, var(--sl-color-accent) 4%, transparent);
 }
 
-/* Header da navegação */
-.page-frame-header {
-  background: hsl(240, 10%, 5.9%) !important;
-  border-bottom: 1px solid hsl(240, 4%, 16%) !important;
+/* ---------- Blockquotes / Asides ---------- */
+.starlight-aside {
+  border-radius: 0.75rem;
+  border-inline-start-width: 3px;
 }
 
-/* Links no conteúdo */
-.content a {
-  color: hsl(271, 76%, 60%) !important;
-  text-decoration: none !important;
+/* ---------- Pagination ---------- */
+.pagination-links a {
+  border-radius: 0.75rem;
+  border: 1px solid var(--sl-color-hairline);
+  box-shadow: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.pagination-links a:hover {
+  border-color: var(--sl-color-accent);
+  background: color-mix(in srgb, var(--sl-color-accent) 6%, transparent);
+}
+
+/* ---------- TOC ---------- */
+starlight-toc a {
   transition: color 0.15s ease;
 }
-
-.content a:hover {
-  color: hsl(271, 76%, 70%) !important;
-  text-decoration: underline !important;
+starlight-toc a[aria-current='true'] {
+  color: var(--sl-color-text-accent);
+  font-weight: 600;
 }
 
-/* Tabela de conteúdos lateral */
-.table-of-content {
-  border-left: 1px solid hsl(240, 4%, 16%) !important;
+/* ---------- Search ---------- */
+site-search button {
+  border-radius: 0.6rem !important;
 }
 
-/* Input de busca (Pagefind) */
-.pagefind-ui__search-input {
-  border-radius: 0.5rem !important;
-  background: hsl(240, 4%, 14%) !important;
-  border: 1px solid hsl(240, 4%, 16%) !important;
-  color: hsl(0, 0%, 98%) !important;
-  font-size: 0.875rem !important;
+/* ---------- Misc ---------- */
+.sl-banner {
+  border-radius: 0;
 }
 
-/* Expressive Code — code blocks */
-.frame {
-  border-radius: 0.5rem !important;
-  border: 1px solid hsl(240, 4%, 16%) !important;
+.card {
+  border-radius: 0.75rem;
+  border: 1px solid var(--sl-color-hairline);
 }
 
-/* Tab buttons do Expressive Code */
-.tab {
-  font-size: 0.75rem !important;
+/* Mobile TOC / nav tweaks */
+mobile-starlight-toc nav {
+  border-radius: 0.5rem;
 }
+
+/* Scrollbar (webkit) */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--sl-color-gray-5);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--sl-color-gray-4); background-clip: content-box; }

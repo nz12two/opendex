@@ -12,9 +12,9 @@ export default defineConfig({
   integrations: [
     react(),
     starlight({
-      title: 'OpenDex',
+      title: 'OpenDex Docs',
       description: 'Documentação do ecossistema OpenCode',
-      favicon: '/favicon.ico',
+      favicon: '/favicon.svg',
       social: [
         { label: 'GitHub', href: 'https://github.com/nz12two/opendex', icon: 'github' },
       ],
@@ -36,11 +36,8 @@ export default defineConfig({
         },
         { label: 'FAQ', slug: 'docs/faq' },
       ],
-      components: {
-        Header: './src/overrides/Header.astro',
-        Footer: './src/overrides/Footer.astro',
-      },
       customCss: [
+        './src/styles/starlight-tailwind-bridge.css',
         './src/styles/starlight-theme.css',
       ],
     }),
