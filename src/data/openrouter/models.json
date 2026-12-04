@@ -266,9 +266,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000002475",
+      "prompt": "0.0000002978",
       "completion": "0.0000044",
-      "input_cache_read": "0.00000025"
+      "input_cache_read": "0.0000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -656,7 +656,6 @@
     "pricing": {
       "prompt": "0.000008",
       "completion": "0.00004",
-      "web_search": "0.01",
       "input_cache_read": "0.0000004",
       "input_cache_write": "0.00001",
       "overrides": [
@@ -708,7 +707,6 @@
     "pricing": {
       "prompt": "0.0000001",
       "completion": "0.0000005",
-      "web_search": "0.01",
       "input_cache_read": "0.00000001",
       "input_cache_write": "0.000000125",
       "overrides": [
@@ -761,7 +759,6 @@
     "pricing": {
       "prompt": "0.00000075",
       "completion": "0.0000045",
-      "web_search": "0.01",
       "input_cache_read": "0.000000075"
     },
     "architecture": {
@@ -803,7 +800,6 @@
     "pricing": {
       "prompt": "0.000002",
       "completion": "0.00001",
-      "web_search": "0.01",
       "input_cache_read": "0.0000001",
       "input_cache_write": "0.0000025",
       "overrides": [
@@ -855,7 +851,6 @@
     "pricing": {
       "prompt": "0.000001",
       "completion": "0.000005",
-      "web_search": "0.01",
       "input_cache_read": "0.00000005",
       "input_cache_write": "0.00000125",
       "overrides": [
@@ -964,7 +959,6 @@
     "pricing": {
       "prompt": "0.000002",
       "completion": "0.000006",
-      "web_search": "0.01",
       "input_cache_read": "0.0000005",
       "input_cache_write": "0",
       "overrides": [
@@ -1093,7 +1087,7 @@
     "pricing": {
       "prompt": "0.0000012",
       "completion": "0.000004",
-      "input_cache_read": "0.0000001"
+      "input_cache_read": "0.00000022"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -1320,7 +1314,6 @@
     "pricing": {
       "prompt": "0.000001",
       "completion": "0.000003",
-      "web_search": "0.01",
       "input_cache_read": "0.00000003"
     },
     "architecture": {
@@ -2296,7 +2289,7 @@
     "top_provider": {
       "context_length": 1000000,
       "max_completion_tokens": 128000,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": false,
@@ -3470,9 +3463,9 @@
     "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000013",
-      "completion": "0.00000023",
-      "input_cache_read": "0.000000125"
+      "prompt": "0.0000000458",
+      "completion": "0.00000027",
+      "input_cache_read": "0.000000035"
     },
     "architecture": {
       "modality": "text->text",
@@ -3585,8 +3578,8 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000888188",
-      "completion": "0.0000015082",
+      "prompt": "0.00000089",
+      "completion": "0.0000015069",
       "input_cache_read": "0.0000002"
     },
     "architecture": {
@@ -3621,9 +3614,9 @@
     "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000002475",
+      "prompt": "0.0000002978",
       "completion": "0.0000044",
-      "input_cache_read": "0.00000025"
+      "input_cache_read": "0.0000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -3658,7 +3651,7 @@
     "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000051",
+      "prompt": "0.0000000505",
       "completion": "0.00000048",
       "input_cache_read": "0.000000018"
     },
@@ -6032,9 +6025,9 @@
     "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.000000225",
-      "input_cache_read": "0.000000015"
+      "prompt": "0.0000003",
+      "completion": "0.0000009",
+      "input_cache_read": "0.00000006"
     },
     "architecture": {
       "modality": "text->text",
@@ -6517,7 +6510,6 @@
     "pricing": {
       "prompt": "0.0000001",
       "completion": "0.0000005",
-      "web_search": "0.01",
       "input_cache_read": "0.000000004"
     },
     "architecture": {
@@ -6559,9 +6551,9 @@
     "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000025",
-      "completion": "0.0000011",
-      "input_cache_read": "0.00000003"
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.00000004"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6577,7 +6569,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     },
     "reasoning": {
@@ -6763,7 +6755,6 @@
     "pricing": {
       "prompt": "0.00000125",
       "completion": "0.00000425",
-      "web_search": "0.01",
       "input_cache_read": "0.00000015"
     },
     "architecture": {
@@ -6890,7 +6881,6 @@
     "pricing": {
       "prompt": "0.000004",
       "completion": "0.00002",
-      "web_search": "0.01",
       "input_cache_read": "0.0000002"
     },
     "architecture": {
@@ -7116,6 +7106,46 @@
     },
     "top_provider": {
       "context_length": 1048576,
+      "max_completion_tokens": 524288,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
+    "id": "minimax/minimax-m4",
+    "name": "MiniMax: MiniMax M4",
+    "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+    "context_length": 1000000,
+    "pricing": {
+      "prompt": "0.0000008",
+      "completion": "0.0000031",
+      "input_cache_read": "0.00000005"
+    },
+    "architecture": {
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1000000,
       "max_completion_tokens": 524288,
       "is_moderated": false
     },
@@ -8443,11 +8473,11 @@
     "id": "nvidia/nemotron-3.5-lightning",
     "name": "NVIDIA: Nemotron 3.5 Lightning",
     "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
-    "context_length": 1048576,
+    "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000005",
+      "prompt": "0.00000006",
       "completion": "0.00000016",
-      "input_cache_read": "0.00000001"
+      "input_cache_read": "0.00000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -8461,8 +8491,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "context_length": 262144,
+      "max_completion_tokens": 32768,
       "is_moderated": false
     },
     "reasoning": {
@@ -8763,7 +8793,6 @@
     "pricing": {
       "prompt": "0.0000001",
       "completion": "0.0000004",
-      "web_search": "0.01",
       "input_cache_read": "0.00000003"
     },
     "architecture": {
@@ -8996,7 +9025,6 @@
     "pricing": {
       "prompt": "0.000000075",
       "completion": "0.0000003",
-      "web_search": "0.01",
       "input_cache_read": "0.0000000375"
     },
     "architecture": {
@@ -9026,7 +9054,6 @@
     "pricing": {
       "prompt": "0.00000125",
       "completion": "0.000005",
-      "web_search": "0.01",
       "input_cache_read": "0.000000625"
     },
     "architecture": {
@@ -9444,7 +9471,6 @@
     "pricing": {
       "prompt": "0.00000125",
       "completion": "0.00001",
-      "web_search": "0.01",
       "input_cache_read": "0.00000013"
     },
     "architecture": {
@@ -9482,7 +9508,6 @@
     "pricing": {
       "prompt": "0.00000125",
       "completion": "0.00001",
-      "web_search": "0.01",
       "input_cache_read": "0.000000125"
     },
     "architecture": {
@@ -9521,7 +9546,6 @@
     "pricing": {
       "prompt": "0.00000025",
       "completion": "0.000002",
-      "web_search": "0.01",
       "input_cache_read": "0.00000003"
     },
     "architecture": {
@@ -9641,7 +9665,6 @@
     "pricing": {
       "prompt": "0.00000175",
       "completion": "0.000014",
-      "web_search": "0.01",
       "input_cache_read": "0.000000175"
     },
     "architecture": {
@@ -9671,7 +9694,6 @@
     "pricing": {
       "prompt": "0.00000175",
       "completion": "0.000014",
-      "web_search": "0.01",
       "input_cache_read": "0.000000175"
     },
     "architecture": {
@@ -14962,9 +14984,9 @@
     "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000025",
+      "prompt": "0.0000003",
       "completion": "0.000001",
-      "input_cache_read": "0.00000005"
+      "input_cache_read": "0.00000004"
     },
     "architecture": {
       "modality": "text->text",
@@ -14979,7 +15001,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -15110,11 +15132,11 @@
     "id": "ricursiveai/ripple-65b-preview",
     "name": "Ricursive: Ripple 65B Preview",
     "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
-    "context_length": 1048576,
+    "context_length": 131072,
     "pricing": {
-      "prompt": "0.0000001",
-      "completion": "0.0000003",
-      "input_cache_read": "0.000000025"
+      "prompt": "0.0000002",
+      "completion": "0.0000006",
+      "input_cache_read": "0.00000002"
     },
     "architecture": {
       "modality": "text->text",
@@ -15128,8 +15150,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 131072,
+      "context_length": 131072,
+      "max_completion_tokens": 117964,
       "is_moderated": false
     },
     "reasoning": {
@@ -15278,10 +15300,10 @@
     "description": "Sakana Namazu is a Japanese-specialized reasoning model from Sakana AI, based on Kimi K2.6 with additional training for Japanese language and business contexts. It is suited for Japanese instruction following,...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000095",
-      "completion": "0.000004",
+      "prompt": "0.0000019",
+      "completion": "0.000006",
       "web_search": "0.007",
-      "input_cache_read": "0.00000015"
+      "input_cache_read": "0.0000003"
     },
     "architecture": {
       "modality": "text+image+file->text",
@@ -15461,7 +15483,7 @@
     "id": "stepfun/step-5",
     "name": "StepFun: Step 5",
     "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
-    "context_length": 1000000,
+    "context_length": 1048576,
     "pricing": {
       "prompt": "0.000001",
       "completion": "0.0000027",
@@ -15481,8 +15503,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1000000,
-      "max_completion_tokens": 64000,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -16036,36 +16058,6 @@
         "none"
       ],
       "default_effort": "high"
-    }
-  },
-  {
-    "id": "tngtech/deepseek-r1t2-chimera",
-    "name": "TNG: DeepSeek R1T2 Chimera",
-    "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The...",
-    "context_length": 131072,
-    "pricing": {
-      "prompt": "0.000001",
-      "completion": "0.000002625",
-      "input_cache_read": "0.00000002"
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "DeepSeek",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 131072,
-      "max_completion_tokens": 32768,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": true
     }
   },
   {
