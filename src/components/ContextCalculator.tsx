@@ -7,13 +7,13 @@ interface ModelContextLimit {
 }
 
 const MODELS: ModelContextLimit[] = [
-  { id: 'claude-sonnet-4', name: 'Claude Sonnet 4', maxTokens: 200000 },
-  { id: 'claude-haiku-3.5', name: 'Claude Haiku 3.5', maxTokens: 200000 },
-  { id: 'gpt-4o', name: 'GPT-4o', maxTokens: 128000 },
-  { id: 'gpt-4o-mini', name: 'GPT-4o Mini', maxTokens: 128000 },
-  { id: 'deepseek-v4', name: 'DeepSeek V4', maxTokens: 128000 },
+  { id: 'claude-sonnet-4-5', name: 'Claude Sonnet 4.5', maxTokens: 200000 },
+  { id: 'claude-haiku-4-5', name: 'Claude Haiku 4.5', maxTokens: 200000 },
+  { id: 'gpt-5', name: 'GPT-5', maxTokens: 400000 },
+  { id: 'gpt-5-mini', name: 'GPT-5 Mini', maxTokens: 200000 },
   { id: 'gemini-2.5-pro', name: 'Gemini 2.5 Pro', maxTokens: 1000000 },
   { id: 'gemini-2.5-flash', name: 'Gemini 2.5 Flash', maxTokens: 1000000 },
+  { id: 'deepseek-chat', name: 'DeepSeek (chat)', maxTokens: 128000 },
 ];
 
 const CHARS_PER_TOKEN = 4;

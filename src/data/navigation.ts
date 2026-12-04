@@ -23,8 +23,9 @@ export interface FooterColumn {
 
 export const siteConfig = {
   name: 'OpenDex',
-  description: 'Ecossistema OpenCode — descubra scripts, agentes, plugins e ferramentas.',
-  url: 'https://opencode-community.github.io/opendex',  footerColumns: [
+  description: 'Ecossistema OpenCode - descubra scripts, agentes, plugins e ferramentas.',
+  url: 'https://nz12two.github.io/opendex',
+  footerColumns: [
     {
       title: 'Produto',
       links: [
@@ -55,7 +56,7 @@ export const siteConfig = {
 };
 
 // Configuração do giscus (comentários do blog via GitHub Discussions).
-// repoId e categoryId são gerados em https://giscus.app — preencher lá antes de habilitar.
+// repoId e categoryId são gerados em https://giscus.app - preencher lá antes de habilitar.
 export const giscusConfig = {
   enabled: false, // mude pra true quando o dono configurar no giscus.app
   repo: 'nz12two/opendex',

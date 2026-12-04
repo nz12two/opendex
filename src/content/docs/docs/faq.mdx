@@ -10,7 +10,7 @@ import Callout from '../../../components/ui/Callout.astro';
 ### O que é OpenCode?
 
 <Callout type="note">
-OpenCode é um agente de IA **open source** para desenvolvimento de software. Disponível como interface de terminal, app desktop ou extensão de IDE, ele se conecta a dezenas de provedores de modelos de linguagem para ajudar você a escrever, revisar e manter código.
+OpenCode é um agente de IA **open source** para desenvolvimento de software. Disponível como interface de terminal (TUI), desktop app e CLI, ele se conecta a provedores de modelos de linguagem para ajudar você a escrever, revisar e manter código.
 </Callout>
 
 ### O que é OpenDex?
@@ -36,13 +36,13 @@ Não. O OpenCode funciona como um cliente que se conecta a APIs de modelos de li
 ### O OpenCode funciona no Windows?
 
 <Callout type="note">
-Sim. O OpenCode é compatível com Windows, mas o **WSL** é recomendado. O suporte a Bun no Windows ainda está em progresso.
+Sim. O OpenCode funciona no Windows. Se seu ambiente tiver limitações com shell/ferramentas Unix, WSL pode ser uma alternativa confortável.
 </Callout>
 
 ### Como instalar?
 
 <Callout type="note">
-O jeito mais fácil é o script oficial: `curl -fsSL https://opencode.ai/install | bash`. Você também pode usar `npm install -g opencode-ai`, `brew install anomalyco/tap/opencode`, `choco install opencode`, `scoop install opencode` ou Docker. Veja o guia de [Instalação](/opendex/docs/instalacao/).
+O jeito mais fácil é o script oficial: `curl -fsSL https://opencode.ai/v2/install | bash`. Você também pode usar `npm i -g @opencode/cli@latest`, `brew install anomalyco/tap/opencode-v2`, `choco install opencode`, `scoop install opencode` ou Docker. Veja o guia de [Instalação](/opendex/docs/instalacao/).
 </Callout>
 
 ## Modelos
@@ -70,7 +70,7 @@ Isso geralmente significa que o diretório de binários globais não está no **
 ### Erro `ProviderModelNotFoundError`
 
 <Callout type="note">
-Esse erro indica uma referência de modelo errada. O formato correto é `<providerId>/<modelId>` (ex: `openai/gpt-4.1`, `openrouter/google/gemini-2.5-flash`, `opencode/kimi-k2`). Rode `opencode models` para ver os modelos disponíveis.
+Esse erro indica uma referência de modelo errada. O formato correto é `<providerId>/<modelId>` (ex: `openai/gpt-5`, `openrouter/google/gemini-2.5-pro`, `opencode/kimi-k2`). Rode `opencode models` para ver os modelos disponíveis no seu ambiente.
 </Callout>
 
 ### Erro `ProviderInitError`

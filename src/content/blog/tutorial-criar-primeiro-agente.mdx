@@ -15,41 +15,64 @@ Neste tutorial, você vai criar seu primeiro agente OpenCode do zero. Vamos cons
 ## Pré-requisitos
 
 - OpenCode instalado (veja o [guia de instalação](/opendex/docs/instalacao))
-- Conhecimento básico de JSON
 - Um projeto para testar
 
-## Passo 1: Estrutura do agente
+## Passo 1: Crie o agente
 
-Crie um arquivo `.opencode/agentes/revisor-typescript.json`:
+Agentes customizados ficam em `.opencode/agents/` (projeto) ou em `~/.config/opencode/agents/` (global). Crie o arquivo `.opencode/agents/revisor-typescript.md`:
+
+```md
+---
+description: Revisor especializado em TypeScript - verifica tipos, null safety e padrões
+mode: subagent
+temperature: 0.1
+---
+
+Você é um revisor de código TypeScript rigoroso. Verifique:
+1. Tipagem correta (evitar `any`)
+2. Null safety
+3. Padrões do projeto
+4. Performance
+5. Legibilidade
+
+Sempre sugira melhorias concretas com exemplos de código.
+```
+
+O nome do arquivo (`revisor-typescript`) vira o nome do agente.
+
+## Passo 2: Usar o agente
+
+No TUI do OpenCode, chame o agente com `@`:
+
+```text
+@revisor-typescript revise o arquivo src/index.ts
+```
+
+Você também pode definir agentes no `opencode.json` do projeto, usando o bloco `agent`:
 
 ```json
 {
-  "name": "revisor-typescript",
-  "description": "Revisor especializado em TypeScript — verifica tipos, null safety e padrões",
-  "model": "claude-3-5-sonnet-20241022",
-  "temperature": 0.1,
-  "systemPrompt": "Você é um revisor de código TypeScript rigoroso. Verifique:\n1. Tipagem correta (evitar `any`)\n2. Null safety\n3. Padrões do projeto\n4. Performance\n5. Legibilidade\n\nSempre sugira melhorias concretas com exemplos de código.",
-  "tools": ["filesystem", "search"],
-  "maxTokens": 4096
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "revisor-typescript": {
+      "description": "Revisor especializado em TypeScript",
+      "mode": "subagent",
+      "temperature": 0.1,
+      "prompt": "Você é um revisor de código TypeScript rigoroso. Foque em tipagem, null safety e padrões."
+    }
+  }
 }
 ```
-
-## Passo 2: Testando o agente
-
-```bash
-opencode run revisor-typescript
-```
-
-O agente vai solicitar o código para revisão. Cole o código e veja a análise.
 
 ## Passo 3: Customizando
 
 Você pode ajustar:
 
-- **Modelo**: troque para `gpt-4o` se preferir
+- **Modelo**: defina `model` no formato `provider/model` (ex.: o modelo que você já usa no OpenCode)
 - **Temperatura**: aumente para 0.3 se quiser sugestões mais criativas
-- **System prompt**: adicione regras específicas do seu projeto
+- **Prompt**: adicione regras específicas do seu projeto
+- **Permissões**: use `permission` para limitar ferramentas (ex.: negar `bash`)
 
 ## Conclusão
 
-Você criou seu primeiro agente OpenCode! Experimente criar outros agentes para diferentes tarefas.
+Você criou seu primeiro agente OpenCode. A partir daqui, vale criar agentes para testes, docs ou refatoração — o formato é o mesmo.

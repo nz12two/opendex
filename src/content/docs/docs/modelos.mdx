@@ -14,20 +14,19 @@ O OpenCode usa o **AI SDK** e o **Models.dev**, o que dá suporte a **75+ proved
 Os modelos são referenciados no formato `provider_id/model_id`. Exemplos:
 
 - `anthropic/claude-sonnet-4-5`
-- `openai/gpt-4.1`
-- `lmstudio/google/gemma-3n-e4b`
-- `opencode/gpt-5.1-codex` (via OpenCode Zen)
+- `openai/gpt-5`
+- `google/gemini-2.5-pro`
+- `lmstudio/google/gemma-3n-e4b` (local)
 
-## Modelos recomendados
+## Como escolher
 
-A documentação oficial recomenda (lista não exaustiva):
+O OpenCode suporta muitos provedores/modelos e o catálogo muda rápido. Em vez de fixar uma lista aqui:
 
-- GPT 5.2
-- GPT 5.1 Codex
-- Claude Opus 4.5
-- Claude Sonnet 4.5
-- Minimax M2.1
-- Gemini 3 Pro
+- Rode `opencode models` (ou `/models` no TUI) para ver o que está disponível no seu setup.
+- Consulte o catálogo em [models.dev](https://models.dev) e a doc oficial do OpenCode para recomendações atuais.
+- Se usar OpenCode Zen (`/connect` → OpenCode Zen), você vê a lista curada pelo time do OpenCode.
+
+Exemplos de IDs (formato `provider/model`): `anthropic/claude-sonnet-4-5`, `openai/gpt-5`, `google/gemini-2.5-pro`. Confirme o ID exato pelo `opencode models`.
 
 ## Selecionar modelo
 
@@ -62,7 +61,7 @@ Você pode configurar opções específicas de cada modelo no `opencode.json`:
     },
     "anthropic": {
       "models": {
-        "claude-sonnet-4-5-20250929": {
+        "claude-sonnet-4-5": {
           "options": {
             "thinking": { "type": "enabled", "budgetTokens": 16000 }
           }

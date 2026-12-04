@@ -24,7 +24,7 @@ const TITLE_FONT_SIZE = 64;
 const TITLE_MAX_WIDTH = 900;
 const TITLE_MAX_LINES = 2;
 const BADGE_TEXT = 'OPENCODEX · ECOSSISTEMA';
-const FOOTER_TEXT = 'opencode-community.github.io/opendex';
+const FOOTER_TEXT = 'nz12two.github.io/opendex';
 
 // --- Parsing de frontmatter com regex simples (sem dependências) ---
 function readField(frontmatter, key) {

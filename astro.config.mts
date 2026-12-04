@@ -19,6 +19,7 @@ export default defineConfig({
         { label: 'GitHub', href: 'https://github.com/nz12two/opendex', icon: 'github' },
       ],
       sidebar: [
+        { label: 'Visão geral', slug: 'docs' },
         { label: 'Guia de Início Rápido', slug: 'docs/quickstart' },
         { label: 'Instalação', slug: 'docs/instalacao' },
         { label: 'Configuração', slug: 'docs/configuracao' },

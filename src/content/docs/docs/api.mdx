@@ -1,12 +1,12 @@
 ---
 title: API Reference
-description: O SDK oficial @opencode-ai/sdk e o servidor headless do OpenCode.
+description: O SDK oficial @opencode/sdk e o servidor headless do OpenCode.
 ---
 
 import Callout from '../../../components/ui/Callout.astro';
 
 <Callout type="note">
-O OpenCode não expõe uma API REST pública (como `api.opencode.ai`). Em vez disso, ele oferece um **SDK oficial** (`@opencode-ai/sdk`) que se conecta a um **servidor headless** local (`opencode serve`). Este guia documenta o SDK real.
+O OpenCode não expõe uma API REST pública (como `api.opencode.ai`). Em vez disso, ele oferece um **SDK oficial** (`@opencode/sdk`) que se conecta a um **servidor headless** local (`opencode serve`). Os exemplos abaixo são ponto de partida — confirme a API da versão do SDK que você instalar.
 </Callout>
 
 ## O servidor headless
@@ -28,27 +28,27 @@ Também existe o `opencode web`, que sobe uma interface web, e o `opencode attac
 ## Instalar o SDK
 
 ```bash
-npm install @opencode-ai/sdk
+npm install @opencode/sdk
 ```
 
 ## Criar um client
 
 O SDK oferece duas formas de criar um client:
 
-### `createOpencode` — cria e conecta
+### `createOpencode` - cria e conecta
 
 ```js
-import { createOpencode } from "@opencode-ai/sdk"
+import { createOpencode } from "@opencode/sdk"
 
 const { client } = await createOpencode()
 ```
 
 Options: `hostname` (default `127.0.0.1`), `port` (default `4096`), `signal`, `timeout` (default `5000`), `config`.
 
-### `createOpencodeClient` — conectar a um servidor existente
+### `createOpencodeClient` - conectar a um servidor existente
 
 ```js
-import { createOpencodeClient } from "@opencode-ai/sdk"
+import { createOpencodeClient } from "@opencode/sdk"
 
 const client = createOpencodeClient({ baseUrl: "http://localhost:4096" })
 ```
@@ -60,7 +60,7 @@ Options: `baseUrl`, `fetch`, `parseAs`, `responseStyle` (`data`/`fields`), `thro
 Os types são gerados a partir da OpenAPI spec:
 
 ```ts
-import type { Session, Message, Part } from "@opencode-ai/sdk"
+import type { Session, Message, Part } from "@opencode/sdk"
 ```
 
 ## APIs principais

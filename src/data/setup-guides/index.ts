@@ -36,7 +36,7 @@ export const setupGuides: SetupGuide[] = [
         title: "Configurar no OpenCode",
         description: "No arquivo opencode.json do seu projeto, adicione o provedor OpenRouter com sua chave de API.",
         code: `{
-  "providers": {
+  "provider": {
     "openrouter": {
       "apiKey": "sk-or-v1-sua-chave-aqui",
       "model": "anthropic/claude-sonnet-4"
@@ -47,7 +47,8 @@ export const setupGuides: SetupGuide[] = [
       {
         title: "Testar a conexão",
         description: "Execute um comando simples para verificar se a configuração está funcionando.",
-        code: "opencode --model openrouter --prompt 'Olá, responda com OK'"
+        code: `opencode
+# no TUI: /connect (autenticar) e /models (selecionar modelo)`
       }
     ],
     tips: [
@@ -84,7 +85,7 @@ export const setupGuides: SetupGuide[] = [
         title: "Configurar no OpenCode",
         description: "Adicione o provedor Gemini no arquivo de configuração do OpenCode.",
         code: `{
-  "providers": {
+  "provider": {
     "gemini": {
       "apiKey": "AIza-sua-chave-aqui",
       "model": "gemini-2.5-pro"
@@ -95,7 +96,8 @@ export const setupGuides: SetupGuide[] = [
       {
         title: "Testar com Gemini Flash (grátis)",
         description: "O Gemini Flash é gratuito e tem contexto de 1M tokens. Perfeito para testar.",
-        code: "opencode --model gemini --prompt 'Resuma este texto em 3 linhas'"
+        code: `opencode
+# no TUI: /connect (autenticar) e /models (selecionar modelo)`
       }
     ],
     tips: [
@@ -137,7 +139,7 @@ export const setupGuides: SetupGuide[] = [
         title: "Configurar no OpenCode",
         description: "Adicione o provedor Claude na configuração do OpenCode.",
         code: `{
-  "providers": {
+  "provider": {
     "anthropic": {
       "apiKey": "sk-ant-sua-chave-aqui",
       "model": "claude-sonnet-4"
@@ -190,7 +192,7 @@ export const setupGuides: SetupGuide[] = [
         title: "Configurar no OpenCode",
         description: "Adicione o provedor OpenAI na configuração do OpenCode.",
         code: `{
-  "providers": {
+  "provider": {
     "openai": {
       "apiKey": "sk-proj-sua-chave-aqui",
       "model": "gpt-4o"
@@ -250,7 +252,7 @@ export const setupGuides: SetupGuide[] = [
         description: "Configure o OpenCode para usar o GitHub Copilot como provedor ou use-o separadamente.",
         code: `# opencode.json
 {
-  "providers": {
+  "provider": {
     "github-copilot": {
       "auth": "token-github"
     }
@@ -308,7 +310,7 @@ export const setupGuides: SetupGuide[] = [
         title: "Configurar OpenCode",
         description: "Configure o OpenCode para apontar para o servidor local do LM Studio.",
         code: `{
-  "providers": {
+  "provider": {
     "lm-studio": {
       "baseUrl": "http://localhost:1234",
       "model": "mistral-7b-instruct"
@@ -368,7 +370,7 @@ export const setupGuides: SetupGuide[] = [
         title: "Configurar OpenCode",
         description: "Configure o OpenCode para usar o Ollama como provedor local.",
         code: `{
-  "providers": {
+  "provider": {
     "ollama": {
       "baseUrl": "http://localhost:11434",
       "model": "llama3.2:3b"

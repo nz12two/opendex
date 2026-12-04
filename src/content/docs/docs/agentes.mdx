@@ -17,16 +17,15 @@ Agentes no OpenCode são entidades especializadas que executam tarefas usando mo
 | Agente | Mode | Descrição |
 |--------|------|-----------|
 | `build` | primary | **Default**, todas as tools habilitadas |
-| `plan` | primary | Restrito para planejamento/análise. `file edits` e `bash` = `ask` por padrão |
+| `plan` | primary | Restrito para planejamento/análise. Nega edição de arquivos por padrão; pede permissão antes de rodar bash |
 | `general` | subagent | Propósito geral, full tool access (exceto todo), pode fazer mudanças. Roda unidades de trabalho em paralelo |
 | `explore` | subagent | Rápido, read-only, explora codebases. Não modifica arquivos |
-| `scout` | subagent | Read-only para docs externas e pesquisa de dependências (clona repo no cache gerenciado) |
 | `compaction` | primary | Sistema oculto, compacta contexto longo. Automático, não selecionável |
 | `title` | primary | Sistema oculto, gera títulos de sessão. Automático |
 | `summary` | primary | Sistema oculto, cria resumos de sessão. Automático |
 
 <Callout type="note">
-Os agentes `compaction`, `title` e `summary` são de sistema e ocultos — eles rodam automaticamente e não podem ser selecionados.
+Os agentes `compaction`, `title` e `summary` são de sistema e ocultos - eles rodam automaticamente e não podem ser selecionados. A lista acima reflete os built-ins do código atual; versões/plugins podem adicionar outros agentes.
 </Callout>
 
 ## Configurar em JSON (opencode.json)
@@ -36,20 +35,20 @@ Os agentes `compaction`, `title` e `summary` são de sistema e ocultos — eles 
   "agent": {
     "build": {
       "mode": "primary",
-      "model": "anthropic/claude-sonnet-4-20250514",
+      "model": "anthropic/claude-sonnet-4-5",
       "prompt": "{file:./prompts/build.txt}",
       "permission": { "edit": "allow", "bash": "allow" }
     },
     "plan": {
       "mode": "primary",
-      "model": "anthropic/claude-haiku-4-20250514",
-      "permission": { "edit": "deny", "bash": "deny" }
+      "model": "anthropic/claude-haiku-4-5",
+      "permission": { "edit": "deny", "bash": "ask" }
     },
     "code-reviewer": {
-      "description": "...",
+      "description": "Revisa código sem fazer mudanças",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-20250514",
-      "prompt": "...",
+      "model": "anthropic/claude-sonnet-4-5",
+      "prompt": "Revise código com foco em bugs, segurança e legibilidade.",
       "permission": { "edit": "deny" }
     }
   }
@@ -64,11 +63,11 @@ Arquivos em `~/.config/opencode/agents/` (global) ou `.opencode/agents/` (projet
 ---
 description: Reviews code for quality and best practices
 mode: subagent
-model: anthropic/claude-sonnet-4-20250514
+model: anthropic/claude-sonnet-4-5
 temperature: 0.1
 permission:
   edit: deny
-  bash: deny
+  bash: ask
 ---
 You are in code review mode. Focus on:
 - Code quality and best practices

@@ -1,6 +1,6 @@
 ---
 title: Configuração
-description: O schema real do opencode.json — formato, ordem de precedência e todos os campos de configuração.
+description: O schema real do opencode.json - formato, ordem de precedência e todos os campos de configuração.
 ---
 
 import Callout from '../../../components/ui/Callout.astro';
@@ -22,14 +22,14 @@ O OpenCode é configurado através do arquivo `opencode.json` (ou `opencode.json
 
 Os configs são **mesclados**, não substituídos. A ordem de precedência (o que vem depois sobrescreve o que vem antes):
 
-1. **Remote config** (`.well-known/opencode`) — defaults organizacionais
-2. **Global config** (`~/.config/opencode/opencode.json`) — preferências do usuário
+1. **Remote config** (`.well-known/opencode`) - defaults organizacionais
+2. **Global config** (`~/.config/opencode/opencode.json`) - preferências do usuário
 3. **Custom config** (`OPENCODE_CONFIG` env var)
 4. **Project config** (`opencode.json` no projeto)
-5. **`.opencode` directories** — agents, commands, plugins
+5. **`.opencode` directories** - agents, commands, plugins
 6. **Inline config** (`OPENCODE_CONFIG_CONTENT` env var)
 7. **Managed config files** (`/Library/Application Support/opencode/` no macOS, `/etc/opencode/` no Linux, `%ProgramData%\opencode` no Windows)
-8. **macOS managed preferences** (`.mobileconfig` via MDM) — maior prioridade
+8. **macOS managed preferences** (`.mobileconfig` via MDM) - maior prioridade
 
 <Callout type="note">
 Os diretórios `.opencode` e `~/.config/opencode` usam nomes **plurais**: `agents/`, `commands/`, `modes/`, `plugins/`, `skills/`, `tools/`, `themes/`. O singular (ex: `agent/`) é suportado por retrocompatibilidade.
@@ -52,9 +52,9 @@ Os diretórios `.opencode` e `~/.config/opencode` usam nomes **plurais**: `agent
 {
   "agent": {
     "code-reviewer": {
-      "description": "...",
+      "description": "Revisa código sem fazer mudanças",
       "model": "anthropic/claude-sonnet-4-5",
-      "prompt": "...",
+      "prompt": "Revise código com foco em bugs e segurança.",
       "tools": { "write": false, "edit": false }
     }
   }
@@ -208,12 +208,12 @@ Snapshots são habilitados por padrão (undo/revert). Desabilitar = não pode re
 { "experimental": {} }
 ```
 
-Não é estável — pode mudar ou ser removido sem aviso.
+Não é estável - pode mudar ou ser removido sem aviso.
 
 ## Variáveis
 
-- **Env vars**: `{env:VARIABLE_NAME}` → substitui pela env var (vazio se não setada).
-- **Files**: `{file:path/to/file}` → substitui pelo conteúdo do arquivo (relativo ao config ou absoluto `/` ou `~`).
+- **Env vars**: `{env:VARIABLE_NAME}` — substitui pela env var (vazio se não setada).
+- **Files**: `{file:path/to/file}` — substitui pelo conteúdo do arquivo (relativo ao config ou absoluto `/` ou `~`).
 
 ## TUI, temas e keybinds
 

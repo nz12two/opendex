@@ -8,14 +8,15 @@ interface ModelPricing {
   contextLimit: number;
 }
 
+// Estimativas — preços/contextos mudam. Confirme no provedor/OpenRouter antes de usar em orçamento.
 const MODELS: ModelPricing[] = [
-  { id: 'claude-sonnet-4', name: 'Claude Sonnet 4', inputPer1K: 0.003, outputPer1K: 0.015, contextLimit: 200000 },
-  { id: 'claude-haiku-3.5', name: 'Claude Haiku 3.5', inputPer1K: 0.001, outputPer1K: 0.005, contextLimit: 200000 },
-  { id: 'gpt-4o', name: 'GPT-4o', inputPer1K: 0.005, outputPer1K: 0.015, contextLimit: 128000 },
-  { id: 'gpt-4o-mini', name: 'GPT-4o Mini', inputPer1K: 0.00015, outputPer1K: 0.0006, contextLimit: 128000 },
-  { id: 'deepseek-v4', name: 'DeepSeek V4', inputPer1K: 0.0005, outputPer1K: 0.002, contextLimit: 128000 },
+  { id: 'claude-sonnet-4-5', name: 'Claude Sonnet 4.5', inputPer1K: 0.003, outputPer1K: 0.015, contextLimit: 200000 },
+  { id: 'claude-haiku-4-5', name: 'Claude Haiku 4.5', inputPer1K: 0.001, outputPer1K: 0.005, contextLimit: 200000 },
+  { id: 'gpt-5', name: 'GPT-5', inputPer1K: 0.005, outputPer1K: 0.015, contextLimit: 400000 },
+  { id: 'gpt-5-mini', name: 'GPT-5 Mini', inputPer1K: 0.0003, outputPer1K: 0.0012, contextLimit: 200000 },
   { id: 'gemini-2.5-pro', name: 'Gemini 2.5 Pro', inputPer1K: 0.00125, outputPer1K: 0.005, contextLimit: 1000000 },
   { id: 'gemini-2.5-flash', name: 'Gemini 2.5 Flash', inputPer1K: 0.00015, outputPer1K: 0.0006, contextLimit: 1000000 },
+  { id: 'deepseek-chat', name: 'DeepSeek (chat)', inputPer1K: 0.0005, outputPer1K: 0.002, contextLimit: 128000 },
 ];
 
 export default function CostCalculator() {

@@ -458,7 +458,7 @@ export default function WorkflowCanvas() {
               >
                 <option value="">Padrão</option>
                 <option value="claude-sonnet">Claude Sonnet</option>
-                <option value="gpt-4o">GPT-4o</option>
+                <option value="gpt-5">GPT-5</option>
                 <option value="gemini">Gemini Pro</option>
               </select>
             </div>

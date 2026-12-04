@@ -1,0 +1,58 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+---
+
+<MainLayout title="Premium - MCP Dex" description="Planos para destacar MCPs e acessar a API do OpenDex. Early access.">
+  <section class="px-4 pt-16 pb-12 border-b border-border/40 bg-gradient-hero text-center">
+    <h1 class="text-4xl font-extrabold sm:text-5xl">MCP Dex Premium</h1>
+    <p class="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+      Catálogo MCP grátis para todos. Planos pagos em <strong>early access</strong> para destaque e API com maior limite.
+    </p>
+  </section>
+
+  <section class="px-4 py-12">
+    <div class="container mx-auto max-w-5xl grid md:grid-cols-3 gap-6">
+      <!-- Free -->
+      <div class="border rounded-xl p-6">
+        <h3 class="font-bold text-lg">Grátis</h3>
+        <p class="text-3xl font-extrabold mt-2">R$0</p>
+        <ul class="mt-4 text-sm text-muted-foreground space-y-2">
+          <li>Catálogo MCP público</li>
+          <li>Busca e filtros no site</li>
+          <li>API pública (JSON estático)</li>
+        </ul>
+        <a href="/opendex/mcps" class="mt-6 block text-center border rounded-lg py-2">Explorar grátis</a>
+      </div>
+      <!-- API -->
+      <div class="border rounded-xl p-6">
+        <h3 class="font-bold text-lg">API Pro</h3>
+        <p class="text-3xl font-extrabold mt-2">R$29<span class="text-base font-normal">/mês</span></p>
+        <p class="mt-2 text-xs text-muted-foreground">Early access — vagas limitadas.</p>
+        <ul class="mt-4 text-sm text-muted-foreground space-y-2">
+          <li>API com maior limite de uso</li>
+          <li>Filtros e busca avançada</li>
+          <li>Suporte de integração</li>
+        </ul>
+        <a href="https://github.com/nz12two/opendex/issues/new?title=Interesse%20API%20Pro%20(OpenDex)&body=Plano%3A%20API%20Pro%0AUso%20pretendido%3A%20" class="mt-6 block text-center bg-primary text-primary-foreground rounded-lg py-2" target="_blank" rel="noopener noreferrer">Solicitar acesso</a>
+      </div>
+      <!-- Destaque -->
+      <div class="border-2 border-primary rounded-xl p-6 relative">
+        <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-primary-foreground text-xs px-3 py-1 rounded-full">EARLY ACCESS</span>
+        <h3 class="font-bold text-lg">Destaque</h3>
+        <p class="text-3xl font-extrabold mt-2">R$79<span class="text-base font-normal">/mês</span></p>
+        <p class="mt-2 text-xs text-muted-foreground">Early access — vagas limitadas.</p>
+        <ul class="mt-4 text-sm text-muted-foreground space-y-2">
+          <li>Destaque na vitrine MCP</li>
+          <li>Badge "Destaque"</li>
+          <li>Canal direto para leads</li>
+        </ul>
+        <a href="https://github.com/nz12two/opendex/issues/new?title=Interesse%20Destaque%20MCP%20(OpenDex)&body=Plano%3A%20Destaque%0AMCP%3A%20%0AContato%3A%20" class="mt-6 block text-center bg-primary text-primary-foreground rounded-lg py-2" target="_blank" rel="noopener noreferrer">Solicitar destaque</a>
+      </div>
+    </div>
+    <div class="container mx-auto max-w-5xl mt-8 text-center">
+      <p class="text-sm text-muted-foreground">Combo Destaque + API: <strong>R$99/mês</strong> — <a href="https://github.com/nz12two/opendex/issues/new?title=Interesse%20Combo%20(OpenDex)&body=Plano%3A%20Combo%20Destaque%20%2B%20API%0AMCP%3A%20%0AContato%3A%20" class="underline" target="_blank" rel="noopener noreferrer">solicitar combo</a></p>
+      <p class="text-xs text-muted-foreground mt-4">Pagamentos e ativação são feitos manualmente durante o early access (sem checkout automático ainda).</p>
+      <p class="text-xs text-muted-foreground mt-2">API pública atual (JSON): <code>/opendex/api/mcp.json</code></p>
+    </div>
+  </section>
+</MainLayout>

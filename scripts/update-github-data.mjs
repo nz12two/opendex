@@ -1,4 +1,4 @@
-/**
+/**\n * DEPRECATED: legado morto. Use scripts/update-ecosystem-data.mjs (coletores em scripts/collectors/).\n * Mantido só como referência; não usado pelo workflow/pipeline.\n *
  * Script de atualização automática dos dados de repositórios GitHub.
  * Executado semanalmente pelo GitHub Action update-data.yml.
  *

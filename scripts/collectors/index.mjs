@@ -110,6 +110,7 @@ async function main() {
     githubRepos: null,
     mainRepo: null,
     blogPosts: null,
+    mcpPackages: null,
   };
 
   let anySuccess = false;
@@ -157,7 +158,7 @@ async function main() {
   }
   await delay(DELAY_BETWEEN_COLLECTORS_MS);
 
-  // ── 4. OpenRouter ──
+  // -- 4. OpenRouter --
   try {
     const { collect: collectOpenRouter } = await import('./openrouter.mjs');
     const models = await collectOpenRouter();
@@ -165,10 +166,23 @@ async function main() {
       anySuccess = true;
     }
   } catch (err) {
-    console.error(`  ❌ OpenRouter collector: ${err.message}`);
+    console.error(`  [err] OpenRouter collector: ${err.message}`);
+  }
+  await delay(DELAY_BETWEEN_COLLECTORS_MS);
+
+  // -- 5. MCP --
+  try {
+    const { collect: collectMcp } = await import('./mcp.mjs');
+    const mcpPkgs = await collectMcp();
+    if (mcpPkgs && mcpPkgs.length > 0) {
+      results.mcpPackages = mcpPkgs;
+      anySuccess = true;
+    }
+  } catch (err) {
+    console.error(`  [err] MCP collector: ${err.message}`);
   }
 
-  // ── 5. Stats ──
+  // -- 6. Stats --
   console.log('\n═══════════════════════════════════════════');
 
   if (anySuccess) {

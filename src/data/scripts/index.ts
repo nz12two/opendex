@@ -47,17 +47,42 @@ function toScript(pkg: NpmPackage): Script {
   };
 }
 
+function uniqueSlugs(items: Script[]): Script[] {
+  // Para slugs colididos, mantém o de maior download com slug limpo.
+  const bySlug = new Map<string, Script[]>();
+  for (const item of items) {
+    const arr = bySlug.get(item.slug) ?? [];
+    arr.push(item);
+    bySlug.set(item.slug, arr);
+  }
+  const out: Script[] = [];
+  for (const item of items) {
+    const group = bySlug.get(item.slug)!;
+    if (group.length === 1) {
+      out.push(item);
+      continue;
+    }
+    const ranked = [...group].sort((a, b) => (b.downloads ?? 0) - (a.downloads ?? 0));
+    const idx = ranked.findIndex((x) => x.name === item.name);
+    if (idx === 0) out.push(item);
+    else out.push({ ...item, slug: `${item.slug}-${idx + 1}` });
+  }
+  return out;
+}
+
 /**
  * Scripts/ferramentas reais: pacotes npm do snapshot `src/data/npm/packages.json`
  * que NÃO se declaram como plugin nem MCP (os que sobraram do ecossistema).
  * Nenhum dado inventado.
  */
-export const scripts: Script[] = packages
-  .filter((pkg) => {
-    const kw = pkg.keywords.map((k) => k.toLowerCase());
-    return !kw.includes('plugin') && !kw.includes('mcp');
-  })
-  .map(toScript);
+export const scripts: Script[] = uniqueSlugs(
+  packages
+    .filter((pkg) => {
+      const kw = pkg.keywords.map((k) => k.toLowerCase());
+      return !kw.includes('plugin') && !kw.includes('mcp');
+    })
+    .map(toScript),
+);
 
 export function getScriptBySlug(slug: string): Script | undefined {
   return scripts.find(s => s.slug === slug);

@@ -26,11 +26,11 @@ const AGENT_TYPES = [
 ];
 
 const MODELS = [
-  { value: 'claude-sonnet-4', label: 'Claude Sonnet 4' },
-  { value: 'gpt-4o', label: 'GPT-4o' },
-  { value: 'gpt-4o-mini', label: 'GPT-4o Mini' },
-  { value: 'deepseek-v4', label: 'DeepSeek V4' },
-  { value: 'gemini-2.5-pro', label: 'Gemini 2.5 Pro' },
+  { value: 'anthropic/claude-sonnet-4-5', label: 'Claude Sonnet 4.5' },
+  { value: 'openai/gpt-5', label: 'GPT-5' },
+  { value: 'openai/gpt-5-mini', label: 'GPT-5 Mini' },
+  { value: 'google/gemini-2.5-pro', label: 'Gemini 2.5 Pro' },
+  { value: 'deepseek/deepseek-chat', label: 'DeepSeek (chat)' },
 ];
 
 const ALL_TOOLS = [
@@ -65,7 +65,7 @@ const ALL_SKILLS = [
 export default function ConfigBuilder() {
   const [form, setForm] = useState<FormData>({
     projectName: '',
-    agents: [{ name: '', type: 'builder', model: 'claude-sonnet-4', budget: 8, tools: ['read', 'edit', 'write', 'grep', 'glob'] }],
+    agents: [{ name: '', type: 'builder', model: 'anthropic/claude-sonnet-4-5', budget: 8, tools: ['read', 'edit', 'write', 'grep', 'glob'] }],
     plugins: [],
     mcps: [],
     skills: [],
