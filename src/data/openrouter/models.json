@@ -1478,33 +1478,6 @@
     }
   },
   {
-    "id": "anthracite-org/magnum-v4-72b",
-    "name": "Magnum v4 72B",
-    "description": "This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://openrouter.ai/anthropic/claude-3.5-sonnet) and Opus(https://openrouter.ai/anthropic/claude-3-opus).\n\nThe model is fine-tuned on top of [Qwen2.5 72B](https://openrouter.ai/qwen/qwen-2.5-72b-instruct).",
-    "context_length": 32768,
-    "pricing": {
-      "prompt": "0.0000025",
-      "completion": "0.000005",
-      "input_cache_read": "0.0000025"
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Qwen",
-      "instruct_type": "chatml"
-    },
-    "top_provider": {
-      "context_length": 32768,
-      "max_completion_tokens": 4096,
-      "is_moderated": false
-    }
-  },
-  {
     "id": "anthropic/claude-fable-5",
     "name": "Anthropic: Claude Fable 5",
     "description": "Claude Fable 5 is a Mythos-class model from Anthropic, built for autonomous knowledge work and coding. It supports text, image, and file inputs with text output, with reasoning support and...",
@@ -3496,9 +3469,9 @@
     "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
     "context_length": 163840,
     "pricing": {
-      "prompt": "0.00000026",
-      "completion": "0.00000038",
-      "input_cache_read": "0.00000013"
+      "prompt": "0.000000259",
+      "completion": "0.0000008",
+      "input_cache_read": "0.00000014"
     },
     "architecture": {
       "modality": "text->text",
@@ -3707,9 +3680,9 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000070656",
-      "completion": "0.0000015428",
-      "input_cache_read": "0.00000021"
+      "prompt": "0.00000044292",
+      "completion": "0.0000015356",
+      "input_cache_read": "0.00000023"
     },
     "architecture": {
       "modality": "text->text",
@@ -6024,11 +5997,10 @@
     "id": "gryphe/mythomax-l2-13b",
     "name": "MythoMax 13B",
     "description": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge",
-    "context_length": 8192,
+    "context_length": 4096,
     "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000005",
-      "input_cache_read": "0.0000002"
+      "prompt": "0.00000008",
+      "completion": "0.00000011"
     },
     "architecture": {
       "modality": "text->text",
@@ -6042,8 +6014,8 @@
       "instruct_type": "alpaca"
     },
     "top_provider": {
-      "context_length": 8192,
-      "max_completion_tokens": 7372,
+      "context_length": 4096,
+      "max_completion_tokens": 3686,
       "is_moderated": false
     }
   },
@@ -6414,33 +6386,6 @@
     },
     "reasoning": {
       "mandatory": true
-    }
-  },
-  {
-    "id": "mancer/weaver",
-    "name": "Mancer: Weaver (alpha)",
-    "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.",
-    "context_length": 8000,
-    "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000005",
-      "input_cache_read": "0.0000003"
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Llama2",
-      "instruct_type": "alpaca"
-    },
-    "top_provider": {
-      "context_length": 8000,
-      "max_completion_tokens": 6000,
-      "is_moderated": false
     }
   },
   {
@@ -7010,6 +6955,7 @@
     "pricing": {
       "prompt": "0.000004",
       "completion": "0.00002",
+      "web_search": "0.0025",
       "input_cache_read": "0.0000002"
     },
     "architecture": {
@@ -7030,7 +6976,7 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 943718,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -7200,9 +7146,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000075",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015",
       "overrides": [
         {
           "utc_start": 1500,
@@ -8040,9 +7986,9 @@
     "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000065",
-      "completion": "0.00000341",
-      "input_cache_read": "0.00000015"
+      "prompt": "0.00000095",
+      "completion": "0.000004",
+      "input_cache_read": "0.00000016"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -11740,7 +11686,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -12845,9 +12791,8 @@
     "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000003",
-      "completion": "0.000000187",
-      "input_cache_read": "0.00000003"
+      "prompt": "0.00000009",
+      "completion": "0.00000036"
     },
     "architecture": {
       "modality": "text->text",
@@ -14305,9 +14250,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000085",
-      "completion": "0.000000125",
-      "input_cache_read": "0.0000000765"
+      "prompt": "0.000000079",
+      "completion": "0.000000116",
+      "input_cache_read": "0.000000071"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14479,9 +14424,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000012",
-      "completion": "0.0000009",
-      "input_cache_read": "0.000000108"
+      "prompt": "0.000000109",
+      "completion": "0.000000815",
+      "input_cache_read": "0.000000098"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15663,6 +15608,43 @@
     }
   },
   {
+    "id": "stealth/tinsel-alpha",
+    "name": "Tinsel Alpha",
+    "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "architecture": {
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "max"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
     "id": "stepfun/step-3.7-flash",
     "name": "StepFun: Step 3.7 Flash",
     "description": "Step 3.7 Flash is StepFun's latest high-efficiency multimodal Mixture-of-Experts model. It pairs a 196B-parameter language backbone with a vision encoder for native image and video understanding, activating roughly 11B parameters...",
@@ -15824,9 +15806,9 @@
     "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000825",
-      "completion": "0.00000033",
-      "input_cache_read": "0.000000020625",
+      "prompt": "0.000000132",
+      "completion": "0.000000528",
+      "input_cache_read": "0.000000033",
       "overrides": [
         {
           "utc_start": 0,
@@ -15877,9 +15859,9 @@
     "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000417",
-      "completion": "0.0000012505",
-      "input_cache_read": "0.000000021"
+      "prompt": "0.000000834",
+      "completion": "0.000002501",
+      "input_cache_read": "0.000000042"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -15895,7 +15877,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -15947,9 +15929,9 @@
     "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000007506",
-      "completion": "0.0000022509",
-      "input_cache_read": "0.0000000378",
+      "prompt": "0.000000834",
+      "completion": "0.000002501",
+      "input_cache_read": "0.000000042",
       "overrides": [
         {
           "utc_start": 0,
@@ -16338,33 +16320,6 @@
     "top_provider": {
       "context_length": null,
       "max_completion_tokens": 128000,
-      "is_moderated": false
-    }
-  },
-  {
-    "id": "undi95/remm-slerp-l2-13b",
-    "name": "ReMM SLERP 13B",
-    "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge",
-    "context_length": 6144,
-    "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000005",
-      "input_cache_read": "0.0000002"
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Llama2",
-      "instruct_type": "alpaca"
-    },
-    "top_provider": {
-      "context_length": 6144,
-      "max_completion_tokens": 5529,
       "is_moderated": false
     }
   },
