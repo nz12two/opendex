@@ -266,9 +266,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000002379",
+      "prompt": "0.0000003",
       "completion": "0.0000044",
-      "input_cache_read": "0.00000024"
+      "input_cache_read": "0.0000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -2936,13 +2936,14 @@
     }
   },
   {
-    "id": "baidu/ernie-5.5-flash-preview:free",
-    "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+    "id": "baidu/ernie-5.5-flash-preview",
+    "name": "Baidu: ERNIE-5.5-Flash-Preview",
     "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
     "context_length": 1024000,
     "pricing": {
-      "prompt": "0",
-      "completion": "0"
+      "prompt": "0.00000028",
+      "completion": "0.00000113",
+      "input_cache_read": "0.000000028"
     },
     "architecture": {
       "modality": "text->text",
@@ -3328,8 +3329,8 @@
     "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
     "context_length": 163840,
     "pricing": {
-      "prompt": "0.0000002574",
-      "completion": "0.0000010287"
+      "prompt": "0.00000032",
+      "completion": "0.00000089"
     },
     "architecture": {
       "modality": "text->text",
@@ -3343,8 +3344,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 128000,
-      "max_completion_tokens": 16000,
+      "context_length": 163840,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     }
   },
@@ -3716,9 +3717,9 @@
     "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000002379",
+      "prompt": "0.0000003",
       "completion": "0.0000044",
-      "input_cache_read": "0.00000024"
+      "input_cache_read": "0.0000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -5760,8 +5761,7 @@
     "context_length": 131072,
     "pricing": {
       "prompt": "0.00000008",
-      "completion": "0.00000045",
-      "input_cache_read": "0.00000004"
+      "completion": "0.00000016"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -5777,7 +5777,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     }
   },
@@ -5814,9 +5814,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000675",
-      "completion": "0.000000225",
-      "input_cache_read": "0.0000000375"
+      "prompt": "0.00000009",
+      "completion": "0.0000003",
+      "input_cache_read": "0.00000005"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7146,9 +7146,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000075",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015",
       "overrides": [
         {
           "utc_start": 1500,
@@ -10597,18 +10597,18 @@
     "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
     "context_length": 1050000,
     "pricing": {
-      "prompt": "0.000005",
-      "completion": "0.00003",
+      "prompt": "0.0000055",
+      "completion": "0.000033",
       "web_search": "0.01",
-      "input_cache_read": "0.0000005",
-      "input_cache_write": "0.00000625",
+      "input_cache_read": "0.00000055",
+      "input_cache_write": "0.000006875",
       "overrides": [
         {
           "min_prompt_tokens": 272000,
-          "prompt": "0.00001",
-          "completion": "0.000045",
-          "input_cache_read": "0.000001",
-          "input_cache_write": "0.0000125"
+          "prompt": "0.000011",
+          "completion": "0.0000495",
+          "input_cache_read": "0.0000011",
+          "input_cache_write": "0.00001375"
         }
       ]
     },
@@ -10628,7 +10628,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": false,
@@ -14032,9 +14032,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000085",
-      "completion": "0.000000125",
-      "input_cache_read": "0.0000000765"
+      "prompt": "0.000000083",
+      "completion": "0.000000122",
+      "input_cache_read": "0.000000075"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14206,9 +14206,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000012",
-      "completion": "0.0000009",
-      "input_cache_read": "0.000000108"
+      "prompt": "0.000000117",
+      "completion": "0.000000878",
+      "input_cache_read": "0.000000105"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15588,9 +15588,9 @@
     "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000825",
-      "completion": "0.00000033",
-      "input_cache_read": "0.000000020625",
+      "prompt": "0.000000132",
+      "completion": "0.000000528",
+      "input_cache_read": "0.000000033",
       "overrides": [
         {
           "utc_start": 0,
@@ -15711,25 +15711,9 @@
     "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000007506",
-      "completion": "0.0000022509",
-      "input_cache_read": "0.0000000378",
-      "overrides": [
-        {
-          "utc_start": 0,
-          "utc_end": 1600,
-          "prompt": "0.000000834",
-          "completion": "0.000002501",
-          "input_cache_read": "0.000000042"
-        },
-        {
-          "utc_start": 1600,
-          "utc_end": 0,
-          "prompt": "0.0000007506",
-          "completion": "0.0000022509",
-          "input_cache_read": "0.0000000378"
-        }
-      ]
+      "prompt": "0.000000834",
+      "completion": "0.000002501",
+      "input_cache_read": "0.000000042"
     },
     "architecture": {
       "modality": "text->text",
@@ -15744,7 +15728,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 64000,
+      "max_completion_tokens": 262144,
       "is_moderated": false
     },
     "reasoning": {
