@@ -987,7 +987,7 @@
     "top_provider": {
       "context_length": 500000,
       "max_completion_tokens": 450000,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
@@ -1007,8 +1007,8 @@
     "description": "This model always redirects to the latest model in the GLM Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000000356",
-      "completion": "0.0000000815",
+      "prompt": "0.0000000399",
+      "completion": "0.0000000784",
       "input_cache_read": "0.00000003"
     },
     "architecture": {
@@ -2639,17 +2639,7 @@
       "web_search": "0.01",
       "input_cache_read": "0.0000003",
       "input_cache_write": "0.00000375",
-      "input_cache_write_1h": "0.000006",
-      "overrides": [
-        {
-          "min_prompt_tokens": 200000,
-          "prompt": "0.000006",
-          "completion": "0.0000225",
-          "input_cache_read": "0.0000006",
-          "input_cache_write": "0.0000075",
-          "input_cache_write_1h": "0.000012"
-        }
-      ]
+      "input_cache_write_1h": "0.000006"
     },
     "architecture": {
       "modality": "text+image+file->text",
@@ -5787,8 +5777,9 @@
     "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000005",
-      "completion": "0.0000001"
+      "prompt": "0.00000004",
+      "completion": "0.00000005",
+      "input_cache_read": "0.00000002"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -5804,7 +5795,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 117964,
       "is_moderated": false
     }
   },
@@ -5814,9 +5805,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000009",
-      "completion": "0.0000003",
-      "input_cache_read": "0.00000005"
+      "prompt": "0.00000004455",
+      "completion": "0.00000016335",
+      "input_cache_read": "0.0000000125"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -5866,6 +5857,39 @@
     "top_provider": {
       "context_length": 262144,
       "max_completion_tokens": 32768,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": false
+    }
+  },
+  {
+    "id": "google/gemma-4-26b-a4b-it:tee",
+    "name": "Google: Gemma 4 26B A4B  (TEE)",
+    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.000000045",
+      "completion": "0.000000165",
+      "input_cache_read": "0.0000000045"
+    },
+    "architecture": {
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Gemma",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "reasoning": {
@@ -6184,14 +6208,46 @@
     }
   },
   {
+    "id": "inclusionai/ling-3.2-flash",
+    "name": "inclusionAI: Ling 3.2 Flash",
+    "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.0000003",
+      "completion": "0.0000009",
+      "input_cache_read": "0.00000006"
+    },
+    "architecture": {
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true
+    }
+  },
+  {
     "id": "inclusionai/lingsante-3.1-air-vl",
     "name": "inclusionAI: LingSante 3.1 Air VL",
     "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000006",
-      "completion": "0.00000018",
-      "input_cache_read": "0.000000012"
+      "prompt": "0.00000012",
+      "completion": "0.00000036",
+      "input_cache_read": "0.000000024"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6584,7 +6640,9 @@
     "pricing": {
       "prompt": "0.0000001",
       "completion": "0.0000005",
-      "input_cache_read": "0.000000004"
+      "web_search": "0.0025",
+      "input_cache_read": "0.000000004",
+      "input_cache_write": "0.000000125"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -6603,8 +6661,8 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 524288,
-      "is_moderated": false
+      "max_completion_tokens": 943718,
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -6955,7 +7013,6 @@
     "pricing": {
       "prompt": "0.000004",
       "completion": "0.00002",
-      "web_search": "0.0025",
       "input_cache_read": "0.0000002"
     },
     "architecture": {
@@ -6976,7 +7033,7 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 943718,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
@@ -7728,7 +7785,7 @@
     "id": "mistralai/mistral-small-3.2-24b-instruct",
     "name": "Mistral: Mistral Small 3.2 24B",
     "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on...",
-    "context_length": 256000,
+    "context_length": 131072,
     "pricing": {
       "prompt": "0.000000075",
       "completion": "0.0000002"
@@ -8335,8 +8392,8 @@
     "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000005",
-      "completion": "0.00000215",
+      "prompt": "0.00000025",
+      "completion": "0.000002",
       "input_cache_read": "0.0000001"
     },
     "architecture": {
@@ -14032,9 +14089,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000083",
-      "completion": "0.000000122",
-      "input_cache_read": "0.000000075"
+      "prompt": "0.000000085",
+      "completion": "0.000000125",
+      "input_cache_read": "0.0000000765"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14174,7 +14231,7 @@
     "context_length": 262144,
     "pricing": {
       "prompt": "0.00000025",
-      "completion": "0.000002",
+      "completion": "0.00000243",
       "input_cache_read": "0.000000025"
     },
     "architecture": {
@@ -14206,9 +14263,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000117",
-      "completion": "0.000000878",
-      "input_cache_read": "0.000000105"
+      "prompt": "0.00000012",
+      "completion": "0.0000009",
+      "input_cache_read": "0.000000108"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14786,6 +14843,46 @@
       "prompt": "0.00000006",
       "completion": "0.00000036",
       "input_cache_read": "0.000000003"
+    },
+    "architecture": {
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Qwen",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "xhigh",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "high"
+    }
+  },
+  {
+    "id": "qwen/qwen4-35b-a3b:tee",
+    "name": "Qwen: Qwen4 35B A3B (TEE)",
+    "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.000000039",
+      "completion": "0.00000029",
+      "input_cache_read": "0.000000002925"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15870,9 +15967,9 @@
     "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000006",
-      "completion": "0.00000024",
-      "input_cache_read": "0.000000012"
+      "prompt": "0.00000002475",
+      "completion": "0.000000099",
+      "input_cache_read": "0.00000001176"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -15888,6 +15985,47 @@
     },
     "top_provider": {
       "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "medium",
+        "low",
+        "minimal",
+        "none"
+      ],
+      "default_effort": "high"
+    }
+  },
+  {
+    "id": "thinkingmachines/inkling-2-mini:tee",
+    "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+    "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.000000025",
+      "completion": "0.0000001",
+      "input_cache_read": "0.0000000025"
+    },
+    "architecture": {
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 262144,
       "max_completion_tokens": 65536,
       "is_moderated": false
     },
@@ -16710,9 +16848,9 @@
     "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000025",
-      "completion": "0.0000005",
-      "input_cache_read": "0.000000025"
+      "prompt": "0.0000005",
+      "completion": "0.000001",
+      "input_cache_read": "0.00000005"
     },
     "architecture": {
       "modality": "text+image+audio+video->text",
@@ -17111,6 +17249,37 @@
     }
   },
   {
+    "id": "z-ai/glm-5.1:tee",
+    "name": "Z.ai: GLM 5.1 (TEE)",
+    "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
+    "context_length": 202752,
+    "pricing": {
+      "prompt": "0.00000085",
+      "completion": "0.00000275",
+      "input_cache_read": "0.000000085"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 202752,
+      "max_completion_tokens": 65535,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true
+    }
+  },
+  {
     "id": "z-ai/glm-5.2",
     "name": "Z.ai: GLM 5.2",
     "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
@@ -17134,6 +17303,43 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "xhigh",
+        "high",
+        "none"
+      ],
+      "default_effort": "high"
+    }
+  },
+  {
+    "id": "z-ai/glm-5.2:tee",
+    "name": "Z.ai: GLM 5.2 (TEE)",
+    "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.00000055",
+      "completion": "0.00000175",
+      "input_cache_read": "0.000000055"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 65535,
       "is_moderated": false
     },
     "reasoning": {
@@ -17190,8 +17396,8 @@
     "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000000356",
-      "completion": "0.0000000815",
+      "prompt": "0.0000000399",
+      "completion": "0.0000000784",
       "input_cache_read": "0.00000003"
     },
     "architecture": {
