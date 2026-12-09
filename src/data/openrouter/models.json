@@ -266,9 +266,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000001259",
+      "prompt": "0.0000003",
       "completion": "0.0000044",
-      "input_cache_read": "0.00000013"
+      "input_cache_read": "0.0000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -3674,9 +3674,9 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000075726",
-      "completion": "0.0000015793",
-      "input_cache_read": "0.00000021"
+      "prompt": "0.00000089",
+      "completion": "0.0000015069",
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text->text",
@@ -3710,9 +3710,9 @@
     "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000001259",
+      "prompt": "0.0000003",
       "completion": "0.0000044",
-      "input_cache_read": "0.00000013"
+      "input_cache_read": "0.0000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -3747,9 +3747,9 @@
     "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000005",
+      "prompt": "0.00000012",
       "completion": "0.00000048",
-      "input_cache_read": "0.000000018"
+      "input_cache_read": "0.0000000024"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -3765,7 +3765,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 393216,
       "is_moderated": false
     },
     "reasoning": {
@@ -5904,9 +5904,8 @@
     "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000004",
-      "completion": "0.00000005",
-      "input_cache_read": "0.00000002"
+      "prompt": "0.00000005",
+      "completion": "0.0000001"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -5922,7 +5921,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     }
   },
@@ -5932,9 +5931,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000009",
-      "completion": "0.00000027",
-      "input_cache_read": "0.000000045"
+      "prompt": "0.0000000765",
+      "completion": "0.0000002295",
+      "input_cache_read": "0.00000003825"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -5999,7 +5998,7 @@
     "pricing": {
       "prompt": "0.0000000433",
       "completion": "0.000000159",
-      "input_cache_read": "0.00000000433"
+      "input_cache_read": "0.000000011691"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -6096,7 +6095,7 @@
     "pricing": {
       "prompt": "0.000000096",
       "completion": "0.000000296",
-      "input_cache_read": "0.0000000096"
+      "input_cache_read": "0.00000005664"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -6863,8 +6862,8 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "is_moderated": true
+      "max_completion_tokens": 524288,
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
@@ -7405,9 +7404,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000075",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015",
       "overrides": [
         {
           "utc_start": 1500,
@@ -8267,8 +8266,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "context_length": 770000,
+      "max_completion_tokens": 693000,
       "is_moderated": false
     },
     "reasoning": {
@@ -8594,9 +8593,9 @@
     "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000025",
-      "completion": "0.000002",
-      "input_cache_read": "0.0000001"
+      "prompt": "0.0000006",
+      "completion": "0.0000024",
+      "input_cache_read": "0.00000012"
     },
     "architecture": {
       "modality": "text->text",
@@ -10268,7 +10267,6 @@
     "pricing": {
       "prompt": "0.00003",
       "completion": "0.00018",
-      "web_search": "0.01",
       "overrides": [
         {
           "min_prompt_tokens": 272000,
@@ -10293,7 +10291,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
@@ -13958,8 +13956,8 @@
     "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000007",
-      "completion": "0.00000028"
+      "prompt": "0.00000015",
+      "completion": "0.0000006"
     },
     "architecture": {
       "modality": "text->text",
@@ -13975,7 +13973,7 @@
     "top_provider": {
       "context_length": 262144,
       "max_completion_tokens": 235929,
-      "is_moderated": false
+      "is_moderated": true
     }
   },
   {
@@ -14323,9 +14321,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000083",
-      "completion": "0.000000122",
-      "input_cache_read": "0.000000075"
+      "prompt": "0.000000085",
+      "completion": "0.000000125",
+      "input_cache_read": "0.0000000765"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14466,7 +14464,7 @@
     "pricing": {
       "prompt": "0.000000249",
       "completion": "0.00000243",
-      "input_cache_read": "0.0000000249"
+      "input_cache_read": "0.00000009462"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14499,7 +14497,7 @@
     "pricing": {
       "prompt": "0.000000249",
       "completion": "0.00000243",
-      "input_cache_read": "0.0000000249"
+      "input_cache_read": "0.00000009462"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14530,9 +14528,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000012",
+      "prompt": "0.0000001",
       "completion": "0.0000009",
-      "input_cache_read": "0.000000108"
+      "input_cache_read": "0.00000005"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14549,7 +14547,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 235929,
       "is_moderated": false
     },
     "reasoning": {
@@ -14918,7 +14916,7 @@
     "pricing": {
       "prompt": "0.000000034",
       "completion": "0.00000125",
-      "input_cache_read": "0.0000000034"
+      "input_cache_read": "0.00000001632"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15956,9 +15954,9 @@
     "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000825",
-      "completion": "0.00000033",
-      "input_cache_read": "0.000000020625",
+      "prompt": "0.000000132",
+      "completion": "0.000000528",
+      "input_cache_read": "0.000000033",
       "overrides": [
         {
           "utc_start": 0,
@@ -16281,7 +16279,7 @@
     "pricing": {
       "prompt": "0.0000000241",
       "completion": "0.0000000965",
-      "input_cache_read": "0.00000000241"
+      "input_cache_read": "0.000000006989"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -17494,9 +17492,9 @@
     "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
     "context_length": 204800,
     "pricing": {
-      "prompt": "0.0000007644",
-      "completion": "0.0000024024",
-      "input_cache_read": "0.00000014196"
+      "prompt": "0.0000014",
+      "completion": "0.0000044",
+      "input_cache_read": "0.00000026"
     },
     "architecture": {
       "modality": "text->text",
@@ -17525,9 +17523,9 @@
     "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
     "context_length": 202752,
     "pricing": {
-      "prompt": "0.000000765",
-      "completion": "0.000002475",
-      "input_cache_read": "0.0000000765"
+      "prompt": "0.00000094",
+      "completion": "0.00000295",
+      "input_cache_read": "0.000000141"
     },
     "architecture": {
       "modality": "text->text",
@@ -17630,9 +17628,9 @@
     "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000000399",
-      "completion": "0.0000000784",
-      "input_cache_read": "0.00000003"
+      "prompt": "0.000000042",
+      "completion": "0.000000184",
+      "input_cache_read": "0.000000041"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -17649,7 +17647,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
