@@ -188,9 +188,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000002",
-      "completion": "0.0000002",
-      "input_cache_read": "0.000000001"
+      "prompt": "0.000000026",
+      "completion": "0.00000026",
+      "input_cache_read": "0.0000000013"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -266,9 +266,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000001247",
-      "completion": "0.0000044",
-      "input_cache_read": "0.00000012"
+      "prompt": "0.00000055",
+      "completion": "0.000002",
+      "input_cache_read": "0.0000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -574,9 +574,9 @@
     "description": "This model always redirects to the latest model in the Kimi family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000001453",
-      "completion": "0.0000122894",
-      "input_cache_read": "0.00000014"
+      "prompt": "0.000000192",
+      "completion": "0.0000159",
+      "input_cache_read": "0.000000182"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -1314,6 +1314,7 @@
     "pricing": {
       "prompt": "0.000001",
       "completion": "0.000003",
+      "web_search": "0.012",
       "input_cache_read": "0.00000003"
     },
     "architecture": {
@@ -1345,7 +1346,7 @@
     "pricing": {
       "prompt": "0.000000765",
       "completion": "0.000002385",
-      "input_cache_read": "0.0000000294525"
+      "input_cache_read": "0.0000000256275"
     },
     "architecture": {
       "modality": "text->text",
@@ -3674,8 +3675,8 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000083838",
-      "completion": "0.0000015358",
+      "prompt": "0.000000888188",
+      "completion": "0.0000015227",
       "input_cache_read": "0.0000002"
     },
     "architecture": {
@@ -3710,9 +3711,9 @@
     "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000001247",
-      "completion": "0.0000044",
-      "input_cache_read": "0.00000012"
+      "prompt": "0.00000055",
+      "completion": "0.000002",
+      "input_cache_read": "0.0000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -5931,9 +5932,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000009",
-      "completion": "0.00000027",
-      "input_cache_read": "0.000000045"
+      "prompt": "0.000000032878",
+      "completion": "0.000000120553",
+      "input_cache_read": "0.000000009225"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -8878,8 +8879,7 @@
     "pricing": {
       "prompt": "0.0000002",
       "completion": "0.0000008",
-      "web_search": "0.01",
-      "input_cache_read": "0.00000005"
+      "web_search": "0.01"
     },
     "architecture": {
       "modality": "text+image+file->text",
@@ -8937,8 +8937,7 @@
     "pricing": {
       "prompt": "0.000001",
       "completion": "0.000004",
-      "web_search": "0.01",
-      "input_cache_read": "0.00000025"
+      "web_search": "0.01"
     },
     "architecture": {
       "modality": "text+image+file->text",
@@ -9139,8 +9138,7 @@
     "context_length": 128000,
     "pricing": {
       "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000375"
+      "completion": "0.0000003"
     },
     "architecture": {
       "modality": "text+image+file->text",
@@ -9168,8 +9166,7 @@
     "context_length": 128000,
     "pricing": {
       "prompt": "0.00000125",
-      "completion": "0.000005",
-      "input_cache_read": "0.000000625"
+      "completion": "0.000005"
     },
     "architecture": {
       "modality": "text+image+file->text",
@@ -10756,12 +10753,14 @@
       "completion": "0.0000006",
       "web_search": "0.01",
       "input_cache_read": "0.00000001",
+      "input_cache_write": "0.000000125",
       "overrides": [
         {
           "min_prompt_tokens": 272000,
           "prompt": "0.0000002",
           "completion": "0.0000009",
-          "input_cache_read": "0.00000002"
+          "input_cache_read": "0.00000002",
+          "input_cache_write": "0.00000025"
         }
       ]
     },
@@ -10807,12 +10806,14 @@
       "completion": "0.0000006",
       "web_search": "0.01",
       "input_cache_read": "0.00000001",
+      "input_cache_write": "0.000000125",
       "overrides": [
         {
           "min_prompt_tokens": 272000,
           "prompt": "0.0000002",
           "completion": "0.0000009",
-          "input_cache_read": "0.00000002"
+          "input_cache_read": "0.00000002",
+          "input_cache_write": "0.00000025"
         }
       ]
     },
@@ -11176,12 +11177,14 @@
       "completion": "0.000006",
       "web_search": "0.01",
       "input_cache_read": "0.0000001",
+      "input_cache_write": "0.00000125",
       "overrides": [
         {
           "min_prompt_tokens": 272000,
           "prompt": "0.000002",
           "completion": "0.000009",
-          "input_cache_read": "0.0000002"
+          "input_cache_read": "0.0000002",
+          "input_cache_write": "0.0000025"
         }
       ]
     },
@@ -11227,12 +11230,14 @@
       "completion": "0.000006",
       "web_search": "0.01",
       "input_cache_read": "0.0000001",
+      "input_cache_write": "0.00000125",
       "overrides": [
         {
           "min_prompt_tokens": 272000,
           "prompt": "0.000002",
           "completion": "0.000009",
-          "input_cache_read": "0.0000002"
+          "input_cache_read": "0.0000002",
+          "input_cache_write": "0.0000025"
         }
       ]
     },
@@ -13068,8 +13073,7 @@
     "pricing": {
       "prompt": "0.000001",
       "completion": "0.000004",
-      "web_search": "0.01",
-      "input_cache_read": "0.00000025"
+      "web_search": "0.01"
     },
     "architecture": {
       "modality": "text+image+file->text",
@@ -14011,9 +14015,8 @@
     "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000001",
-      "completion": "0.0000011",
-      "input_cache_read": "0.00000007"
+      "prompt": "0.00000009",
+      "completion": "0.0000011"
     },
     "architecture": {
       "modality": "text->text",
@@ -14028,7 +14031,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     }
   },
@@ -14247,9 +14250,9 @@
     "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000005",
-      "completion": "0.0000036",
-      "input_cache_read": "0.0000003"
+      "prompt": "0.00000045",
+      "completion": "0.000003",
+      "input_cache_read": "0.00000022"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14266,7 +14269,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 81920,
       "is_moderated": false
     },
     "reasoning": {
@@ -14487,7 +14490,7 @@
     "context_length": 262144,
     "pricing": {
       "prompt": "0.000000116",
-      "completion": "0.000000869",
+      "completion": "0.000000867",
       "input_cache_read": "0.000000104"
     },
     "architecture": {
@@ -15812,8 +15815,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "context_length": 1000000,
+      "max_completion_tokens": 64000,
       "is_moderated": false
     },
     "reasoning": {
@@ -15907,67 +15910,14 @@
     }
   },
   {
-    "id": "tencent/hy3",
-    "name": "Tencent: Hy3",
-    "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
-    "context_length": 262144,
-    "pricing": {
-      "prompt": "0.000000132",
-      "completion": "0.000000528",
-      "input_cache_read": "0.000000033",
-      "overrides": [
-        {
-          "utc_start": 0,
-          "utc_end": 1600,
-          "prompt": "0.000000132",
-          "completion": "0.000000528",
-          "input_cache_read": "0.000000033"
-        },
-        {
-          "utc_start": 1600,
-          "utc_end": 0,
-          "prompt": "0.0000000825",
-          "completion": "0.00000033",
-          "input_cache_read": "0.000000020625"
-        }
-      ]
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 128000,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "default_enabled": true,
-      "supported_efforts": [
-        "high",
-        "low",
-        "none"
-      ],
-      "default_effort": "high"
-    }
-  },
-  {
     "id": "tencent/hy4",
     "name": "Tencent: Hy4",
     "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000834",
-      "completion": "0.000002501",
-      "input_cache_read": "0.000000042"
+      "prompt": "0.000000417",
+      "completion": "0.0000012505",
+      "input_cache_read": "0.000000021"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -15983,7 +15933,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "reasoning": {
