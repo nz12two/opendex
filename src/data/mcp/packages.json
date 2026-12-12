@@ -8,17 +8,19 @@
       "mcp"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 399806140,
+    "downloads": 403271631,
     "date": "2026-10-23T18:11:38.362Z",
     "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
     "npm": "https://www.npmjs.com/package/@modelcontextprotocol/sdk"
   },
   {
     "name": "ai",
-    "version": "7.1.4",
-    "description": "AI SDK by Vercel - build apps like ChatGPT, Claude, Gemini, and more with a single interface for any model using the Vercel AI Gateway or go direct to OpenAI, Anthropic, Google, or any other model provider.",
+    "version": "7.1.5",
+    "description": "The TypeScript AI library by Vercel. Type-safe text, streaming, structured outputs, tool calling, agents, embeddings, images, audio, and video for any model via Vercel AI Gateway or direct provider packages.",
     "keywords": [
       "ai",
+      "typescript",
+      "nodejs",
       "vercel",
       "sdk",
       "llm",
@@ -35,6 +37,16 @@
       "inference",
       "language-model",
       "streaming",
+      "multimodal",
+      "embeddings",
+      "reranking",
+      "image-generation",
+      "speech",
+      "tts",
+      "transcription",
+      "stt",
+      "video-generation",
+      "realtime",
       "openai",
       "anthropic",
       "claude",
@@ -43,8 +55,8 @@
       "grok"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 204533013,
-    "date": "2026-12-09T19:01:57.757Z",
+    "downloads": 205118333,
+    "date": "2026-12-12T02:57:48.346Z",
     "repository": "https://github.com/vercel/ai",
     "npm": "https://www.npmjs.com/package/ai"
   },
@@ -59,7 +71,7 @@
       "zod"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 193357527,
+    "downloads": 198001156,
     "date": "2026-12-08T15:44:49.583Z",
     "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
     "npm": "https://www.npmjs.com/package/@modelcontextprotocol/core"
@@ -74,7 +86,7 @@
       "server"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 148253463,
+    "downloads": 150387630,
     "date": "2026-12-08T15:41:51.580Z",
     "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
     "npm": "https://www.npmjs.com/package/@modelcontextprotocol/server"
@@ -89,7 +101,7 @@
       "client"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 95148859,
+    "downloads": 96360879,
     "date": "2026-12-08T15:40:50.339Z",
     "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
     "npm": "https://www.npmjs.com/package/@modelcontextprotocol/client"
@@ -112,21 +124,21 @@
   },
   {
     "name": "@ai-sdk/mcp",
-    "version": "2.0.114",
+    "version": "2.0.115",
     "description": "The **Model Context Protocol (MCP) client** for the [AI SDK](https://ai-sdk.dev/docs) lets you connect to MCP servers and use their tools with AI SDK functions like `generateText` and `streamText`.",
     "keywords": [
       "ai",
       "mcp"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 44489199,
-    "date": "2026-12-10T21:51:27.015Z",
+    "downloads": 44838193,
+    "date": "2026-12-12T02:58:07.640Z",
     "repository": "https://github.com/vercel/ai",
     "npm": "https://www.npmjs.com/package/@ai-sdk/mcp"
   },
   {
     "name": "@earendil-works/pi-mcp",
-    "version": "1.9.1",
+    "version": "1.10.0",
     "description": "Standalone Model Context Protocol client for pi and other applications",
     "keywords": [
       "mcp",
@@ -134,8 +146,8 @@
       "client"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 23654388,
-    "date": "2026-12-10T21:45:58.121Z",
+    "downloads": 24493924,
+    "date": "2026-12-11T22:20:04.846Z",
     "repository": "git+https://github.com/earendil-works/pi.git",
     "npm": "https://www.npmjs.com/package/@earendil-works/pi-mcp"
   },
@@ -158,7 +170,7 @@
       "skills"
     ],
     "publisher": "abai",
-    "downloads": 22627593,
+    "downloads": 22813715,
     "date": "2026-06-24T09:40:13.683Z",
     "repository": "https://www.npmjs.com/package/agent-install",
     "npm": "https://www.npmjs.com/package/agent-install"
@@ -195,14 +207,14 @@
       "ai"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 8607343,
+    "downloads": 8636334,
     "date": "2026-12-01T16:37:20.353Z",
     "repository": "git+https://github.com/vercel-labs/mcp-handler.git",
     "npm": "https://www.npmjs.com/package/mcp-handler"
   },
   {
     "name": "@storybook/addon-mcp",
-    "version": "11.0.4",
+    "version": "11.0.5",
     "description": "Help agents automatically write and test stories for your UI components",
     "keywords": [
       "ai",
@@ -210,10 +222,24 @@
       "storybook-addon"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 17324567,
-    "date": "2026-12-10T14:09:49.332Z",
+    "downloads": 17485585,
+    "date": "2026-12-11T10:38:18.138Z",
     "repository": "https://github.com/storybookjs/storybook.git",
     "npm": "https://www.npmjs.com/package/@storybook/addon-mcp"
+  },
+  {
+    "name": "@storybook/mcp",
+    "version": "11.0.5",
+    "description": "MCP server that serves knowledge about your components based on your Storybook stories and documentation",
+    "keywords": [
+      "mcp",
+      "storybook"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 11667210,
+    "date": "2026-12-11T10:39:20.533Z",
+    "repository": "https://github.com/storybookjs/storybook.git",
+    "npm": "https://www.npmjs.com/package/@storybook/mcp"
   },
   {
     "name": "@modelcontextprotocol/express",
@@ -230,36 +256,6 @@
     "date": "2026-10-02T17:44:28.540Z",
     "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
     "npm": "https://www.npmjs.com/package/@modelcontextprotocol/express"
-  },
-  {
-    "name": "@storybook/mcp",
-    "version": "11.0.4",
-    "description": "MCP server that serves knowledge about your components based on your Storybook stories and documentation",
-    "keywords": [
-      "mcp",
-      "storybook"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 11584444,
-    "date": "2026-12-10T14:17:15.406Z",
-    "repository": "https://github.com/storybookjs/storybook.git",
-    "npm": "https://www.npmjs.com/package/@storybook/mcp"
-  },
-  {
-    "name": "@devframes/agentic",
-    "version": "1.4.0",
-    "description": "Agent-surface implementation for devframe: installing it next to devframe enables the MCP adapter (devframe/adapters/mcp) and the devframe connect gateway.",
-    "keywords": [
-      "devtools",
-      "devframe",
-      "mcp",
-      "agent"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 4440617,
-    "date": "2026-11-19T03:34:15.422Z",
-    "repository": "git+https://github.com/devframes/devframe.git",
-    "npm": "https://www.npmjs.com/package/@devframes/agentic"
   },
   {
     "name": "@assistant-ui/react",
@@ -331,6 +327,22 @@
     "npm": "https://www.npmjs.com/package/@browserbasehq/stagehand"
   },
   {
+    "name": "@devframes/agentic",
+    "version": "1.4.0",
+    "description": "Agent-surface implementation for devframe: installing it next to devframe enables the MCP adapter (devframe/adapters/mcp) and the devframe connect gateway.",
+    "keywords": [
+      "devtools",
+      "devframe",
+      "mcp",
+      "agent"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 4520384,
+    "date": "2026-11-19T03:34:15.422Z",
+    "repository": "git+https://github.com/devframes/devframe.git",
+    "npm": "https://www.npmjs.com/package/@devframes/agentic"
+  },
+  {
     "name": "eve",
     "version": "1.11.0",
     "description": "Filesystem-first framework for durable backend AI agents. Run `eve init <name> --non-interactive` first to create a new project (scaffolds config, AGENTS.md, and bundled docs).",
@@ -360,7 +372,7 @@
   },
   {
     "name": "fallow",
-    "version": "3.56.0",
+    "version": "3.57.0",
     "description": "Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, and weak tests. Zero config for over 150 frameworks.",
     "keywords": [
       "code-intelligence",
@@ -382,8 +394,8 @@
       "tanstack-intent"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 12242286,
-    "date": "2026-12-09T15:21:44.974Z",
+    "downloads": 12585300,
+    "date": "2026-12-11T15:19:35.030Z",
     "repository": "git+https://github.com/fallow-rs/fallow.git",
     "npm": "https://www.npmjs.com/package/fallow"
   },
@@ -410,7 +422,7 @@
   },
   {
     "name": "mcp-remote",
-    "version": "0.18.1",
+    "version": "0.18.3",
     "description": "Remote proxy for Model Context Protocol, allowing local-only clients to connect to remote servers using oAuth",
     "keywords": [
       "mcp",
@@ -420,33 +432,14 @@
       "oauth"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 7975277,
-    "date": "2026-12-08T21:28:37.442Z",
+    "downloads": 8419476,
+    "date": "2026-12-11T21:23:30.412Z",
     "repository": "git+https://github.com/punkpeye/mcp-remote.git",
     "npm": "https://www.npmjs.com/package/mcp-remote"
   },
   {
-    "name": "@upstash/context7-mcp",
-    "version": "4.9.9",
-    "description": "MCP server for Context7",
-    "keywords": [
-      "modelcontextprotocol",
-      "mcp",
-      "context7",
-      "vibe-coding",
-      "developer tools",
-      "documentation",
-      "context"
-    ],
-    "publisher": "fahreddin.ozcan",
-    "downloads": 5742124,
-    "date": "2026-12-10T14:56:14.523Z",
-    "repository": "git+https://github.com/upstash/context7.git",
-    "npm": "https://www.npmjs.com/package/@upstash/context7-mcp"
-  },
-  {
     "name": "@wonderwhy-er/desktop-commander",
-    "version": "0.3.5",
+    "version": "0.3.6",
     "description": "MCP server for terminal operations and file editing",
     "keywords": [
       "mcp",
@@ -468,14 +461,33 @@
       "file-operations"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 5387304,
-    "date": "2026-12-03T16:59:17.173Z",
+    "downloads": 5377610,
+    "date": "2026-12-11T10:30:28.308Z",
     "repository": "git+https://github.com/wonderwhy-er/DesktopCommanderMCP.git",
     "npm": "https://www.npmjs.com/package/@wonderwhy-er/desktop-commander"
   },
   {
+    "name": "@upstash/context7-mcp",
+    "version": "4.9.9",
+    "description": "MCP server for Context7",
+    "keywords": [
+      "modelcontextprotocol",
+      "mcp",
+      "context7",
+      "vibe-coding",
+      "developer tools",
+      "documentation",
+      "context"
+    ],
+    "publisher": "fahreddin.ozcan",
+    "downloads": 5742124,
+    "date": "2026-12-10T14:56:14.523Z",
+    "repository": "git+https://github.com/upstash/context7.git",
+    "npm": "https://www.npmjs.com/package/@upstash/context7-mcp"
+  },
+  {
     "name": "agent-device",
-    "version": "0.22.0",
+    "version": "0.22.1",
     "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
     "keywords": [
       "agent",
@@ -521,8 +533,8 @@
       "detox"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 5028576,
-    "date": "2026-12-10T16:54:08.405Z",
+    "downloads": 5219441,
+    "date": "2026-12-11T17:27:31.964Z",
     "repository": "git+https://github.com/callstack/agent-device.git",
     "npm": "https://www.npmjs.com/package/agent-device"
   },
@@ -536,14 +548,14 @@
       "model-context-protocol"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 2118317,
+    "downloads": 2094939,
     "date": "2026-12-09T18:08:41.628Z",
     "repository": "git+https://github.com/openclaw/mcporter.git",
     "npm": "https://www.npmjs.com/package/mcporter"
   },
   {
     "name": "@posthog/mcp",
-    "version": "1.14.3",
+    "version": "1.15.0",
     "description": "PostHog SDK for Model Context Protocol (MCP) servers — tracks tool usage, intent, and identity",
     "keywords": [
       "posthog",
@@ -554,13 +566,13 @@
     ],
     "publisher": "GitHub Actions",
     "downloads": 3798035,
-    "date": "2026-12-10T17:38:43.971Z",
+    "date": "2026-12-11T11:15:33.384Z",
     "repository": "git+https://github.com/PostHog/posthog-js.git",
     "npm": "https://www.npmjs.com/package/@posthog/mcp"
   },
   {
     "name": "@lovable.dev/mcp-js",
-    "version": "3.7.0",
+    "version": "3.7.1",
     "description": "Author MCP servers for Lovable apps. Declare tools with defineTool, register them in defineMcp, and a framework adapter (TanStack or Supabase Edge Functions) emits the route(s) at build time.",
     "keywords": [
       "mcp",
@@ -570,14 +582,14 @@
       "lovable"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 3328963,
-    "date": "2026-12-10T16:43:00.802Z",
+    "downloads": 3330686,
+    "date": "2026-12-11T15:55:54.954Z",
     "repository": "git+https://github.com/lovablelabs/lovable.git",
     "npm": "https://www.npmjs.com/package/@lovable.dev/mcp-js"
   },
   {
     "name": "@oh-my-pi/pi-mnemopi",
-    "version": "19.4.11",
+    "version": "19.5.1",
     "description": "Local SQLite memory engine for omp agents",
     "keywords": [
       "memory",
@@ -587,14 +599,14 @@
       "mcp"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 1310194,
-    "date": "2026-12-10T06:27:42.981Z",
+    "downloads": 1348429,
+    "date": "2026-12-11T18:05:44.988Z",
     "repository": "git+https://github.com/can1357/oh-my-pi.git",
     "npm": "https://www.npmjs.com/package/@oh-my-pi/pi-mnemopi"
   },
   {
     "name": "@copilotkit/aimock",
-    "version": "1.50.3",
+    "version": "1.51.4",
     "description": "Mock infrastructure for AI application testing — point your SDK at one local port and every provider, protocol, and service answers deterministically.",
     "keywords": [
       "mock",
@@ -629,8 +641,8 @@
       "copilotkit"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 2818576,
-    "date": "2026-12-10T19:54:19.349Z",
+    "downloads": 2907091,
+    "date": "2026-12-12T04:40:12.868Z",
     "repository": "git+https://github.com/CopilotKit/aimock.git",
     "npm": "https://www.npmjs.com/package/@copilotkit/aimock"
   },
@@ -667,14 +679,14 @@
       "tools"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 2031068,
+    "downloads": 2056317,
     "date": "2026-11-11T22:03:17.438Z",
     "repository": "git+ssh://git@github.com/langchain-ai/langchainjs.git",
     "npm": "https://www.npmjs.com/package/@langchain/mcp-adapters"
   },
   {
     "name": "@raishin/vanguard-frontier-agentic",
-    "version": "3.26.0",
+    "version": "3.27.1",
     "description": "Cloud and zero-trust agentic workflow marketplace for skills, agents, rules, MCP references, and compliance-aware architecture.",
     "keywords": [
       "agentic",
@@ -690,8 +702,8 @@
       "terraform"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 925350,
-    "date": "2026-12-09T11:57:24.920Z",
+    "downloads": 985888,
+    "date": "2026-12-11T10:46:56.657Z",
     "repository": "git+https://github.com/VincentChuWaiChow/vanguard-frontier-agentic.git",
     "npm": "https://www.npmjs.com/package/@raishin/vanguard-frontier-agentic"
   },
@@ -720,19 +732,21 @@
   },
   {
     "name": "add-mcp",
-    "version": "2.6.1",
+    "version": "2.8.0",
     "description": "Add MCP servers to your favorite coding agents with a single command.",
     "keywords": [
       "cli",
       "mcp",
       "model-context-protocol",
       "ai-agents",
+      "amp",
       "antigravity",
       "cline",
       "claude-code",
       "claude-desktop",
       "codex",
       "cursor",
+      "devin",
       "fx",
       "github-copilot-cli",
       "gemini-cli",
@@ -748,6 +762,7 @@
       "kiro-cli",
       "mastracode",
       "mcporter",
+      "openclaw",
       "opencode",
       "pi",
       "vscode",
@@ -755,8 +770,8 @@
       "zed"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 2242266,
-    "date": "2026-11-01T20:38:13.313Z",
+    "downloads": 2287530,
+    "date": "2026-12-11T21:15:55.431Z",
     "repository": "git+https://github.com/neon-solutions/add-mcp.git",
     "npm": "https://www.npmjs.com/package/add-mcp"
   },
@@ -861,7 +876,7 @@
       "ui"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 1876205,
+    "downloads": 1910665,
     "date": "2026-12-09T01:33:46.009Z",
     "repository": "git+https://github.com/CopilotKit/CopilotKit.git",
     "npm": "https://www.npmjs.com/package/@copilotkit/mcp-apps-renderer"
@@ -881,58 +896,6 @@
     "date": "2026-12-10T15:30:04.834Z",
     "repository": "git+ssh://git@github.com/makenotion/notion-mcp-server.git",
     "npm": "https://www.npmjs.com/package/@notionhq/notion-mcp-server"
-  },
-  {
-    "name": "@kubb/mcp",
-    "version": "5.31.0",
-    "description": "MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more.",
-    "keywords": [
-      "ai",
-      "codegen",
-      "kubb",
-      "llm",
-      "mcp",
-      "meta-framework",
-      "model-context-protocol",
-      "typescript"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 608423,
-    "date": "2026-12-04T12:06:24.173Z",
-    "repository": "git+https://github.com/kubb-labs/kubb.git",
-    "npm": "https://www.npmjs.com/package/@kubb/mcp"
-  },
-  {
-    "name": "@hostinger/mcp",
-    "version": "10.2.0",
-    "description": "Manage Hostinger domains, hosting and VPS. Hosted server: mcp.hostinger.com (OAuth).",
-    "keywords": [
-      "hostinger",
-      "mcp",
-      "server",
-      "rest",
-      "api"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 1275425,
-    "date": "2026-12-11T08:25:28.252Z",
-    "repository": "git+https://github.com/hostinger/mcp.git",
-    "npm": "https://www.npmjs.com/package/@hostinger/mcp"
-  },
-  {
-    "name": "@blaxel/core",
-    "version": "0.3.42",
-    "description": "Blaxel Core SDK for TypeScript",
-    "keywords": [
-      "blaxel",
-      "agent",
-      "mcp"
-    ],
-    "publisher": "michaelstolarz",
-    "downloads": 1241026,
-    "date": "2026-11-28T05:43:52.249Z",
-    "repository": "git+https://github.com/blaxel-ai/sdk-typescript.git",
-    "npm": "https://www.npmjs.com/package/@blaxel/core"
   },
   {
     "name": "@bytebase/dbhub",
@@ -988,14 +951,51 @@
       "ida"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 1329851,
+    "downloads": 1321424,
     "date": "2026-12-09T23:46:38.877Z",
     "repository": "git+https://github.com/morluto/rea.git",
     "npm": "https://www.npmjs.com/package/rea-agents"
   },
   {
+    "name": "@hostinger/mcp",
+    "version": "10.5.3",
+    "description": "Manage Hostinger domains, hosting and VPS. Hosted server: mcp.hostinger.com (OAuth).",
+    "keywords": [
+      "hostinger",
+      "mcp",
+      "server",
+      "rest",
+      "api"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 1325514,
+    "date": "2026-12-11T14:35:51.691Z",
+    "repository": "git+https://github.com/hostinger/mcp.git",
+    "npm": "https://www.npmjs.com/package/@hostinger/mcp"
+  },
+  {
+    "name": "@kubb/mcp",
+    "version": "5.31.0",
+    "description": "MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more.",
+    "keywords": [
+      "ai",
+      "codegen",
+      "kubb",
+      "llm",
+      "mcp",
+      "meta-framework",
+      "model-context-protocol",
+      "typescript"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 613051,
+    "date": "2026-12-04T12:06:24.173Z",
+    "repository": "git+https://github.com/kubb-labs/kubb.git",
+    "npm": "https://www.npmjs.com/package/@kubb/mcp"
+  },
+  {
     "name": "@tanstack/ai-mcp",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "description": "Host-side Model Context Protocol client for TanStack AI: discover and run MCP server tools, resources, and prompts in any adapter's chat() loop, with generated end-to-end types.",
     "keywords": [
       "ai",
@@ -1007,10 +1007,25 @@
       "tanstack-intent"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 1110647,
-    "date": "2026-12-09T09:16:39.123Z",
+    "downloads": 1146290,
+    "date": "2026-12-11T10:34:20.176Z",
     "repository": "git+https://github.com/TanStack/ai.git",
     "npm": "https://www.npmjs.com/package/@tanstack/ai-mcp"
+  },
+  {
+    "name": "@blaxel/core",
+    "version": "0.3.42",
+    "description": "Blaxel Core SDK for TypeScript",
+    "keywords": [
+      "blaxel",
+      "agent",
+      "mcp"
+    ],
+    "publisher": "michaelstolarz",
+    "downloads": 1263172,
+    "date": "2026-11-28T05:43:52.249Z",
+    "repository": "git+https://github.com/blaxel-ai/sdk-typescript.git",
+    "npm": "https://www.npmjs.com/package/@blaxel/core"
   },
   {
     "name": "evmole",
@@ -1035,28 +1050,10 @@
       "ai-agent"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 1210340,
+    "downloads": 1186011,
     "date": "2026-11-19T16:31:28.150Z",
     "repository": "git+https://github.com/cdump/evmole.git",
     "npm": "https://www.npmjs.com/package/evmole"
-  },
-  {
-    "name": "@clerk/mcp-tools",
-    "version": "1.0.0",
-    "description": "Tools for writing MCP clients and servers without pain",
-    "keywords": [
-      "auth",
-      "clerk",
-      "context",
-      "mcp",
-      "model",
-      "protocol"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 1291700,
-    "date": "2026-11-20T22:49:40.559Z",
-    "repository": "git+https://github.com/clerk/mcp-tools.git",
-    "npm": "https://www.npmjs.com/package/@clerk/mcp-tools"
   },
   {
     "name": "@mcp-b/transports",
@@ -1092,25 +1089,28 @@
       "webmcp"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 949544,
+    "downloads": 966476,
     "date": "2026-12-03T06:21:44.179Z",
     "repository": "git+https://github.com/WebMCP-org/npm-packages.git",
     "npm": "https://www.npmjs.com/package/@mcp-b/transports"
   },
   {
-    "name": "@azure/mcp",
-    "version": "3.0.3",
-    "description": "Azure MCP Server - Model Context Protocol implementation for Azure",
+    "name": "@clerk/mcp-tools",
+    "version": "1.1.0",
+    "description": "Tools for writing MCP clients and servers without pain",
     "keywords": [
-      "azure",
+      "auth",
+      "clerk",
+      "context",
       "mcp",
-      "model-context-protocol"
+      "model",
+      "protocol"
     ],
-    "publisher": "microsoft1es",
-    "downloads": 929243,
-    "date": "2026-12-08T21:22:04.200Z",
-    "repository": "git+https://github.com/microsoft/mcp.git",
-    "npm": "https://www.npmjs.com/package/@azure/mcp"
+    "publisher": "GitHub Actions",
+    "downloads": 1289773,
+    "date": "2026-12-11T18:16:13.646Z",
+    "repository": "git+https://github.com/clerk/mcp-tools.git",
+    "npm": "https://www.npmjs.com/package/@clerk/mcp-tools"
   },
   {
     "name": "@mcp-b/global",
@@ -1144,10 +1144,25 @@
       "webmcp"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 942022,
+    "downloads": 957405,
     "date": "2026-12-03T06:22:17.516Z",
     "repository": "git+https://github.com/WebMCP-org/npm-packages.git",
     "npm": "https://www.npmjs.com/package/@mcp-b/global"
+  },
+  {
+    "name": "@azure/mcp",
+    "version": "3.0.3",
+    "description": "Azure MCP Server - Model Context Protocol implementation for Azure",
+    "keywords": [
+      "azure",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "publisher": "microsoft1es",
+    "downloads": 983577,
+    "date": "2026-12-08T21:22:04.200Z",
+    "repository": "git+https://github.com/microsoft/mcp.git",
+    "npm": "https://www.npmjs.com/package/@azure/mcp"
   },
   {
     "name": "@modelcontextprotocol/hono",
@@ -1160,7 +1175,7 @@
       "middleware"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 1153606,
+    "downloads": 1172528,
     "date": "2026-10-02T17:45:20.982Z",
     "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
     "npm": "https://www.npmjs.com/package/@modelcontextprotocol/hono"
@@ -1175,7 +1190,7 @@
       "model-context-protocol"
     ],
     "publisher": "sentry-bot",
-    "downloads": 1071072,
+    "downloads": 1071619,
     "date": "2026-12-10T01:57:29.494Z",
     "repository": "git+https://github.com/getsentry/toolkit.git",
     "npm": "https://www.npmjs.com/package/@sentry/mcp-server"
@@ -1190,7 +1205,7 @@
       "model context protocol"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 1131283,
+    "downloads": 1140987,
     "date": "2026-12-10T20:31:35.732Z",
     "repository": "https://github.com/payloadcms/payload.git",
     "npm": "https://www.npmjs.com/package/@payloadcms/plugin-mcp"
@@ -1218,7 +1233,7 @@
       "transformer"
     ],
     "publisher": "ruvnet",
-    "downloads": 805994,
+    "downloads": 783747,
     "date": "2026-11-23T18:59:36.356Z",
     "repository": "git+https://github.com/ruvnet/ruvector.git",
     "npm": "https://www.npmjs.com/package/ruvector"
@@ -1254,14 +1269,14 @@
       "webmcp"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 947763,
+    "downloads": 963429,
     "date": "2026-12-03T06:20:48.655Z",
     "repository": "git+https://github.com/WebMCP-org/npm-packages.git",
     "npm": "https://www.npmjs.com/package/@mcp-b/webmcp-ts-sdk"
   },
   {
     "name": "claude-mem",
-    "version": "17.3.5",
+    "version": "17.3.7",
     "description": "Persistent memory for AI coding agents: the next session starts where the last one left off. Works with Claude Code, Codex, Cursor, OpenCode and more.",
     "keywords": [
       "claude",
@@ -1277,10 +1292,41 @@
       "nodejs"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 728746,
-    "date": "2026-12-11T00:59:45.194Z",
+    "downloads": 756561,
+    "date": "2026-12-11T23:17:25.250Z",
     "repository": "git+https://github.com/thedotmack/claude-mem.git",
     "npm": "https://www.npmjs.com/package/claude-mem"
+  },
+  {
+    "name": "@perplexity-ai/mcp-server",
+    "version": "1.5.0",
+    "description": "Real-time web search, reasoning, and research through Perplexity's API",
+    "keywords": [
+      "ai",
+      "perplexity",
+      "mcp",
+      "modelcontextprotocol"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 732375,
+    "date": "2026-11-25T17:58:40.266Z",
+    "repository": "git+https://github.com/perplexityai/modelcontextprotocol.git",
+    "npm": "https://www.npmjs.com/package/@perplexity-ai/mcp-server"
+  },
+  {
+    "name": "figma-developer-mcp",
+    "version": "0.13.2",
+    "description": "Give your coding agent access to your Figma data. Implement designs in any framework in one-shot.",
+    "keywords": [
+      "figma",
+      "mcp",
+      "typescript"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 623892,
+    "date": "2026-06-18T16:38:53.910Z",
+    "repository": "git+https://github.com/GLips/Figma-Context-MCP.git",
+    "npm": "https://www.npmjs.com/package/figma-developer-mcp"
   },
   {
     "name": "@nitrostack/cli",
@@ -1301,39 +1347,8 @@
     "npm": "https://www.npmjs.com/package/@nitrostack/cli"
   },
   {
-    "name": "@perplexity-ai/mcp-server",
-    "version": "1.5.0",
-    "description": "Real-time web search, reasoning, and research through Perplexity's API",
-    "keywords": [
-      "ai",
-      "perplexity",
-      "mcp",
-      "modelcontextprotocol"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 696958,
-    "date": "2026-11-25T17:58:40.266Z",
-    "repository": "git+https://github.com/perplexityai/modelcontextprotocol.git",
-    "npm": "https://www.npmjs.com/package/@perplexity-ai/mcp-server"
-  },
-  {
-    "name": "figma-developer-mcp",
-    "version": "0.13.2",
-    "description": "Give your coding agent access to your Figma data. Implement designs in any framework in one-shot.",
-    "keywords": [
-      "figma",
-      "mcp",
-      "typescript"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 621587,
-    "date": "2026-06-18T16:38:53.910Z",
-    "repository": "git+https://github.com/GLips/Figma-Context-MCP.git",
-    "npm": "https://www.npmjs.com/package/figma-developer-mcp"
-  },
-  {
     "name": "clerk",
-    "version": "4.7.0",
+    "version": "4.7.1",
     "description": "The official Clerk CLI. Add authentication to your app with npx -y clerk@latest init (Next.js, React Router, Astro, Nuxt, TanStack Start, Expo, and more). No Clerk account needed to start. Manage users, instances, keys, and deploys from the terminal or a ",
     "keywords": [
       "accountless",
@@ -1353,10 +1368,28 @@
       "user-management"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 614214,
-    "date": "2026-12-10T16:29:46.641Z",
+    "downloads": 622916,
+    "date": "2026-12-11T18:45:07.917Z",
     "repository": "git+https://github.com/clerk/cli.git",
     "npm": "https://www.npmjs.com/package/clerk"
+  },
+  {
+    "name": "supergateway",
+    "version": "4.4.0",
+    "description": "Run MCP stdio servers over SSE, Streamable HTTP or visa versa",
+    "keywords": [
+      "mcp",
+      "stdio",
+      "sse",
+      "gateway",
+      "proxy",
+      "bridge"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 569058,
+    "date": "2026-12-01T19:03:01.719Z",
+    "repository": "git+https://github.com/supercorp-ai/supergateway.git",
+    "npm": "https://www.npmjs.com/package/supergateway"
   },
   {
     "name": "@claude-flow/neural",
@@ -1458,24 +1491,6 @@
     "npm": "https://www.npmjs.com/package/@claude-flow/neural"
   },
   {
-    "name": "supergateway",
-    "version": "4.4.0",
-    "description": "Run MCP stdio servers over SSE, Streamable HTTP or visa versa",
-    "keywords": [
-      "mcp",
-      "stdio",
-      "sse",
-      "gateway",
-      "proxy",
-      "bridge"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 574177,
-    "date": "2026-12-01T19:03:01.719Z",
-    "repository": "git+https://github.com/supercorp-ai/supergateway.git",
-    "npm": "https://www.npmjs.com/package/supergateway"
-  },
-  {
     "name": "mcp-framework",
     "version": "0.2.22",
     "description": "Framework for building Model Context Protocol (MCP) servers in Typescript",
@@ -1492,7 +1507,7 @@
       "protocol"
     ],
     "publisher": "quantgeekdev",
-    "downloads": 287141,
+    "downloads": 287979,
     "date": "2026-04-16T11:54:19.649Z",
     "repository": "git+https://github.com/QuantGeekDev/mcp-framework.git",
     "npm": "https://www.npmjs.com/package/mcp-framework"
@@ -1520,7 +1535,7 @@
       "knowledge-graph"
     ],
     "publisher": "ruvnet",
-    "downloads": 582862,
+    "downloads": 560788,
     "date": "2026-11-11T21:43:07.467Z",
     "repository": "git+https://github.com/ruvnet/agentdb.git",
     "npm": "https://www.npmjs.com/package/agentdb"
@@ -1582,10 +1597,27 @@
       "client"
     ],
     "publisher": "jamesdbloom",
-    "downloads": 736276,
+    "downloads": 726760,
     "date": "2026-12-01T18:42:35.875Z",
     "repository": "git+https://github.com/mock-server/mockserver-monorepo.git",
     "npm": "https://www.npmjs.com/package/mockserver-client"
+  },
+  {
+    "name": "@launchdarkly/mcp-server",
+    "version": "0.7.2",
+    "description": "The local [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for [LaunchDarkly](https://launchdarkly.com/) federal and European Union (EU) environments.",
+    "keywords": [
+      "feature-flags",
+      "feature-toggles",
+      "launchdarkly",
+      "mcp",
+      "modelcontextprotocol"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 670557,
+    "date": "2026-10-27T21:39:39.837Z",
+    "repository": "git+https://github.com/launchdarkly/mcp-server.git",
+    "npm": "https://www.npmjs.com/package/@launchdarkly/mcp-server"
   },
   {
     "name": "@agents-dev/cli",
@@ -1630,49 +1662,6 @@
     "npm": "https://www.npmjs.com/package/@agents-dev/cli"
   },
   {
-    "name": "@claude-flow/cli-core",
-    "version": "3.7.8",
-    "description": "Lightweight core CLI surface for Claude Flow — memory + hooks commands only. Designed to load fast on cold npx cache (<5s) so plugin skills don't race the 30s MCP-startup timeout. The full @claude-flow/cli metapackage lazy-loads everything else on top of ",
-    "keywords": [
-      "claude-flow",
-      "cli",
-      "core",
-      "lite",
-      "lazy-load",
-      "mcp",
-      "memory",
-      "hooks"
-    ],
-    "publisher": "ruvnet",
-    "downloads": 247777,
-    "date": "2026-11-18T03:13:59.944Z",
-    "repository": "git+https://github.com/ruvnet/ruflo.git",
-    "npm": "https://www.npmjs.com/package/@claude-flow/cli-core"
-  },
-  {
-    "name": "dsh-windows-mcp",
-    "version": "0.2.20",
-    "description": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
-    "keywords": [
-      "dsh",
-      "dsh-plugin",
-      "deepseek-harness",
-      "mcp",
-      "model-context-protocol",
-      "windows",
-      "windows-mcp",
-      "automation",
-      "computer-use",
-      "ui-automation",
-      "screenshot"
-    ],
-    "publisher": "hellonpm1212",
-    "downloads": 245777,
-    "date": "2026-12-07T12:48:57.591Z",
-    "repository": "git+https://github.com/helloHub1212/dsh-windows-mcp.git",
-    "npm": "https://www.npmjs.com/package/dsh-windows-mcp"
-  },
-  {
     "name": "@gitkraken/gk",
     "version": "3.1.77",
     "description": "gk is GitKraken on the command line. It makes working across multiple repos easier with Workspaces, provides access to pull requests and issues from multiple services (GitHub, GitLab, Bitbucket, etc.), and seamlessly connects with GitKraken Client and Git",
@@ -1690,31 +1679,14 @@
       "gitkraken"
     ],
     "publisher": "axosoft-dev",
-    "downloads": 465852,
+    "downloads": 461624,
     "date": "2026-10-14T08:41:48.520Z",
     "repository": "git+https://github.com/gitkraken/gk-cli.git",
     "npm": "https://www.npmjs.com/package/@gitkraken/gk"
   },
   {
-    "name": "@launchdarkly/mcp-server",
-    "version": "0.7.2",
-    "description": "The local [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for [LaunchDarkly](https://launchdarkly.com/) federal and European Union (EU) environments.",
-    "keywords": [
-      "feature-flags",
-      "feature-toggles",
-      "launchdarkly",
-      "mcp",
-      "modelcontextprotocol"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 648083,
-    "date": "2026-10-27T21:39:39.837Z",
-    "repository": "git+https://github.com/launchdarkly/mcp-server.git",
-    "npm": "https://www.npmjs.com/package/@launchdarkly/mcp-server"
-  },
-  {
     "name": "@claude-flow/cli",
-    "version": "3.85.6",
+    "version": "3.87.0",
     "description": "Ruflo CLI - Enterprise AI agent orchestration with 60+ specialized agents, swarm coordination, MCP server, self-learning hooks, and vector memory for Claude Code",
     "keywords": [
       "claude",
@@ -1740,10 +1712,53 @@
       "mcp-server"
     ],
     "publisher": "ruvnet",
-    "downloads": 458807,
-    "date": "2026-12-10T14:35:27.517Z",
+    "downloads": 460075,
+    "date": "2026-12-11T18:08:36.364Z",
     "repository": "git+https://github.com/ruvnet/ruflo.git",
     "npm": "https://www.npmjs.com/package/@claude-flow/cli"
+  },
+  {
+    "name": "dsh-windows-mcp",
+    "version": "0.2.21",
+    "description": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
+    "keywords": [
+      "dsh",
+      "dsh-plugin",
+      "deepseek-harness",
+      "mcp",
+      "model-context-protocol",
+      "windows",
+      "windows-mcp",
+      "automation",
+      "computer-use",
+      "ui-automation",
+      "screenshot"
+    ],
+    "publisher": "hellonpm1212",
+    "downloads": 245589,
+    "date": "2026-12-11T13:05:09.844Z",
+    "repository": "git+https://github.com/helloHub1212/dsh-windows-mcp.git",
+    "npm": "https://www.npmjs.com/package/dsh-windows-mcp"
+  },
+  {
+    "name": "@claude-flow/cli-core",
+    "version": "3.7.8",
+    "description": "Lightweight core CLI surface for Claude Flow — memory + hooks commands only. Designed to load fast on cold npx cache (<5s) so plugin skills don't race the 30s MCP-startup timeout. The full @claude-flow/cli metapackage lazy-loads everything else on top of ",
+    "keywords": [
+      "claude-flow",
+      "cli",
+      "core",
+      "lite",
+      "lazy-load",
+      "mcp",
+      "memory",
+      "hooks"
+    ],
+    "publisher": "ruvnet",
+    "downloads": 238020,
+    "date": "2026-11-18T03:13:59.944Z",
+    "repository": "git+https://github.com/ruvnet/ruflo.git",
+    "npm": "https://www.npmjs.com/package/@claude-flow/cli-core"
   },
   {
     "name": "@azure/mcp-linux-x64",
@@ -1798,6 +1813,21 @@
     "npm": "https://www.npmjs.com/package/use-webmcp-tool"
   },
   {
+    "name": "@mcp-use/cli",
+    "version": "5.6.3",
+    "description": "Prebuilt CLI, development server, and build pipeline for mcp-use",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "cli"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 198606,
+    "date": "2026-12-11T21:20:02.337Z",
+    "repository": "git+https://github.com/mcp-use/mcp-use.git",
+    "npm": "https://www.npmjs.com/package/@mcp-use/cli"
+  },
+  {
     "name": "firecrawl-mcp",
     "version": "3.43.1",
     "description": "Firecrawl MCP server. Search, scrape and interact with the web, plus Firecrawl Alexandria, our library of everything else. Works with Firecrawl Cloud or a self-hosted instance.",
@@ -1825,21 +1855,6 @@
     "npm": "https://www.npmjs.com/package/firecrawl-mcp"
   },
   {
-    "name": "@mcp-use/cli",
-    "version": "5.6.2",
-    "description": "Prebuilt CLI, development server, and build pipeline for mcp-use",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "cli"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 187226,
-    "date": "2026-12-08T22:42:07.248Z",
-    "repository": "git+https://github.com/mcp-use/mcp-use.git",
-    "npm": "https://www.npmjs.com/package/@mcp-use/cli"
-  },
-  {
     "name": "nx-mcp",
     "version": "0.25.4",
     "description": "A Model Context Protocol server implementation for Nx",
@@ -1857,52 +1872,6 @@
     "date": "2026-11-18T16:46:39.036Z",
     "repository": "git+https://github.com/nrwl/nx-console.git",
     "npm": "https://www.npmjs.com/package/nx-mcp"
-  },
-  {
-    "name": "@sap-ux/fiori-docs-embeddings",
-    "version": "1.3.0",
-    "description": "SAP Fiori documentation indexing",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "sap",
-      "fiori",
-      "documentation",
-      "indexing"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 347426,
-    "date": "2026-11-18T09:15:04.105Z",
-    "repository": "https://github.com/SAP/open-ux-tools.git",
-    "npm": "https://www.npmjs.com/package/@sap-ux/fiori-docs-embeddings"
-  },
-  {
-    "name": "agentic-flow",
-    "version": "3.5.5",
-    "description": "AI agents runtime and meta-harness: routes each query to a cost-optimal model (LLM routing), evolves its own harness and orchestrates coding agents over MCP.",
-    "keywords": [
-      "ai-agents",
-      "llm-routing",
-      "agent-orchestration",
-      "coding-agent",
-      "self-learning",
-      "mcp",
-      "agentic-flow",
-      "metaharness",
-      "agent-harness",
-      "ai",
-      "agentic-ai",
-      "swarm",
-      "anthropic",
-      "automation",
-      "autonomous-agents",
-      "claude"
-    ],
-    "publisher": "ruvnet",
-    "downloads": 433411,
-    "date": "2026-11-11T22:25:31.149Z",
-    "repository": "git+https://github.com/ruvnet/agentic-flow.git",
-    "npm": "https://www.npmjs.com/package/agentic-flow"
   },
   {
     "name": "@tobilu/qmd",
@@ -1926,10 +1895,45 @@
       "llm"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 336095,
+    "downloads": 337436,
     "date": "2026-11-18T03:51:09.054Z",
     "repository": "git+https://github.com/tobi/qmd.git",
     "npm": "https://www.npmjs.com/package/@tobilu/qmd"
+  },
+  {
+    "name": "kordoc",
+    "version": "4.25.81",
+    "description": "Parse Korean documents (HWP3-5, HWPX, HWPML, PDF, XLS(X), DOCX) to Markdown — CLI + MCP server with lossless patch/roundtrip, form-filler, document diff, print & layout-preserving SVG renderer",
+    "keywords": [
+      "hwp",
+      "hwpx",
+      "hancom",
+      "hangul",
+      "korean",
+      "document",
+      "parser",
+      "pdf",
+      "xls",
+      "xlsx",
+      "biff8",
+      "docx",
+      "markdown",
+      "converter",
+      "ocr",
+      "mcp",
+      "model-context-protocol",
+      "print",
+      "puppeteer",
+      "hwp-to-markdown",
+      "pdf-to-markdown",
+      "rag",
+      "mcp-server"
+    ],
+    "publisher": "chrisryugj",
+    "downloads": 427091,
+    "date": "2026-12-11T22:20:58.448Z",
+    "repository": "git+https://github.com/chrisryugj/kordoc.git",
+    "npm": "https://www.npmjs.com/package/kordoc"
   },
   {
     "name": "@claude-flow/shared",
@@ -1992,39 +1996,66 @@
     "npm": "https://www.npmjs.com/package/rapidoc"
   },
   {
-    "name": "kordoc",
-    "version": "4.25.76",
-    "description": "Parse Korean documents (HWP3-5, HWPX, HWPML, PDF, XLS(X), DOCX) to Markdown — CLI + MCP server with lossless patch/roundtrip, form-filler, document diff, print & layout-preserving SVG renderer",
+    "name": "agentic-flow",
+    "version": "3.5.5",
+    "description": "AI agents runtime and meta-harness: routes each query to a cost-optimal model (LLM routing), evolves its own harness and orchestrates coding agents over MCP.",
     "keywords": [
-      "hwp",
-      "hwpx",
-      "hancom",
-      "hangul",
-      "korean",
-      "document",
-      "parser",
-      "pdf",
-      "xls",
-      "xlsx",
-      "biff8",
-      "docx",
-      "markdown",
-      "converter",
-      "ocr",
+      "ai-agents",
+      "llm-routing",
+      "agent-orchestration",
+      "coding-agent",
+      "self-learning",
+      "mcp",
+      "agentic-flow",
+      "metaharness",
+      "agent-harness",
+      "ai",
+      "agentic-ai",
+      "swarm",
+      "anthropic",
+      "automation",
+      "autonomous-agents",
+      "claude"
+    ],
+    "publisher": "ruvnet",
+    "downloads": 413412,
+    "date": "2026-11-11T22:25:31.149Z",
+    "repository": "git+https://github.com/ruvnet/agentic-flow.git",
+    "npm": "https://www.npmjs.com/package/agentic-flow"
+  },
+  {
+    "name": "@aikidosec/mcp",
+    "version": "1.0.37",
+    "description": "Aikido MCP server",
+    "keywords": [
+      "aikido",
+      "mcp",
+      "server",
+      "security"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 416217,
+    "date": "2026-12-10T11:11:08.356Z",
+    "repository": "https://www.npmjs.com/package/@aikidosec/mcp",
+    "npm": "https://www.npmjs.com/package/@aikidosec/mcp"
+  },
+  {
+    "name": "@sap-ux/fiori-docs-embeddings",
+    "version": "1.3.0",
+    "description": "SAP Fiori documentation indexing",
+    "keywords": [
       "mcp",
       "model-context-protocol",
-      "print",
-      "puppeteer",
-      "hwp-to-markdown",
-      "pdf-to-markdown",
-      "rag",
-      "mcp-server"
+      "sap",
+      "fiori",
+      "documentation",
+      "indexing"
     ],
-    "publisher": "chrisryugj",
-    "downloads": 417703,
-    "date": "2026-12-10T19:48:26.316Z",
-    "repository": "git+https://github.com/chrisryugj/kordoc.git",
-    "npm": "https://www.npmjs.com/package/kordoc"
+    "publisher": "GitHub Actions",
+    "downloads": 349315,
+    "date": "2026-11-18T09:15:04.105Z",
+    "repository": "https://github.com/SAP/open-ux-tools.git",
+    "npm": "https://www.npmjs.com/package/@sap-ux/fiori-docs-embeddings"
   },
   {
     "name": "n8n-nodes-mcp",
@@ -2040,26 +2071,24 @@
       "mcp-client-n8n-node-package"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 319713,
+    "downloads": 306558,
     "date": "2026-01-02T02:49:12.359Z",
     "repository": "git+https://github.com/nerding-io/n8n-nodes-mcp.git",
     "npm": "https://www.npmjs.com/package/n8n-nodes-mcp"
   },
   {
-    "name": "@aikidosec/mcp",
-    "version": "1.0.37",
-    "description": "Aikido MCP server",
+    "name": "@hubspot/mcp-server",
+    "version": "0.4.0",
+    "description": "MCP Server for developers building HubSpot Apps",
     "keywords": [
-      "aikido",
       "mcp",
-      "server",
-      "security"
+      "hubspot"
     ],
-    "publisher": "GitHub Actions",
-    "downloads": 412596,
-    "date": "2026-12-10T11:11:08.356Z",
-    "repository": "https://www.npmjs.com/package/@aikidosec/mcp",
-    "npm": "https://www.npmjs.com/package/@aikidosec/mcp"
+    "publisher": "jedeen-hs",
+    "downloads": 304151,
+    "date": "2025-06-18T16:19:19.753Z",
+    "repository": "https://www.npmjs.com/package/@hubspot/mcp-server",
+    "npm": "https://www.npmjs.com/package/@hubspot/mcp-server"
   },
   {
     "name": "@google/stitch-sdk",
@@ -2077,6 +2106,73 @@
     "date": "2026-05-12T20:46:51.762Z",
     "repository": "git+https://github.com/google-labs-code/stitch-sdk.git",
     "npm": "https://www.npmjs.com/package/@google/stitch-sdk"
+  },
+  {
+    "name": "@imgly/codesign-mcp",
+    "version": "0.9.0",
+    "description": "A real design engine for your AI agent: generate designs, print-ready PDFs and videos with audio, over MCP.",
+    "keywords": [
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ai-agent",
+      "design",
+      "graphic-design",
+      "design-automation",
+      "pdf",
+      "print",
+      "svg",
+      "video",
+      "mp4",
+      "audio",
+      "animation",
+      "cesdk",
+      "imgly"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 316871,
+    "date": "2026-11-30T11:53:37.677Z",
+    "repository": "git+https://github.com/imgly/imgly-codesign.git",
+    "npm": "https://www.npmjs.com/package/@imgly/codesign-mcp"
+  },
+  {
+    "name": "@zernio/node",
+    "version": "0.4.66",
+    "description": "The official Node.js library for the Zernio API: marketing infrastructure for agents (posting, inbox, ads, analytics, SMS/WhatsApp/calls, conversions)",
+    "keywords": [
+      "zernio",
+      "marketing",
+      "messaging",
+      "inbox",
+      "ads",
+      "analytics",
+      "whatsapp",
+      "sms",
+      "conversions",
+      "mcp",
+      "ai-agents",
+      "social-media",
+      "scheduling",
+      "api",
+      "sdk",
+      "instagram",
+      "tiktok",
+      "youtube",
+      "linkedin",
+      "twitter",
+      "x",
+      "facebook",
+      "pinterest",
+      "threads",
+      "bluesky",
+      "snapchat",
+      "telegram"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 308328,
+    "date": "2026-12-12T01:23:30.310Z",
+    "repository": "git+https://github.com/zernio-dev/zernio-node.git",
+    "npm": "https://www.npmjs.com/package/@zernio/node"
   },
   {
     "name": "@nitrostack/core",
@@ -2120,39 +2216,40 @@
     "npm": "https://www.npmjs.com/package/@nitrostack/widgets"
   },
   {
-    "name": "@apify/actors-mcp-server",
-    "version": "0.24.0",
-    "description": "Apify MCP Server",
+    "name": "@ui5/mcp-server",
+    "version": "0.3.3",
+    "description": "MCP server for SAPUI5/OpenUI5 development",
     "keywords": [
-      "apify",
-      "mcp",
-      "server",
-      "actors",
-      "model context protocol"
+      "openui5",
+      "sapui5",
+      "ui5",
+      "development",
+      "mcp"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 158684,
-    "date": "2026-12-10T14:13:51.218Z",
-    "repository": "https://github.com/apify/apify-mcp-server.git",
-    "npm": "https://www.npmjs.com/package/@apify/actors-mcp-server"
+    "downloads": 373470,
+    "date": "2026-11-10T14:56:29.668Z",
+    "repository": "git+https://github.com/UI5/mcp-server.git",
+    "npm": "https://www.npmjs.com/package/@ui5/mcp-server"
   },
   {
-    "name": "@hubspot/mcp-server",
-    "version": "0.4.0",
-    "description": "MCP Server for developers building HubSpot Apps",
+    "name": "@azure/mcp-win32-x64",
+    "version": "3.0.3",
+    "description": "Azure MCP Server - Model Context Protocol implementation for Azure, for win32 on x64",
     "keywords": [
+      "azure",
       "mcp",
-      "hubspot"
+      "model-context-protocol"
     ],
-    "publisher": "jedeen-hs",
-    "downloads": 303947,
-    "date": "2025-06-18T16:19:19.753Z",
-    "repository": "https://www.npmjs.com/package/@hubspot/mcp-server",
-    "npm": "https://www.npmjs.com/package/@hubspot/mcp-server"
+    "publisher": "microsoft1es",
+    "downloads": 404559,
+    "date": "2026-12-08T21:20:25.973Z",
+    "repository": "git+https://github.com/microsoft/mcp.git",
+    "npm": "https://www.npmjs.com/package/@azure/mcp-win32-x64"
   },
   {
     "name": "metaharness",
-    "version": "0.4.26",
+    "version": "0.4.27",
     "description": "Scaffold, check and score a custom AI agent harness for Claude Code, Codex, Copilot, GitHub Actions and six more hosts: `npx metaharness new <name>`, then `harness doctor` and `harness score`.",
     "keywords": [
       "metaharness",
@@ -2177,98 +2274,81 @@
       "provenance"
     ],
     "publisher": "ruvnet",
-    "downloads": 320386,
-    "date": "2026-12-08T18:25:29.000Z",
+    "downloads": 309491,
+    "date": "2026-12-11T15:13:53.000Z",
     "repository": "git+https://github.com/ruvnet/metaharness.git",
     "npm": "https://www.npmjs.com/package/metaharness"
   },
   {
-    "name": "@zernio/node",
-    "version": "0.4.24",
-    "description": "The official Node.js library for the Zernio API: marketing infrastructure for agents (posting, inbox, ads, analytics, SMS/WhatsApp/calls, conversions)",
+    "name": "@apify/actors-mcp-server",
+    "version": "0.24.0",
+    "description": "Apify MCP Server",
     "keywords": [
-      "zernio",
-      "marketing",
-      "messaging",
-      "inbox",
-      "ads",
-      "analytics",
-      "whatsapp",
-      "sms",
-      "conversions",
+      "apify",
       "mcp",
-      "ai-agents",
-      "social-media",
-      "scheduling",
+      "server",
+      "actors",
+      "model context protocol"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 157624,
+    "date": "2026-12-10T14:13:51.218Z",
+    "repository": "https://github.com/apify/apify-mcp-server.git",
+    "npm": "https://www.npmjs.com/package/@apify/actors-mcp-server"
+  },
+  {
+    "name": "@anyproto/anytype-mcp",
+    "version": "2.0.3",
+    "description": "Official MCP server for Anytype API",
+    "keywords": [
+      "anytype",
       "api",
-      "sdk",
-      "instagram",
-      "tiktok",
-      "youtube",
-      "linkedin",
-      "twitter",
-      "x",
-      "facebook",
-      "pinterest",
-      "threads",
-      "bluesky",
-      "snapchat",
-      "telegram"
+      "mcp",
+      "server"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 301987,
-    "date": "2026-12-11T06:20:36.812Z",
-    "repository": "git+https://github.com/zernio-dev/zernio-node.git",
-    "npm": "https://www.npmjs.com/package/@zernio/node"
+    "downloads": 146975,
+    "date": "2026-11-18T11:28:56.370Z",
+    "repository": "git+https://github.com/anyproto/anytype-mcp.git",
+    "npm": "https://www.npmjs.com/package/@anyproto/anytype-mcp"
   },
   {
-    "name": "@imgly/codesign-mcp",
-    "version": "0.9.0",
-    "description": "A real design engine for your AI agent: generate designs, print-ready PDFs and videos with audio, over MCP.",
+    "name": "@shopify/dev-mcp",
+    "version": "1.19.7",
+    "description": "A command line tool for setting up Shopify Dev MCP server",
     "keywords": [
       "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "ai-agent",
-      "design",
-      "graphic-design",
-      "design-automation",
-      "pdf",
-      "print",
-      "svg",
-      "video",
-      "mp4",
-      "audio",
-      "animation",
-      "cesdk",
-      "imgly"
+      "modelcontextprotocol",
+      "shopify"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 315036,
-    "date": "2026-11-30T11:53:37.677Z",
-    "repository": "git+https://github.com/imgly/imgly-codesign.git",
-    "npm": "https://www.npmjs.com/package/@imgly/codesign-mcp"
+    "downloads": 371856,
+    "date": "2026-12-11T15:56:54.380Z",
+    "repository": "https://www.npmjs.com/package/@shopify/dev-mcp",
+    "npm": "https://www.npmjs.com/package/@shopify/dev-mcp"
   },
   {
-    "name": "@ui5/mcp-server",
-    "version": "0.3.3",
-    "description": "MCP server for SAPUI5/OpenUI5 development",
+    "name": "mcp-schema-guard",
+    "version": "1.4.3",
+    "description": "Zero-dependency JSON-RPC 2.0 and MCP stdio transport frame validator and schema sanitizer",
     "keywords": [
-      "openui5",
-      "sapui5",
-      "ui5",
-      "development",
-      "mcp"
+      "mcp",
+      "model-context-protocol",
+      "json-rpc",
+      "stdio",
+      "validator",
+      "schema",
+      "security"
     ],
-    "publisher": "GitHub Actions",
-    "downloads": 371405,
-    "date": "2026-11-10T14:56:29.668Z",
-    "repository": "git+https://github.com/UI5/mcp-server.git",
-    "npm": "https://www.npmjs.com/package/@ui5/mcp-server"
+    "publisher": "madebymedev",
+    "downloads": 262539,
+    "date": "2026-12-05T05:51:08.479Z",
+    "repository": "git+https://github.com/madebymedev/mcp-schema-guard.git",
+    "npm": "https://www.npmjs.com/package/mcp-schema-guard"
   },
   {
     "name": "@letoribo/mcp-graphql-enhanced",
-    "version": "5.1.3",
+    "version": "5.1.4",
     "description": "Enhanced MCP server for GraphQL with dynamic headers and robust variables parsing — a drop-in replacement for mcp-graphql.",
     "keywords": [
       "mcp",
@@ -2281,14 +2361,14 @@
       "federated-graphql"
     ],
     "publisher": "letoribo",
-    "downloads": 287224,
-    "date": "2026-12-10T23:32:45.837Z",
+    "downloads": 286958,
+    "date": "2026-12-12T02:33:36.817Z",
     "repository": "git+https://github.com/letoribo/mcp-graphql-enhanced.git",
     "npm": "https://www.npmjs.com/package/@letoribo/mcp-graphql-enhanced"
   },
   {
     "name": "ruflo",
-    "version": "3.85.6",
+    "version": "3.87.0",
     "description": "Ruflo - Enterprise AI agent orchestration platform. Deploy 60+ specialized agents in coordinated swarms with self-learning, fault-tolerant consensus, vector memory, and MCP integration",
     "keywords": [
       "ruflo",
@@ -2313,117 +2393,10 @@
       "mcp-server"
     ],
     "publisher": "ruvnet",
-    "downloads": 286013,
-    "date": "2026-12-10T14:26:42.695Z",
+    "downloads": 285096,
+    "date": "2026-12-11T18:02:50.028Z",
     "repository": "git+https://github.com/ruvnet/ruflo.git",
     "npm": "https://www.npmjs.com/package/ruflo"
-  },
-  {
-    "name": "@anyproto/anytype-mcp",
-    "version": "2.0.3",
-    "description": "Official MCP server for Anytype API",
-    "keywords": [
-      "anytype",
-      "api",
-      "mcp",
-      "server"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 146975,
-    "date": "2026-11-18T11:28:56.370Z",
-    "repository": "git+https://github.com/anyproto/anytype-mcp.git",
-    "npm": "https://www.npmjs.com/package/@anyproto/anytype-mcp"
-  },
-  {
-    "name": "@azure/mcp-win32-x64",
-    "version": "3.0.3",
-    "description": "Azure MCP Server - Model Context Protocol implementation for Azure, for win32 on x64",
-    "keywords": [
-      "azure",
-      "mcp",
-      "model-context-protocol"
-    ],
-    "publisher": "microsoft1es",
-    "downloads": 385493,
-    "date": "2026-12-08T21:20:25.973Z",
-    "repository": "git+https://github.com/microsoft/mcp.git",
-    "npm": "https://www.npmjs.com/package/@azure/mcp-win32-x64"
-  },
-  {
-    "name": "n8n-nodes-mcp-client",
-    "version": "0.2.12",
-    "description": "4Runr's custom MCP Client node for n8n — connects to a self-hosted MCP server via SSE and streams tool definitions to n8n AI Agents.",
-    "keywords": [
-      "n8n",
-      "4Runr",
-      "mcp",
-      "automation",
-      "ai-agent",
-      "custom-node",
-      "sse"
-    ],
-    "publisher": "kyanbergeron.4runr",
-    "downloads": 276576,
-    "date": "2025-05-17T23:55:22.533Z",
-    "repository": "git+https://github.com/KyanBergeron4Runr/4Runr-N8N-MCP-Node.git",
-    "npm": "https://www.npmjs.com/package/n8n-nodes-mcp-client"
-  },
-  {
-    "name": "slack-mcp-server",
-    "version": "1.3.0",
-    "description": "Model Context Protocol (MCP) server for Slack Workspaces. This integration supports both Stdio and SSE transports, proxy settings and does not require any permissions or bots being created or approved by Workspace admins",
-    "keywords": [
-      "mcp",
-      "slack",
-      "slack-api",
-      "model context protocol",
-      "model",
-      "context",
-      "protocol"
-    ],
-    "publisher": "korotovsky",
-    "downloads": 271720,
-    "date": "2026-05-14T22:55:54.869Z",
-    "repository": "git+https://github.com/korotovsky/slack-mcp-server.git",
-    "npm": "https://www.npmjs.com/package/slack-mcp-server"
-  },
-  {
-    "name": "mcp-schema-guard",
-    "version": "1.4.3",
-    "description": "Zero-dependency JSON-RPC 2.0 and MCP stdio transport frame validator and schema sanitizer",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "json-rpc",
-      "stdio",
-      "validator",
-      "schema",
-      "security"
-    ],
-    "publisher": "madebymedev",
-    "downloads": 262539,
-    "date": "2026-12-05T05:51:08.479Z",
-    "repository": "git+https://github.com/madebymedev/mcp-schema-guard.git",
-    "npm": "https://www.npmjs.com/package/mcp-schema-guard"
-  },
-  {
-    "name": "pi-mcp-extension",
-    "version": "1.16.12",
-    "description": "Full-featured, lightweight MCP extension for the Pi coding agent: stdio, SSE & Streamable HTTP transports, OAuth 2.1 (PKCE + DCR), lazy/eager lifecycles — minimal dependencies, zero bloat.",
-    "keywords": [
-      "pi-package",
-      "mcp",
-      "model-context-protocol",
-      "pi",
-      "pi-extension",
-      "ai-agent",
-      "tool-bridge"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 261380,
-    "date": "2026-12-11T08:18:50.193Z",
-    "repository": "git+https://github.com/irahardianto/pi-mcp-extension.git",
-    "npm": "https://www.npmjs.com/package/pi-mcp-extension"
   },
   {
     "name": "cline",
@@ -2467,6 +2440,93 @@
     "npm": "https://www.npmjs.com/package/@modelcontextprotocol/fastify"
   },
   {
+    "name": "n8n-nodes-mcp-client",
+    "version": "0.2.12",
+    "description": "4Runr's custom MCP Client node for n8n — connects to a self-hosted MCP server via SSE and streams tool definitions to n8n AI Agents.",
+    "keywords": [
+      "n8n",
+      "4Runr",
+      "mcp",
+      "automation",
+      "ai-agent",
+      "custom-node",
+      "sse"
+    ],
+    "publisher": "kyanbergeron.4runr",
+    "downloads": 276576,
+    "date": "2025-05-17T23:55:22.533Z",
+    "repository": "git+https://github.com/KyanBergeron4Runr/4Runr-N8N-MCP-Node.git",
+    "npm": "https://www.npmjs.com/package/n8n-nodes-mcp-client"
+  },
+  {
+    "name": "slack-mcp-server",
+    "version": "1.3.0",
+    "description": "Model Context Protocol (MCP) server for Slack Workspaces. This integration supports both Stdio and SSE transports, proxy settings and does not require any permissions or bots being created or approved by Workspace admins",
+    "keywords": [
+      "mcp",
+      "slack",
+      "slack-api",
+      "model context protocol",
+      "model",
+      "context",
+      "protocol"
+    ],
+    "publisher": "korotovsky",
+    "downloads": 271720,
+    "date": "2026-05-14T22:55:54.869Z",
+    "repository": "git+https://github.com/korotovsky/slack-mcp-server.git",
+    "npm": "https://www.npmjs.com/package/slack-mcp-server"
+  },
+  {
+    "name": "pi-mcp-extension",
+    "version": "1.16.13",
+    "description": "Full-featured, lightweight MCP extension for the Pi coding agent: stdio, SSE & Streamable HTTP transports, OAuth 2.1 (PKCE + DCR), lazy/eager lifecycles — minimal dependencies, zero bloat.",
+    "keywords": [
+      "pi-package",
+      "mcp",
+      "model-context-protocol",
+      "pi",
+      "pi-extension",
+      "ai-agent",
+      "tool-bridge"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 240939,
+    "date": "2026-12-11T11:42:29.743Z",
+    "repository": "git+https://github.com/irahardianto/pi-mcp-extension.git",
+    "npm": "https://www.npmjs.com/package/pi-mcp-extension"
+  },
+  {
+    "name": "@expo/agent-cli",
+    "version": "1.0.45",
+    "description": "Agent-native CLI on top of the Expo CLI family",
+    "keywords": [
+      "agent",
+      "expo",
+      "mcp",
+      "skills"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 237717,
+    "date": "2026-12-11T14:44:10.461Z",
+    "repository": "git+https://github.com/expo/expo-agent-cli.git",
+    "npm": "https://www.npmjs.com/package/@expo/agent-cli"
+  },
+  {
+    "name": "@eslint/mcp",
+    "version": "0.3.17",
+    "description": "MCP server for ESLint",
+    "keywords": [
+      "eslint",
+      "mcp"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 300012,
+    "date": "2026-11-18T15:55:06.198Z",
+    "repository": "git+https://github.com/eslint/rewrite.git",
+    "npm": "https://www.npmjs.com/package/@eslint/mcp"
+  },
+  {
     "name": "mcp-evals",
     "version": "2.0.1",
     "description": "GitHub Action for evaluating MCP server tool calls using LLM-based scoring",
@@ -2477,25 +2537,29 @@
       "llm"
     ],
     "publisher": "mclenhard",
-    "downloads": 256951,
+    "downloads": 255680,
     "date": "2025-06-28T16:02:02.022Z",
     "repository": "git+https://github.com/mclenhard/mcp-evals.git",
     "npm": "https://www.npmjs.com/package/mcp-evals"
   },
   {
-    "name": "@shopify/dev-mcp",
-    "version": "1.19.6",
-    "description": "A command line tool for setting up Shopify Dev MCP server",
+    "name": "xcodebuildmcp",
+    "version": "2.7.0",
+    "description": "XcodeBuildMCP is a Model Context Protocol server that provides tools for Xcode project management, simulator management, and app utilities.",
     "keywords": [
+      "xcodebuild",
       "mcp",
       "modelcontextprotocol",
-      "shopify"
+      "xcode",
+      "ios",
+      "macos",
+      "simulator"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 348236,
-    "date": "2026-12-11T01:53:54.167Z",
-    "repository": "https://www.npmjs.com/package/@shopify/dev-mcp",
-    "npm": "https://www.npmjs.com/package/@shopify/dev-mcp"
+    "downloads": 315923,
+    "date": "2026-07-23T14:07:49.017Z",
+    "repository": "git+https://github.com/getsentry/XcodeBuildMCP.git",
+    "npm": "https://www.npmjs.com/package/xcodebuildmcp"
   },
   {
     "name": "configure",
@@ -2514,7 +2578,7 @@
       "sdk"
     ],
     "publisher": "manueldav2",
-    "downloads": 129137,
+    "downloads": 123742,
     "date": "2026-11-04T04:38:55.667Z",
     "repository": "git+https://github.com/christiansancheta/memory-link.git",
     "npm": "https://www.npmjs.com/package/configure"
@@ -2544,71 +2608,6 @@
     "npm": "https://www.npmjs.com/package/agnix"
   },
   {
-    "name": "xcodebuildmcp",
-    "version": "2.7.0",
-    "description": "XcodeBuildMCP is a Model Context Protocol server that provides tools for Xcode project management, simulator management, and app utilities.",
-    "keywords": [
-      "xcodebuild",
-      "mcp",
-      "modelcontextprotocol",
-      "xcode",
-      "ios",
-      "macos",
-      "simulator"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 315923,
-    "date": "2026-07-23T14:07:49.017Z",
-    "repository": "git+https://github.com/getsentry/XcodeBuildMCP.git",
-    "npm": "https://www.npmjs.com/package/xcodebuildmcp"
-  },
-  {
-    "name": "@eslint/mcp",
-    "version": "0.3.17",
-    "description": "MCP server for ESLint",
-    "keywords": [
-      "eslint",
-      "mcp"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 288725,
-    "date": "2026-11-18T15:55:06.198Z",
-    "repository": "git+https://github.com/eslint/rewrite.git",
-    "npm": "https://www.npmjs.com/package/@eslint/mcp"
-  },
-  {
-    "name": "@expo/agent-cli",
-    "version": "1.0.44",
-    "description": "Agent-native CLI on top of the Expo CLI family",
-    "keywords": [
-      "agent",
-      "expo",
-      "mcp",
-      "skills"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 224673,
-    "date": "2026-12-10T14:19:40.774Z",
-    "repository": "git+https://github.com/expo/expo-agent-cli.git",
-    "npm": "https://www.npmjs.com/package/@expo/agent-cli"
-  },
-  {
-    "name": "@smthrs/mcp",
-    "version": "1.0.0-rc.3",
-    "description": "Model Context Protocol client and flow adapter: projects a remote MCP server's tools as ordinary FlowBinding.Source entries",
-    "keywords": [
-      "typescript",
-      "effect",
-      "mcp",
-      "flow-registry"
-    ],
-    "publisher": "fucory",
-    "downloads": 118400,
-    "date": "2026-10-09T23:08:30.316Z",
-    "repository": "https://github.com/smithersai/smithers.git",
-    "npm": "https://www.npmjs.com/package/@smthrs/mcp"
-  },
-  {
     "name": "@tacticlaunch/mcp-linear",
     "version": "1.4.6",
     "description": "A Model Context Protocol (MCP) server implementation for the Linear GraphQL API that enables AI assistants to manage Linear projects and search issues by text, state, and date.",
@@ -2622,10 +2621,54 @@
       "project-management"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 305008,
+    "downloads": 305273,
     "date": "2026-11-13T18:46:45.831Z",
     "repository": "git+https://github.com/tacticlaunch/mcp-linear.git",
     "npm": "https://www.npmjs.com/package/@tacticlaunch/mcp-linear"
+  },
+  {
+    "name": "@mcp-use/inspector",
+    "version": "20.4.3",
+    "description": "MCP Inspector - A tool for inspecting and debugging MCP servers",
+    "keywords": [
+      "mcp",
+      "inspector",
+      "debug",
+      "tools"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 216875,
+    "date": "2026-12-11T21:20:33.607Z",
+    "repository": "git+https://github.com/mcp-use/mcp-use.git",
+    "npm": "https://www.npmjs.com/package/@mcp-use/inspector"
+  },
+  {
+    "name": "context-mode",
+    "version": "2.2.14",
+    "description": "Context window saver for 11 coding agents. Local and free: sandboxed code execution, FTS5 search, session continuity.",
+    "keywords": [
+      "claude-code",
+      "codex",
+      "gemini-cli",
+      "qwen-code",
+      "copilot-cli",
+      "vscode",
+      "opencode",
+      "pi",
+      "kiro",
+      "zcode",
+      "omp",
+      "mcp",
+      "context-window",
+      "sandbox",
+      "fts5",
+      "pi-package"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 268468,
+    "date": "2026-12-11T20:24:00.599Z",
+    "repository": "git+https://github.com/mksglu/context-mode.git",
+    "npm": "https://www.npmjs.com/package/context-mode"
   },
   {
     "name": "dynoxide",
@@ -2650,22 +2693,6 @@
     "npm": "https://www.npmjs.com/package/dynoxide"
   },
   {
-    "name": "@mcp-use/inspector",
-    "version": "20.4.2",
-    "description": "MCP Inspector - A tool for inspecting and debugging MCP servers",
-    "keywords": [
-      "mcp",
-      "inspector",
-      "debug",
-      "tools"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 211644,
-    "date": "2026-12-08T22:42:38.738Z",
-    "repository": "git+https://github.com/mcp-use/mcp-use.git",
-    "npm": "https://www.npmjs.com/package/@mcp-use/inspector"
-  },
-  {
     "name": "gitnexus",
     "version": "1.6.12",
     "description": "Graph-powered code intelligence for AI agents. Index any codebase, query via MCP or CLI.",
@@ -2683,10 +2710,67 @@
       "codebase-indexing"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 263696,
+    "downloads": 262184,
     "date": "2026-09-12T21:39:39.080Z",
     "repository": "git+https://github.com/abhigyanpatwari/GitNexus.git",
     "npm": "https://www.npmjs.com/package/gitnexus"
+  },
+  {
+    "name": "mcp-vision-server",
+    "version": "0.2.0",
+    "description": "MCP stdio server for image recognition via an existing vision model",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "vision",
+      "ocr",
+      "multimodal"
+    ],
+    "publisher": "coder-ay",
+    "downloads": 222798,
+    "date": "2026-09-16T03:40:20.447Z",
+    "repository": "git+https://github.com/goehou/mcp-vision-server.git",
+    "npm": "https://www.npmjs.com/package/mcp-vision-server"
+  },
+  {
+    "name": "dsh-windows-parallel-mcp",
+    "version": "0.26.0",
+    "description": "Drive a Windows window quietly by default and visibly on request: one tool, nineteen actions (windows, status, click, type, focus, snapshot, screenshot, preview, get, wait, launch, clipboard, window, key, scroll, hover, drag, mouse, sequence), a channel d",
+    "keywords": [
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "windows",
+      "parallel",
+      "hwnd",
+      "ui-automation",
+      "mcp",
+      "mcp-server",
+      "stdio",
+      "computer-use"
+    ],
+    "publisher": "drscrewdriver",
+    "downloads": 219729,
+    "date": "2026-12-11T20:00:00.295Z",
+    "repository": "git+https://github.com/drscrewdriver/dsh-windows-parallel-mcp.git",
+    "npm": "https://www.npmjs.com/package/dsh-windows-parallel-mcp"
+  },
+  {
+    "name": "mcp-use",
+    "version": "2.13.3",
+    "description": "MCP framework and CLI built on the official v2 SDK",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "server",
+      "typescript"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 219091,
+    "date": "2026-12-11T21:20:33.678Z",
+    "repository": "git+https://github.com/mcp-use/mcp-use.git",
+    "npm": "https://www.npmjs.com/package/mcp-use"
   },
   {
     "name": "polotno",
@@ -2711,71 +2795,10 @@
       "agent-skills"
     ],
     "publisher": "lavrton",
-    "downloads": 204762,
+    "downloads": 199037,
     "date": "2026-12-07T14:04:01.987Z",
     "repository": "git+https://github.com/polotno-project/polotno.git",
     "npm": "https://www.npmjs.com/package/polotno"
-  },
-  {
-    "name": "mcp-use",
-    "version": "2.13.2",
-    "description": "MCP framework and CLI built on the official v2 SDK",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "server",
-      "typescript"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 207791,
-    "date": "2026-12-08T22:42:37.982Z",
-    "repository": "git+https://github.com/mcp-use/mcp-use.git",
-    "npm": "https://www.npmjs.com/package/mcp-use"
-  },
-  {
-    "name": "mcp-vision-server",
-    "version": "0.2.0",
-    "description": "MCP stdio server for image recognition via an existing vision model",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "vision",
-      "ocr",
-      "multimodal"
-    ],
-    "publisher": "coder-ay",
-    "downloads": 222798,
-    "date": "2026-09-16T03:40:20.447Z",
-    "repository": "git+https://github.com/goehou/mcp-vision-server.git",
-    "npm": "https://www.npmjs.com/package/mcp-vision-server"
-  },
-  {
-    "name": "context-mode",
-    "version": "2.2.12",
-    "description": "Context window saver for 11 coding agents. Local and free: sandboxed code execution, FTS5 search, session continuity.",
-    "keywords": [
-      "claude-code",
-      "codex",
-      "gemini-cli",
-      "qwen-code",
-      "copilot-cli",
-      "vscode",
-      "opencode",
-      "pi",
-      "kiro",
-      "zcode",
-      "omp",
-      "mcp",
-      "context-window",
-      "sandbox",
-      "fts5",
-      "pi-package"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 257891,
-    "date": "2026-12-10T11:30:37.815Z",
-    "repository": "git+https://github.com/mksglu/context-mode.git",
-    "npm": "https://www.npmjs.com/package/context-mode"
   },
   {
     "name": "kubernetes-mcp-server",
@@ -2791,99 +2814,10 @@
       "protocol"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 248051,
+    "downloads": 249261,
     "date": "2026-12-07T16:12:34.945Z",
     "repository": "git+https://github.com/containers/kubernetes-mcp-server.git",
     "npm": "https://www.npmjs.com/package/kubernetes-mcp-server"
-  },
-  {
-    "name": "cotal-ai",
-    "version": "0.203.0",
-    "description": "Cotal — lateral agent coordination over NATS. Run `npx cotal-ai` for the CLI.",
-    "keywords": [
-      "cotal",
-      "agents",
-      "ai-agents",
-      "multi-agent",
-      "agent-communication",
-      "agent-coordination",
-      "agent-orchestration",
-      "swarm",
-      "pubsub",
-      "protocol",
-      "nats",
-      "jetstream",
-      "mcp",
-      "a2a"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 100993,
-    "date": "2026-12-11T04:55:33.912Z",
-    "repository": "git+https://github.com/Cotal-AI/Cotal.git",
-    "npm": "https://www.npmjs.com/package/cotal-ai"
-  },
-  {
-    "name": "agnost",
-    "version": "0.2.4",
-    "description": "Agnost AI SDK for MCP servers: sends tool calls, errors and latency to Agnost AI, which monitors AI agents in production.",
-    "keywords": [
-      "agnost",
-      "mcp",
-      "model-context-protocol",
-      "mcp-server",
-      "ai-agents",
-      "agent-monitoring",
-      "llm-observability",
-      "observability",
-      "opentelemetry",
-      "tool-calls"
-    ],
-    "publisher": "prrthh132",
-    "downloads": 238249,
-    "date": "2026-11-27T10:08:34.868Z",
-    "repository": "git+https://github.com/agnostai/agnostai.git",
-    "npm": "https://www.npmjs.com/package/agnost"
-  },
-  {
-    "name": "@serdnaley/metabase-mcp",
-    "version": "0.5.0",
-    "description": "Headless MCP server for Metabase: API-key auth (no OAuth), stdio or HTTP, 178 tools with toolsets, works on every Metabase tier",
-    "keywords": [
-      "metabase",
-      "mcp",
-      "model-context-protocol",
-      "ai",
-      "dashboards",
-      "metabase-mcp",
-      "mcp-server",
-      "bi",
-      "analytics",
-      "api-key",
-      "headless"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 191254,
-    "date": "2026-11-03T09:56:06.977Z",
-    "repository": "git+https://github.com/Serdnaley/metabase-mcp.git",
-    "npm": "https://www.npmjs.com/package/@serdnaley/metabase-mcp"
-  },
-  {
-    "name": "ctx7",
-    "version": "0.13.3",
-    "description": "Context7 CLI - Fetch documentation context and configure Context7",
-    "keywords": [
-      "context7",
-      "cli",
-      "ai",
-      "skills",
-      "documentation",
-      "mcp"
-    ],
-    "publisher": "fahreddin.ozcan",
-    "downloads": 229030,
-    "date": "2026-12-09T12:56:50.832Z",
-    "repository": "git+https://github.com/upstash/context7.git",
-    "npm": "https://www.npmjs.com/package/ctx7"
   },
   {
     "name": "@yawlabs/ctxlint",
@@ -2919,88 +2853,99 @@
       "agent-session"
     ],
     "publisher": "jeffyaw",
-    "downloads": 179985,
+    "downloads": 185460,
     "date": "2026-12-09T06:01:55.073Z",
     "repository": "git+https://github.com/YawLabs/ctxlint.git",
     "npm": "https://www.npmjs.com/package/@yawlabs/ctxlint"
   },
   {
-    "name": "dsh-windows-parallel-mcp",
-    "version": "0.25.1",
-    "description": "Drive a Windows window quietly by default and visibly on request: one tool, eleven actions (windows, status, click, type, focus, snapshot, screenshot, preview, launch, clipboard, window), a channel decision table that prefers the quiet door, a bounded sel",
+    "name": "agnost",
+    "version": "0.2.4",
+    "description": "Agnost AI SDK for MCP servers: sends tool calls, errors and latency to Agnost AI, which monitors AI agents in production.",
     "keywords": [
-      "deepseek",
-      "deepseek-harness",
-      "dsh",
-      "dsh-plugin",
-      "windows",
-      "parallel",
-      "hwnd",
-      "ui-automation",
+      "agnost",
       "mcp",
+      "model-context-protocol",
       "mcp-server",
-      "stdio",
-      "computer-use"
+      "ai-agents",
+      "agent-monitoring",
+      "llm-observability",
+      "observability",
+      "opentelemetry",
+      "tool-calls"
     ],
-    "publisher": "drscrewdriver",
-    "downloads": 194093,
-    "date": "2026-12-08T19:12:02.986Z",
-    "repository": "git+https://github.com/drscrewdriver/dsh-windows-parallel-mcp.git",
-    "npm": "https://www.npmjs.com/package/dsh-windows-parallel-mcp"
+    "publisher": "prrthh132",
+    "downloads": 234491,
+    "date": "2026-11-27T10:08:34.868Z",
+    "repository": "git+https://github.com/agnostai/agnostai.git",
+    "npm": "https://www.npmjs.com/package/agnost"
   },
   {
-    "name": "@drawio/mcp",
-    "version": "1.14.0",
-    "description": "Official draw.io MCP server for LLMs - Open diagrams in draw.io editor",
+    "name": "ctx7",
+    "version": "0.13.3",
+    "description": "Context7 CLI - Fetch documentation context and configure Context7",
     "keywords": [
+      "context7",
+      "cli",
+      "ai",
+      "skills",
+      "documentation",
+      "mcp"
+    ],
+    "publisher": "fahreddin.ozcan",
+    "downloads": 230788,
+    "date": "2026-12-09T12:56:50.832Z",
+    "repository": "git+https://github.com/upstash/context7.git",
+    "npm": "https://www.npmjs.com/package/ctx7"
+  },
+  {
+    "name": "cotal-ai",
+    "version": "0.203.5",
+    "description": "Cotal — lateral agent coordination over NATS. Run `npx cotal-ai` for the CLI.",
+    "keywords": [
+      "cotal",
+      "agents",
+      "ai-agents",
+      "multi-agent",
+      "agent-communication",
+      "agent-coordination",
+      "agent-orchestration",
+      "swarm",
+      "pubsub",
+      "protocol",
+      "nats",
+      "jetstream",
       "mcp",
-      "drawio",
-      "draw.io",
-      "diagrams",
-      "mermaid",
-      "csv",
-      "xml",
-      "llm",
-      "claude",
-      "anthropic"
+      "a2a"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 191337,
-    "date": "2026-12-04T16:36:08.952Z",
-    "repository": "git+https://github.com/jgraph/drawio-mcp.git",
-    "npm": "https://www.npmjs.com/package/@drawio/mcp"
+    "downloads": 102557,
+    "date": "2026-12-12T04:28:22.519Z",
+    "repository": "git+https://github.com/Cotal-AI/Cotal.git",
+    "npm": "https://www.npmjs.com/package/cotal-ai"
   },
   {
-    "name": "tavily-mcp",
-    "version": "0.2.22",
-    "description": "MCP server for advanced web search using Tavily",
+    "name": "@serdnaley/metabase-mcp",
+    "version": "0.5.0",
+    "description": "Headless MCP server for Metabase: API-key auth (no OAuth), stdio or HTTP, 178 tools with toolsets, works on every Metabase tier",
     "keywords": [
-      "tavily-mcp",
-      "tavily",
+      "metabase",
       "mcp",
-      "crawl",
       "model-context-protocol",
-      "websearch",
-      "claude",
-      "claude-desktop",
-      "search-api",
-      "web-search",
-      "ai-search",
-      "anthropic",
-      "real-time-search",
-      "search-tools",
-      "tavily-api",
-      "tavily-search",
-      "tavily-extract",
-      "web-extraction",
-      "data-extraction",
-      "search-integration"
+      "ai",
+      "dashboards",
+      "metabase-mcp",
+      "mcp-server",
+      "bi",
+      "analytics",
+      "api-key",
+      "headless"
     ],
-    "publisher": "yashbtavily",
-    "downloads": 92983,
-    "date": "2026-08-05T16:49:02.196Z",
-    "repository": "git+https://github.com/tavily-ai/tavily-mcp.git",
-    "npm": "https://www.npmjs.com/package/tavily-mcp"
+    "publisher": "GitHub Actions",
+    "downloads": 191254,
+    "date": "2026-11-03T09:56:06.977Z",
+    "repository": "git+https://github.com/Serdnaley/metabase-mcp.git",
+    "npm": "https://www.npmjs.com/package/@serdnaley/metabase-mcp"
   },
   {
     "name": "@procedures/client",
@@ -3030,8 +2975,30 @@
     "npm": "https://www.npmjs.com/package/@procedures/client"
   },
   {
+    "name": "@drawio/mcp",
+    "version": "1.14.0",
+    "description": "Official draw.io MCP server for LLMs - Open diagrams in draw.io editor",
+    "keywords": [
+      "mcp",
+      "drawio",
+      "draw.io",
+      "diagrams",
+      "mermaid",
+      "csv",
+      "xml",
+      "llm",
+      "claude",
+      "anthropic"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 185286,
+    "date": "2026-12-04T16:36:08.952Z",
+    "repository": "git+https://github.com/jgraph/drawio-mcp.git",
+    "npm": "https://www.npmjs.com/package/@drawio/mcp"
+  },
+  {
     "name": "dsh-free-search",
-    "version": "1.0.8",
+    "version": "1.0.9",
     "description": "Free web search for DeepSeek Harness: 44 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/",
     "keywords": [
       "deepseek-harness",
@@ -3073,8 +3040,8 @@
       "wsa"
     ],
     "publisher": "dddmuc",
-    "downloads": 170794,
-    "date": "2026-12-11T07:25:49.996Z",
+    "downloads": 171273,
+    "date": "2026-12-11T12:18:53.320Z",
     "repository": "git+https://github.com/DDDMUC/dsh-free-search.git",
     "npm": "https://www.npmjs.com/package/dsh-free-search"
   },
@@ -3094,111 +3061,10 @@
       "model-context-protocol"
     ],
     "publisher": "microsoft1es",
-    "downloads": 165982,
+    "downloads": 168337,
     "date": "2026-12-07T22:30:04.184Z",
     "repository": "https://www.npmjs.com/package/@microsoft/jsts-upgrade-assistant",
     "npm": "https://www.npmjs.com/package/@microsoft/jsts-upgrade-assistant"
-  },
-  {
-    "name": "n8n-mcp",
-    "version": "2.106.0",
-    "description": "MCP server that lets AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
-    "keywords": [
-      "n8n",
-      "mcp",
-      "model-context-protocol",
-      "ai",
-      "workflow",
-      "automation"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 209899,
-    "date": "2026-12-03T15:23:19.078Z",
-    "repository": "git+https://github.com/czlonkowski/n8n-mcp.git",
-    "npm": "https://www.npmjs.com/package/n8n-mcp"
-  },
-  {
-    "name": "instar",
-    "version": "1.3.2215",
-    "description": "Coherence infrastructure for self-evolving AI agents — on the Claude Code or Codex subscription you already have.",
-    "keywords": [
-      "instar",
-      "ai-agent",
-      "autonomous-agent",
-      "claude",
-      "claude-code",
-      "agent-framework",
-      "telegram-bot",
-      "job-scheduler",
-      "agent-memory",
-      "agent-identity",
-      "llm",
-      "mcp",
-      "cli",
-      "molt",
-      "lobster"
-    ],
-    "publisher": "jkheadley",
-    "downloads": 217625,
-    "date": "2026-12-02T08:26:48.977Z",
-    "repository": "git+https://github.com/JKHeadley/instar.git",
-    "npm": "https://www.npmjs.com/package/instar"
-  },
-  {
-    "name": "@brave/brave-search-mcp-server",
-    "version": "2.2.0",
-    "description": "Brave Search MCP Server: web results, images, videos, rich results, AI summaries, and more.",
-    "keywords": [
-      "api",
-      "brave",
-      "mcp",
-      "search"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 173121,
-    "date": "2026-11-19T17:17:41.208Z",
-    "repository": "git+https://github.com/brave/brave-search-mcp-server.git",
-    "npm": "https://www.npmjs.com/package/@brave/brave-search-mcp-server"
-  },
-  {
-    "name": "frog",
-    "version": "1.1.0",
-    "description": "Automated friction logging for agents.",
-    "keywords": [
-      "agents",
-      "dx",
-      "friction-log",
-      "github-issues",
-      "mcp"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 164294,
-    "date": "2026-08-04T09:04:47.530Z",
-    "repository": "https://github.com/wevm/frog",
-    "npm": "https://www.npmjs.com/package/frog"
-  },
-  {
-    "name": "@hasna/todos",
-    "version": "0.18.0",
-    "description": "Universal task management for AI coding agents - CLI + MCP server + interactive TUI",
-    "keywords": [
-      "todos",
-      "tasks",
-      "mcp",
-      "ai",
-      "coding-agent",
-      "claude",
-      "codex",
-      "gemini",
-      "tui",
-      "cli",
-      "dashboard"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 157270,
-    "date": "2026-11-06T00:34:15.589Z",
-    "repository": "git+https://github.com/hasna/apps.git",
-    "npm": "https://www.npmjs.com/package/@hasna/todos"
   },
   {
     "name": "mcp-server-axiom",
@@ -3213,14 +3079,46 @@
       "query"
     ],
     "publisher": "thetabird",
-    "downloads": 163702,
+    "downloads": 177764,
     "date": "2025-01-27T17:43:59.516Z",
     "repository": "git+https://github.com/ThetaBird/mcp-server-axiom-js.git",
     "npm": "https://www.npmjs.com/package/mcp-server-axiom"
   },
   {
+    "name": "tavily-mcp",
+    "version": "0.2.22",
+    "description": "MCP server for advanced web search using Tavily",
+    "keywords": [
+      "tavily-mcp",
+      "tavily",
+      "mcp",
+      "crawl",
+      "model-context-protocol",
+      "websearch",
+      "claude",
+      "claude-desktop",
+      "search-api",
+      "web-search",
+      "ai-search",
+      "anthropic",
+      "real-time-search",
+      "search-tools",
+      "tavily-api",
+      "tavily-search",
+      "tavily-extract",
+      "web-extraction",
+      "data-extraction",
+      "search-integration"
+    ],
+    "publisher": "yashbtavily",
+    "downloads": 93532,
+    "date": "2026-08-05T16:49:02.196Z",
+    "repository": "git+https://github.com/tavily-ai/tavily-mcp.git",
+    "npm": "https://www.npmjs.com/package/tavily-mcp"
+  },
+  {
     "name": "@getlatedev/node",
-    "version": "0.4.24",
+    "version": "0.4.66",
     "description": "The official Node.js library for the Zernio API: marketing infrastructure for agents (posting, inbox, ads, analytics, SMS/WhatsApp/calls, conversions)",
     "keywords": [
       "zernio",
@@ -3252,14 +3150,82 @@
       "telegram"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 163656,
-    "date": "2026-12-11T06:19:18.761Z",
+    "downloads": 171346,
+    "date": "2026-12-12T01:24:56.146Z",
     "repository": "git+https://github.com/zernio-dev/zernio-node.git",
     "npm": "https://www.npmjs.com/package/@getlatedev/node"
   },
   {
+    "name": "@hasna/todos",
+    "version": "0.18.0",
+    "description": "Universal task management for AI coding agents - CLI + MCP server + interactive TUI",
+    "keywords": [
+      "todos",
+      "tasks",
+      "mcp",
+      "ai",
+      "coding-agent",
+      "claude",
+      "codex",
+      "gemini",
+      "tui",
+      "cli",
+      "dashboard"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 161395,
+    "date": "2026-11-06T00:34:15.589Z",
+    "repository": "git+https://github.com/hasna/apps.git",
+    "npm": "https://www.npmjs.com/package/@hasna/todos"
+  },
+  {
+    "name": "instar",
+    "version": "1.3.2215",
+    "description": "Coherence infrastructure for self-evolving AI agents — on the Claude Code or Codex subscription you already have.",
+    "keywords": [
+      "instar",
+      "ai-agent",
+      "autonomous-agent",
+      "claude",
+      "claude-code",
+      "agent-framework",
+      "telegram-bot",
+      "job-scheduler",
+      "agent-memory",
+      "agent-identity",
+      "llm",
+      "mcp",
+      "cli",
+      "molt",
+      "lobster"
+    ],
+    "publisher": "jkheadley",
+    "downloads": 223430,
+    "date": "2026-12-02T08:26:48.977Z",
+    "repository": "git+https://github.com/JKHeadley/instar.git",
+    "npm": "https://www.npmjs.com/package/instar"
+  },
+  {
+    "name": "n8n-mcp",
+    "version": "2.107.0",
+    "description": "MCP server that lets AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
+    "keywords": [
+      "n8n",
+      "mcp",
+      "model-context-protocol",
+      "ai",
+      "workflow",
+      "automation"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 206816,
+    "date": "2026-12-11T19:52:43.488Z",
+    "repository": "git+https://github.com/czlonkowski/n8n-mcp.git",
+    "npm": "https://www.npmjs.com/package/n8n-mcp"
+  },
+  {
     "name": "@indigoai-us/hq-cli",
-    "version": "5.345.358",
+    "version": "5.345.359",
     "description": "HQ (hqforwork.com) CLI for synced company files, skills, secrets, cloud bots, and MCP tools",
     "keywords": [
       "hq",
@@ -3273,14 +3239,62 @@
       "codex"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 156340,
-    "date": "2026-12-10T22:51:28.581Z",
+    "downloads": 159996,
+    "date": "2026-12-11T21:19:15.122Z",
     "repository": "git+https://github.com/indigoai-us/hq-core.git",
     "npm": "https://www.npmjs.com/package/@indigoai-us/hq-cli"
   },
   {
+    "name": "frog",
+    "version": "1.1.0",
+    "description": "Automated friction logging for agents.",
+    "keywords": [
+      "agents",
+      "dx",
+      "friction-log",
+      "github-issues",
+      "mcp"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 166582,
+    "date": "2026-08-04T09:04:47.530Z",
+    "repository": "https://github.com/wevm/frog",
+    "npm": "https://www.npmjs.com/package/frog"
+  },
+  {
+    "name": "@brave/brave-search-mcp-server",
+    "version": "2.2.0",
+    "description": "Brave Search MCP Server: web results, images, videos, rich results, AI summaries, and more.",
+    "keywords": [
+      "api",
+      "brave",
+      "mcp",
+      "search"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 169539,
+    "date": "2026-11-19T17:17:41.208Z",
+    "repository": "git+https://github.com/brave/brave-search-mcp-server.git",
+    "npm": "https://www.npmjs.com/package/@brave/brave-search-mcp-server"
+  },
+  {
+    "name": "@azure/mcp-darwin-arm64",
+    "version": "3.0.3",
+    "description": "Azure MCP Server - Model Context Protocol implementation for Azure, for darwin on arm64",
+    "keywords": [
+      "azure",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "publisher": "microsoft1es",
+    "downloads": 196617,
+    "date": "2026-12-08T21:19:41.994Z",
+    "repository": "git+https://github.com/microsoft/mcp.git",
+    "npm": "https://www.npmjs.com/package/@azure/mcp-darwin-arm64"
+  },
+  {
     "name": "corsair",
-    "version": "0.2.94",
+    "version": "0.2.111",
     "description": "Open-source integration layer for AI agents and apps. Managed OAuth, webhooks, and one API for 1,000+ integrations, with credentials that stay in your own database.",
     "keywords": [
       "integrations",
@@ -3295,43 +3309,10 @@
       "corsair"
     ],
     "publisher": "corsair.dev",
-    "downloads": 197779,
-    "date": "2026-12-11T05:31:55.684Z",
+    "downloads": 198107,
+    "date": "2026-12-12T01:56:46.861Z",
     "repository": "git+https://github.com/corsairdev/corsair.git",
     "npm": "https://www.npmjs.com/package/corsair"
-  },
-  {
-    "name": "@azure/mcp-darwin-arm64",
-    "version": "3.0.3",
-    "description": "Azure MCP Server - Model Context Protocol implementation for Azure, for darwin on arm64",
-    "keywords": [
-      "azure",
-      "mcp",
-      "model-context-protocol"
-    ],
-    "publisher": "microsoft1es",
-    "downloads": 187953,
-    "date": "2026-12-08T21:19:41.994Z",
-    "repository": "git+https://github.com/microsoft/mcp.git",
-    "npm": "https://www.npmjs.com/package/@azure/mcp-darwin-arm64"
-  },
-  {
-    "name": "@antv/mcp-server-chart",
-    "version": "0.9.10",
-    "description": "A Model Context Protocol server for generating charts using AntV. This is a TypeScript-based MCP server that provides chart generation capabilities. It allows you to create various types of charts through MCP tools.",
-    "keywords": [
-      "antv",
-      "mcp",
-      "data-visualization",
-      "chart",
-      "graph",
-      "map"
-    ],
-    "publisher": "atool",
-    "downloads": 151286,
-    "date": "2026-02-25T03:36:04.581Z",
-    "repository": "git+https://github.com/antvis/mcp-server-chart.git",
-    "npm": "https://www.npmjs.com/package/@antv/mcp-server-chart"
   },
   {
     "name": "xmcp",
@@ -3349,10 +3330,101 @@
       "stdio"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 154193,
+    "downloads": 153194,
     "date": "2026-12-08T18:43:59.240Z",
     "repository": "git+https://github.com/basementstudio/xmcp.git",
     "npm": "https://www.npmjs.com/package/xmcp"
+  },
+  {
+    "name": "tlaplus-mcp",
+    "version": "1.0.3",
+    "description": "TLA+ model checking MCP server",
+    "keywords": [
+      "tlaplus",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "publisher": "sonoisa",
+    "downloads": 179021,
+    "date": "2026-11-23T05:46:05.876Z",
+    "repository": "git+https://github.com/sonoisa/tlaplus-mcp.git",
+    "npm": "https://www.npmjs.com/package/tlaplus-mcp"
+  },
+  {
+    "name": "@mcpjam/sdk",
+    "version": "12.4.0",
+    "description": "MCP server unit testing, end to end (e2e) testing, and server evals",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "testing",
+      "evals",
+      "unit-testing",
+      "e2e"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 195524,
+    "date": "2026-12-09T09:27:30.190Z",
+    "repository": "git+https://github.com/MCPJam/inspector.git",
+    "npm": "https://www.npmjs.com/package/@mcpjam/sdk"
+  },
+  {
+    "name": "@vantasdk/vanta-mcp-server",
+    "version": "1.2.0",
+    "description": "Model Context Protocol server for Vanta's security compliance platform",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "vanta",
+      "security",
+      "compliance"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 178150,
+    "date": "2026-02-25T20:09:36.104Z",
+    "repository": "git+https://github.com/VantaInc/vanta-mcp-server.git",
+    "npm": "https://www.npmjs.com/package/@vantasdk/vanta-mcp-server"
+  },
+  {
+    "name": "hog",
+    "version": "1.2.1",
+    "description": "The PostHog command line: add PostHog to your app, query your data, call the PostHog API and upload source maps, for people and coding agents",
+    "keywords": [
+      "posthog",
+      "cli",
+      "analytics",
+      "product-analytics",
+      "feature-flags",
+      "error-tracking",
+      "sourcemaps",
+      "hogql",
+      "mcp",
+      "ai-agents"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 180663,
+    "date": "2026-12-09T01:07:52.371Z",
+    "repository": "git+https://github.com/PostHog/posthog.git",
+    "npm": "https://www.npmjs.com/package/hog"
+  },
+  {
+    "name": "critical",
+    "version": "9.1.0",
+    "description": "Extract & inline critical-path CSS — two engines, automatic routing, agent-native.",
+    "keywords": [
+      "above-the-fold",
+      "critical",
+      "css",
+      "inline",
+      "lcp",
+      "mcp",
+      "performance"
+    ],
+    "publisher": "bezoerb",
+    "downloads": 151167,
+    "date": "2026-11-24T22:26:46.405Z",
+    "repository": "addyosmani/critical",
+    "npm": "https://www.npmjs.com/package/critical"
   },
   {
     "name": "@convex-dev/mcp",
@@ -3374,71 +3446,6 @@
     "npm": "https://www.npmjs.com/package/@convex-dev/mcp"
   },
   {
-    "name": "@knip/mcp",
-    "version": "0.0.40",
-    "description": "Knip MCP Server",
-    "keywords": [
-      "knip",
-      "mcp",
-      "model-context-protocol"
-    ],
-    "publisher": "webpro",
-    "downloads": 77410,
-    "date": "2026-12-01T21:38:56.150Z",
-    "repository": "git+https://github.com/webpro-nl/knip.git",
-    "npm": "https://www.npmjs.com/package/@knip/mcp"
-  },
-  {
-    "name": "@mcpjam/sdk",
-    "version": "12.4.0",
-    "description": "MCP server unit testing, end to end (e2e) testing, and server evals",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "testing",
-      "evals",
-      "unit-testing",
-      "e2e"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 194654,
-    "date": "2026-12-09T09:27:30.190Z",
-    "repository": "git+https://github.com/MCPJam/inspector.git",
-    "npm": "https://www.npmjs.com/package/@mcpjam/sdk"
-  },
-  {
-    "name": "tlaplus-mcp",
-    "version": "1.0.3",
-    "description": "TLA+ model checking MCP server",
-    "keywords": [
-      "tlaplus",
-      "mcp",
-      "model-context-protocol"
-    ],
-    "publisher": "sonoisa",
-    "downloads": 179021,
-    "date": "2026-11-23T05:46:05.876Z",
-    "repository": "git+https://github.com/sonoisa/tlaplus-mcp.git",
-    "npm": "https://www.npmjs.com/package/tlaplus-mcp"
-  },
-  {
-    "name": "@vantasdk/vanta-mcp-server",
-    "version": "1.2.0",
-    "description": "Model Context Protocol server for Vanta's security compliance platform",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "vanta",
-      "security",
-      "compliance"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 178014,
-    "date": "2026-02-25T20:09:36.104Z",
-    "repository": "git+https://github.com/VantaInc/vanta-mcp-server.git",
-    "npm": "https://www.npmjs.com/package/@vantasdk/vanta-mcp-server"
-  },
-  {
     "name": "@ericthered926/duckduckgo-mcp-server",
     "version": "0.6.0",
     "description": "A Model Context Protocol (MCP) server for DuckDuckGo web and news search",
@@ -3453,10 +3460,59 @@
       "mcpo"
     ],
     "publisher": "ericthered926",
-    "downloads": 174966,
+    "downloads": 174980,
     "date": "2025-12-18T06:08:25.603Z",
     "repository": "git+https://github.com/ericthered926/duckduckgo-mcp-server.git",
     "npm": "https://www.npmjs.com/package/@ericthered926/duckduckgo-mcp-server"
+  },
+  {
+    "name": "@smthrs/mcp",
+    "version": "1.0.0-rc.3",
+    "description": "Model Context Protocol client and flow adapter: projects a remote MCP server's tools as ordinary FlowBinding.Source entries",
+    "keywords": [
+      "typescript",
+      "effect",
+      "mcp",
+      "flow-registry"
+    ],
+    "publisher": "fucory",
+    "downloads": 79390,
+    "date": "2026-10-09T23:08:30.316Z",
+    "repository": "https://github.com/smithersai/smithers.git",
+    "npm": "https://www.npmjs.com/package/@smthrs/mcp"
+  },
+  {
+    "name": "@antv/mcp-server-chart",
+    "version": "0.9.10",
+    "description": "A Model Context Protocol server for generating charts using AntV. This is a TypeScript-based MCP server that provides chart generation capabilities. It allows you to create various types of charts through MCP tools.",
+    "keywords": [
+      "antv",
+      "mcp",
+      "data-visualization",
+      "chart",
+      "graph",
+      "map"
+    ],
+    "publisher": "atool",
+    "downloads": 150591,
+    "date": "2026-02-25T03:36:04.581Z",
+    "repository": "git+https://github.com/antvis/mcp-server-chart.git",
+    "npm": "https://www.npmjs.com/package/@antv/mcp-server-chart"
+  },
+  {
+    "name": "@knip/mcp",
+    "version": "0.0.40",
+    "description": "Knip MCP Server",
+    "keywords": [
+      "knip",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "publisher": "webpro",
+    "downloads": 79264,
+    "date": "2026-12-01T21:38:56.150Z",
+    "repository": "git+https://github.com/webpro-nl/knip.git",
+    "npm": "https://www.npmjs.com/package/@knip/mcp"
   },
   {
     "name": "@hypothesi/tauri-mcp-server",
@@ -3483,40 +3539,71 @@
     "npm": "https://www.npmjs.com/package/@hypothesi/tauri-mcp-server"
   },
   {
-    "name": "critical",
-    "version": "9.1.0",
-    "description": "Extract & inline critical-path CSS — two engines, automatic routing, agent-native.",
+    "name": "decocms",
+    "version": "4.722.2",
+    "description": "Deco CMS — Self-hostable MCP Gateway for managing AI connections and tools",
     "keywords": [
-      "above-the-fold",
-      "critical",
-      "css",
-      "inline",
-      "lcp",
       "mcp",
-      "performance"
-    ],
-    "publisher": "bezoerb",
-    "downloads": 149331,
-    "date": "2026-11-24T22:26:46.405Z",
-    "repository": "addyosmani/critical",
-    "npm": "https://www.npmjs.com/package/critical"
-  },
-  {
-    "name": "@traceloop/instrumentation-mcp",
-    "version": "0.27.0",
-    "description": "MCP (Model Context Protocol) Instrumentation",
-    "keywords": [
-      "opentelemetry",
-      "nodejs",
-      "tracing",
-      "mcp",
-      "model-context-protocol"
+      "model-context-protocol",
+      "ai",
+      "gateway",
+      "self-hosted",
+      "tools"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 139848,
-    "date": "2026-06-01T15:31:42.475Z",
-    "repository": "git+https://github.com/traceloop/openllmetry-js.git",
-    "npm": "https://www.npmjs.com/package/@traceloop/instrumentation-mcp"
+    "downloads": 146156,
+    "date": "2026-12-11T20:54:02.474Z",
+    "repository": "git+https://github.com/decocms/studio.git",
+    "npm": "https://www.npmjs.com/package/decocms"
+  },
+  {
+    "name": "email-mcp-pro",
+    "version": "1.0.2",
+    "description": "通用邮箱 MCP 服务器 - 基于 imapflow 重写 IMAP 实现，支持 IMAP ID 命令(RFC 2971)，完美兼容网易邮箱(163/126/yeah)，支持 QQ、Gmail、Outlook、企业邮箱等",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "email",
+      "smtp",
+      "imap",
+      "imapflow",
+      "imap-id",
+      "rfc-2971",
+      "163-mail",
+      "netease-mail",
+      "qq-mail",
+      "gmail",
+      "outlook",
+      "enterprise-email",
+      "email-client",
+      "email-server",
+      "auto-config",
+      "nodejs",
+      "claude-desktop"
+    ],
+    "publisher": "batsama",
+    "downloads": 77310,
+    "date": "2026-09-23T12:11:19.836Z",
+    "repository": "git+https://github.com/batsama/email-mcp-pro.git",
+    "npm": "https://www.npmjs.com/package/email-mcp-pro"
+  },
+  {
+    "name": "convex-mcp-gateway",
+    "version": "2.1.1",
+    "description": "Auth-aware Convex component that exposes selected Convex functions as MCP tools.",
+    "keywords": [
+      "convex",
+      "convex-component",
+      "mcp",
+      "model-context-protocol",
+      "oauth",
+      "ai"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 145156,
+    "date": "2026-10-07T17:14:50.774Z",
+    "repository": "git+https://github.com/tfohlmeister/convex-mcp-gateway.git",
+    "npm": "https://www.npmjs.com/package/convex-mcp-gateway"
   },
   {
     "name": "@pascal-app/lingo",
@@ -3551,55 +3638,10 @@
       "validation"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 139565,
+    "downloads": 141823,
     "date": "2026-08-23T14:24:02.049Z",
     "repository": "git+https://github.com/pascalorg/lingo.git",
     "npm": "https://www.npmjs.com/package/@pascal-app/lingo"
-  },
-  {
-    "name": "decocms",
-    "version": "4.716.2",
-    "description": "Deco CMS — Self-hostable MCP Gateway for managing AI connections and tools",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "ai",
-      "gateway",
-      "self-hosted",
-      "tools"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 142485,
-    "date": "2026-12-10T23:45:50.394Z",
-    "repository": "git+https://github.com/decocms/studio.git",
-    "npm": "https://www.npmjs.com/package/decocms"
-  },
-  {
-    "name": "@shogo-ai/sdk",
-    "version": "2.7.5",
-    "description": "Shogo Platform SDK - Zero-boilerplate auth and database for Shogo apps",
-    "keywords": [
-      "shogo",
-      "sdk",
-      "typescript",
-      "auth",
-      "database",
-      "email",
-      "smtp",
-      "ses",
-      "mcp",
-      "memory",
-      "elevenlabs",
-      "voice",
-      "tts",
-      "convai",
-      "rag"
-    ],
-    "publisher": "odin_ai",
-    "downloads": 135836,
-    "date": "2026-12-11T06:55:42.778Z",
-    "repository": "git+https://github.com/shogo-labs/shogo-ai.git",
-    "npm": "https://www.npmjs.com/package/@shogo-ai/sdk"
   },
   {
     "name": "@databuddy/sdk",
@@ -3624,14 +3666,41 @@
       "vite-plugin"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 141710,
+    "downloads": 143911,
     "date": "2026-12-09T17:25:04.047Z",
     "repository": "git+https://github.com/databuddy-analytics/Databuddy.git",
     "npm": "https://www.npmjs.com/package/@databuddy/sdk"
   },
   {
+    "name": "@shogo-ai/sdk",
+    "version": "2.7.6",
+    "description": "Shogo Platform SDK - Zero-boilerplate auth and database for Shogo apps",
+    "keywords": [
+      "shogo",
+      "sdk",
+      "typescript",
+      "auth",
+      "database",
+      "email",
+      "smtp",
+      "ses",
+      "mcp",
+      "memory",
+      "elevenlabs",
+      "voice",
+      "tts",
+      "convai",
+      "rag"
+    ],
+    "publisher": "odin_ai",
+    "downloads": 138457,
+    "date": "2026-12-12T04:49:10.367Z",
+    "repository": "git+https://github.com/shogo-labs/shogo-ai.git",
+    "npm": "https://www.npmjs.com/package/@shogo-ai/sdk"
+  },
+  {
     "name": "rsshub",
-    "version": "2026.12.10-8833.gd9fed43",
+    "version": "2026.12.12-8839.gce13c83",
     "description": "Make RSS Great Again!",
     "keywords": [
       "RSS",
@@ -3640,36 +3709,44 @@
       "opencode-plugin"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 141008,
-    "date": "2026-12-10T01:34:49.572Z",
+    "downloads": 141010,
+    "date": "2026-12-12T04:23:57.271Z",
     "repository": "git+https://github.com/DIYgod/RSSHub.git",
     "npm": "https://www.npmjs.com/package/rsshub"
   },
   {
-    "name": "@cotal-ai/core",
-    "version": "0.203.0",
-    "description": "The Cotal protocol: endpoint, subjects, message types, the NATS client layer, and the extension contracts.",
+    "name": "@traceloop/instrumentation-mcp",
+    "version": "0.27.0",
+    "description": "MCP (Model Context Protocol) Instrumentation",
     "keywords": [
-      "cotal",
-      "agents",
-      "ai-agents",
-      "multi-agent",
-      "agent-communication",
-      "agent-coordination",
-      "agent-orchestration",
-      "swarm",
-      "pubsub",
-      "protocol",
-      "nats",
-      "jetstream",
+      "opentelemetry",
+      "nodejs",
+      "tracing",
       "mcp",
-      "a2a"
+      "model-context-protocol"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 131194,
-    "date": "2026-12-11T04:50:02.234Z",
-    "repository": "https://github.com/Cotal-AI/Cotal.git",
-    "npm": "https://www.npmjs.com/package/@cotal-ai/core"
+    "downloads": 136470,
+    "date": "2026-06-01T15:31:42.475Z",
+    "repository": "git+https://github.com/traceloop/openllmetry-js.git",
+    "npm": "https://www.npmjs.com/package/@traceloop/instrumentation-mcp"
+  },
+  {
+    "name": "mcp-server-kubernetes",
+    "version": "4.2.5",
+    "description": "MCP server for interacting with Kubernetes clusters via kubectl",
+    "keywords": [
+      "mcp",
+      "kubernetes",
+      "claude",
+      "anthropic",
+      "kubectl"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 134231,
+    "date": "2026-12-07T05:16:21.521Z",
+    "repository": "git+https://github.com/Flux159/mcp-server-kubernetes.git",
+    "npm": "https://www.npmjs.com/package/mcp-server-kubernetes"
   },
   {
     "name": "exa-mcp-server",
@@ -3690,14 +3767,14 @@
       "people"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 161281,
+    "downloads": 158752,
     "date": "2026-11-19T20:42:17.199Z",
     "repository": "git+https://github.com/exa-labs/exa-mcp-server.git",
     "npm": "https://www.npmjs.com/package/exa-mcp-server"
   },
   {
     "name": "@stacksjs/ai",
-    "version": "0.75.823",
+    "version": "0.75.829",
     "description": "Stacks Artificial Intelligence.",
     "keywords": [
       "ai",
@@ -3713,66 +3790,26 @@
       "stacks"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 133812,
-    "date": "2026-12-11T00:22:22.038Z",
+    "downloads": 133308,
+    "date": "2026-12-12T02:34:19.821Z",
     "repository": "git+https://github.com/stacksjs/stacks.git",
     "npm": "https://www.npmjs.com/package/@stacksjs/ai"
   },
   {
-    "name": "@qoder-ai/qoder-agent-sdk",
-    "version": "1.0.61",
-    "description": "TypeScript SDK for building Qoder-powered coding agents.",
-    "keywords": [
-      "qoder",
-      "agent",
-      "sdk",
-      "cli",
-      "mcp",
-      "ai"
-    ],
-    "publisher": "qoder-dev",
-    "downloads": 70085,
-    "date": "2026-11-24T02:27:25.181Z",
-    "repository": "https://www.npmjs.com/package/@qoder-ai/qoder-agent-sdk",
-    "npm": "https://www.npmjs.com/package/@qoder-ai/qoder-agent-sdk"
-  },
-  {
-    "name": "mcp-server-kubernetes",
-    "version": "4.2.5",
-    "description": "MCP server for interacting with Kubernetes clusters via kubectl",
+    "name": "@automattic/mcp-wordpress-remote",
+    "version": "0.5.6",
+    "description": "MCP WordPress Remote proxy server",
     "keywords": [
       "mcp",
-      "kubernetes",
-      "claude",
-      "anthropic",
-      "kubectl"
+      "wordpress",
+      "remote",
+      "proxy"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 133051,
-    "date": "2026-12-07T05:16:21.521Z",
-    "repository": "git+https://github.com/Flux159/mcp-server-kubernetes.git",
-    "npm": "https://www.npmjs.com/package/mcp-server-kubernetes"
-  },
-  {
-    "name": "mockserver-node",
-    "version": "9.4.1",
-    "description": "Node.js module and Grunt plugin to start and stop MockServer",
-    "keywords": [
-      "mockserver",
-      "mock",
-      "HTTP",
-      "HTTPS",
-      "testing",
-      "proxy",
-      "api",
-      "mcp",
-      "ai"
-    ],
-    "publisher": "jamesdbloom",
-    "downloads": 129498,
-    "date": "2026-12-01T18:34:03.725Z",
-    "repository": "git+https://github.com/mock-server/mockserver-monorepo.git",
-    "npm": "https://www.npmjs.com/package/mockserver-node"
+    "downloads": 158309,
+    "date": "2026-12-02T21:51:24.807Z",
+    "repository": "git+https://github.com/Automattic/mcp-wordpress-remote.git",
+    "npm": "https://www.npmjs.com/package/@automattic/mcp-wordpress-remote"
   },
   {
     "name": "mcp-echo-server",
@@ -3792,84 +3829,52 @@
     "npm": "https://www.npmjs.com/package/mcp-echo-server"
   },
   {
-    "name": "convex-mcp-gateway",
-    "version": "2.1.1",
-    "description": "Auth-aware Convex component that exposes selected Convex functions as MCP tools.",
+    "name": "@qoder-ai/qoder-agent-sdk",
+    "version": "1.0.62",
+    "description": "TypeScript SDK for building Qoder-powered coding agents.",
     "keywords": [
-      "convex",
-      "convex-component",
+      "qoder",
+      "agent",
+      "sdk",
+      "cli",
       "mcp",
-      "model-context-protocol",
-      "oauth",
       "ai"
     ],
-    "publisher": "GitHub Actions",
-    "downloads": 136248,
-    "date": "2026-10-07T17:14:50.774Z",
-    "repository": "git+https://github.com/tfohlmeister/convex-mcp-gateway.git",
-    "npm": "https://www.npmjs.com/package/convex-mcp-gateway"
+    "publisher": "qoder-dev",
+    "downloads": 70778,
+    "date": "2026-12-11T15:21:42.187Z",
+    "repository": "https://www.npmjs.com/package/@qoder-ai/qoder-agent-sdk",
+    "npm": "https://www.npmjs.com/package/@qoder-ai/qoder-agent-sdk"
   },
   {
-    "name": "@microsoft/postgres-mcp",
-    "version": "0.3.1",
-    "description": "PostgreSQL MCP server for AI assistants over the Model Context Protocol.",
+    "name": "@cotal-ai/core",
+    "version": "0.203.5",
+    "description": "The Cotal protocol: endpoint, subjects, message types, the NATS client layer, and the extension contracts.",
     "keywords": [
-      "postgresql",
-      "postgres",
-      "pgsql",
+      "cotal",
+      "agents",
+      "ai-agents",
+      "multi-agent",
+      "agent-communication",
+      "agent-coordination",
+      "agent-orchestration",
+      "swarm",
+      "pubsub",
+      "protocol",
+      "nats",
+      "jetstream",
       "mcp",
-      "model-context-protocol",
-      "database",
-      "ai",
-      "copilot"
-    ],
-    "publisher": "microsoft1es",
-    "downloads": 67725,
-    "date": "2026-11-18T18:23:00.112Z",
-    "repository": "git+https://github.com/microsoft/postgres-mcp.git",
-    "npm": "https://www.npmjs.com/package/@microsoft/postgres-mcp"
-  },
-  {
-    "name": "@automattic/mcp-wordpress-remote",
-    "version": "0.5.6",
-    "description": "MCP WordPress Remote proxy server",
-    "keywords": [
-      "mcp",
-      "wordpress",
-      "remote",
-      "proxy"
+      "a2a"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 158744,
-    "date": "2026-12-02T21:51:24.807Z",
-    "repository": "git+https://github.com/Automattic/mcp-wordpress-remote.git",
-    "npm": "https://www.npmjs.com/package/@automattic/mcp-wordpress-remote"
-  },
-  {
-    "name": "@aralroca/gui-agent",
-    "version": "0.7.0",
-    "description": "An open-source WebMCP-powered in-page GUI agent. Let a natural-language agent live inside your web app and drive its UI — no script injection, no browser extension, no headless browser.",
-    "keywords": [
-      "webmcp",
-      "mcp",
-      "agent",
-      "gui-agent",
-      "ai",
-      "llm",
-      "browser",
-      "automation",
-      "model-context",
-      "page-agent"
-    ],
-    "publisher": "aralroca",
-    "downloads": 65865,
-    "date": "2026-10-01T09:58:39.096Z",
-    "repository": "git+https://github.com/aralroca/gui-agent.git",
-    "npm": "https://www.npmjs.com/package/@aralroca/gui-agent"
+    "downloads": 131474,
+    "date": "2026-12-12T04:23:50.599Z",
+    "repository": "https://github.com/Cotal-AI/Cotal.git",
+    "npm": "https://www.npmjs.com/package/@cotal-ai/core"
   },
   {
     "name": "@zipbox/sdk",
-    "version": "0.4.1",
+    "version": "0.5.0",
     "description": "Drive Zipbox boxes from code: create, exec, files, PTY, previews.",
     "keywords": [
       "zipbox",
@@ -3879,33 +3884,31 @@
       "exec"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 124917,
-    "date": "2026-12-11T00:21:26.116Z",
+    "downloads": 124940,
+    "date": "2026-12-11T20:48:37.776Z",
     "repository": "git+https://github.com/tribes-protocol/zipbox-sdks.git",
     "npm": "https://www.npmjs.com/package/@zipbox/sdk"
   },
   {
-    "name": "@warmhub/sdk-ts",
-    "version": "0.180.1",
-    "description": "The TypeScript SDK for WarmHub — create repos, commit and query data, and compound knowledge with your AI agents.",
+    "name": "mockserver-node",
+    "version": "9.4.1",
+    "description": "Node.js module and Grunt plugin to start and stop MockServer",
     "keywords": [
-      "warmhub",
-      "sdk",
-      "typescript",
-      "ai",
-      "agents",
+      "mockserver",
+      "mock",
+      "HTTP",
+      "HTTPS",
+      "testing",
+      "proxy",
+      "api",
       "mcp",
-      "knowledge",
-      "knowledge-graph",
-      "assertions",
-      "trust",
-      "trpc"
+      "ai"
     ],
-    "publisher": "GitHub Actions",
-    "downloads": 117950,
-    "date": "2026-12-10T15:54:03.291Z",
-    "repository": "git+https://github.com/warmhub/warmhub-app.git",
-    "npm": "https://www.npmjs.com/package/@warmhub/sdk-ts"
+    "publisher": "jamesdbloom",
+    "downloads": 128114,
+    "date": "2026-12-01T18:34:03.725Z",
+    "repository": "git+https://github.com/mock-server/mockserver-monorepo.git",
+    "npm": "https://www.npmjs.com/package/mockserver-node"
   },
   {
     "name": "@next-ai-drawio/mcp-server",
@@ -3928,7 +3931,7 @@
       "model-context-protocol"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 143789,
+    "downloads": 143793,
     "date": "2026-11-14T00:21:11.703Z",
     "repository": "git+https://github.com/DayuanJiang/next-ai-draw-io.git",
     "npm": "https://www.npmjs.com/package/@next-ai-drawio/mcp-server"
@@ -3958,24 +3961,6 @@
     "npm": "https://www.npmjs.com/package/pptx-viewer-mcp"
   },
   {
-    "name": "netsapiens-mcp",
-    "version": "3.5.0",
-    "description": "MCP server for the NetSapiens API: per-user sign-in, role-aware tools, version-aware availability",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "netsapiens",
-      "voip",
-      "api",
-      "integration"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 62142,
-    "date": "2026-12-09T21:23:02.964Z",
-    "repository": "git+https://github.com/phoneware/netsapiens-mcp.git",
-    "npm": "https://www.npmjs.com/package/netsapiens-mcp"
-  },
-  {
     "name": "@k2b/fibel",
     "version": "0.7.6",
     "description": "Config-first documentation runtime for Markdown collections, custom SSR pages, search, and AI-ready source routes.",
@@ -3994,6 +3979,130 @@
     "date": "2026-09-15T16:47:54.317Z",
     "repository": "git+https://github.com/k2b-dev/fibel.git",
     "npm": "https://www.npmjs.com/package/@k2b/fibel"
+  },
+  {
+    "name": "netsapiens-mcp",
+    "version": "3.5.0",
+    "description": "MCP server for the NetSapiens API: per-user sign-in, role-aware tools, version-aware availability",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "netsapiens",
+      "voip",
+      "api",
+      "integration"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 64722,
+    "date": "2026-12-09T21:23:02.964Z",
+    "repository": "git+https://github.com/phoneware/netsapiens-mcp.git",
+    "npm": "https://www.npmjs.com/package/netsapiens-mcp"
+  },
+  {
+    "name": "@nestjs/mcp",
+    "version": "1.0.0",
+    "description": "Model Context Protocol servers for NestJS: provider methods become MCP tools, resources and prompts, over Streamable HTTP or stdio.",
+    "keywords": [
+      "nestjs",
+      "nest",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ai",
+      "agents",
+      "tools",
+      "llm"
+    ],
+    "publisher": "nestjscore",
+    "downloads": 119302,
+    "date": "2026-12-04T11:47:40.400Z",
+    "repository": "git+https://github.com/nestjs/mcp.git",
+    "npm": "https://www.npmjs.com/package/@nestjs/mcp"
+  },
+  {
+    "name": "@adcp/sdk",
+    "version": "17.3.4",
+    "description": "AdCP SDK — client, server, and compliance harnesses for the AdContext Protocol (MCP + A2A)",
+    "keywords": [
+      "adcp",
+      "mcp",
+      "a2a",
+      "protocol",
+      "client",
+      "library",
+      "advertising",
+      "testing"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 118540,
+    "date": "2026-12-11T17:34:40.631Z",
+    "repository": "git+https://github.com/adcontextprotocol/adcp-client.git",
+    "npm": "https://www.npmjs.com/package/@adcp/sdk"
+  },
+  {
+    "name": "@microsoft/postgres-mcp",
+    "version": "0.3.1",
+    "description": "PostgreSQL MCP server for AI assistants over the Model Context Protocol.",
+    "keywords": [
+      "postgresql",
+      "postgres",
+      "pgsql",
+      "mcp",
+      "model-context-protocol",
+      "database",
+      "ai",
+      "copilot"
+    ],
+    "publisher": "microsoft1es",
+    "downloads": 63575,
+    "date": "2026-11-18T18:23:00.112Z",
+    "repository": "git+https://github.com/microsoft/postgres-mcp.git",
+    "npm": "https://www.npmjs.com/package/@microsoft/postgres-mcp"
+  },
+  {
+    "name": "@warmhub/sdk-ts",
+    "version": "0.180.1",
+    "description": "The TypeScript SDK for WarmHub — create repos, commit and query data, and compound knowledge with your AI agents.",
+    "keywords": [
+      "warmhub",
+      "sdk",
+      "typescript",
+      "ai",
+      "agents",
+      "mcp",
+      "knowledge",
+      "knowledge-graph",
+      "assertions",
+      "trust",
+      "trpc"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 118919,
+    "date": "2026-12-10T15:54:03.291Z",
+    "repository": "git+https://github.com/warmhub/warmhub-app.git",
+    "npm": "https://www.npmjs.com/package/@warmhub/sdk-ts"
+  },
+  {
+    "name": "@kubb/plugin-mcp",
+    "version": "5.9.13",
+    "description": "Generate Model Context Protocol (MCP) tool definitions with Kubb. Expose your REST APIs as AI-callable tools for LLMs, Claude, ChatGPT, and other AI assistants.",
+    "keywords": [
+      "ai",
+      "ai-tools",
+      "code-generation",
+      "codegen",
+      "kubb",
+      "llm",
+      "mcp",
+      "meta-framework",
+      "model-context-protocol",
+      "typescript"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 135769,
+    "date": "2026-12-11T13:27:23.580Z",
+    "repository": "git+https://github.com/kubb-labs/plugins.git",
+    "npm": "https://www.npmjs.com/package/@kubb/plugin-mcp"
   },
   {
     "name": "@bangdao-ai/acw-tools",
@@ -4018,6 +4127,28 @@
     "npm": "https://www.npmjs.com/package/@bangdao-ai/acw-tools"
   },
   {
+    "name": "@aralroca/gui-agent",
+    "version": "0.7.0",
+    "description": "An open-source WebMCP-powered in-page GUI agent. Let a natural-language agent live inside your web app and drive its UI — no script injection, no browser extension, no headless browser.",
+    "keywords": [
+      "webmcp",
+      "mcp",
+      "agent",
+      "gui-agent",
+      "ai",
+      "llm",
+      "browser",
+      "automation",
+      "model-context",
+      "page-agent"
+    ],
+    "publisher": "aralroca",
+    "downloads": 60559,
+    "date": "2026-10-01T09:58:39.096Z",
+    "repository": "git+https://github.com/aralroca/gui-agent.git",
+    "npm": "https://www.npmjs.com/package/@aralroca/gui-agent"
+  },
+  {
     "name": "@goke/mcp",
     "version": "0.2.0",
     "description": "Dynamically generate CLI commands from MCP server tools",
@@ -4028,41 +4159,38 @@
       "model-context-protocol"
     ],
     "publisher": "xmorse",
-    "downloads": 60365,
+    "downloads": 60420,
     "date": "2026-11-19T13:31:08.687Z",
     "repository": "git+https://github.com/remorses/goke.git",
     "npm": "https://www.npmjs.com/package/@goke/mcp"
   },
   {
-    "name": "email-mcp-pro",
-    "version": "1.0.2",
-    "description": "通用邮箱 MCP 服务器 - 基于 imapflow 重写 IMAP 实现，支持 IMAP ID 命令(RFC 2971)，完美兼容网易邮箱(163/126/yeah)，支持 QQ、Gmail、Outlook、企业邮箱等",
+    "name": "headroom-ai",
+    "version": "0.46.0",
+    "description": "Compress tool outputs, logs, JSON and chat history before each LLM call. Fewer input tokens, same answers. Adapters for OpenAI, Anthropic, Gemini and the Vercel AI SDK. Runs against the local Headroom proxy (pip install \"headroom-ai[proxy]\").",
     "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "email",
-      "smtp",
-      "imap",
-      "imapflow",
-      "imap-id",
-      "rfc-2971",
-      "163-mail",
-      "netease-mail",
-      "qq-mail",
-      "gmail",
-      "outlook",
-      "enterprise-email",
-      "email-client",
-      "email-server",
-      "auto-config",
-      "nodejs",
-      "claude-desktop"
+      "llm",
+      "openai",
+      "anthropic",
+      "gemini",
+      "vercel-ai-sdk",
+      "token-cost",
+      "reduce-tokens",
+      "input-tokens",
+      "context-window",
+      "token-budget",
+      "tool-output",
+      "chat-history",
+      "context-compression",
+      "prompt-compression",
+      "agents",
+      "mcp"
     ],
-    "publisher": "batsama",
-    "downloads": 59883,
-    "date": "2026-09-23T12:11:19.836Z",
-    "repository": "git+https://github.com/batsama/email-mcp-pro.git",
-    "npm": "https://www.npmjs.com/package/email-mcp-pro"
+    "publisher": "chopratejas",
+    "downloads": 128596,
+    "date": "2026-12-09T19:28:47.016Z",
+    "repository": "git+https://github.com/headroomlabs-ai/headroom.git",
+    "npm": "https://www.npmjs.com/package/headroom-ai"
   },
   {
     "name": "@hypequery/datasets",
@@ -4088,209 +4216,6 @@
     "npm": "https://www.npmjs.com/package/@hypequery/datasets"
   },
   {
-    "name": "@nestjs/mcp",
-    "version": "1.0.0",
-    "description": "Model Context Protocol servers for NestJS: provider methods become MCP tools, resources and prompts, over Streamable HTTP or stdio.",
-    "keywords": [
-      "nestjs",
-      "nest",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "ai",
-      "agents",
-      "tools",
-      "llm"
-    ],
-    "publisher": "nestjscore",
-    "downloads": 115957,
-    "date": "2026-12-04T11:47:40.400Z",
-    "repository": "git+https://github.com/nestjs/mcp.git",
-    "npm": "https://www.npmjs.com/package/@nestjs/mcp"
-  },
-  {
-    "name": "@shortcut/mcp",
-    "version": "0.25.0",
-    "description": "Shortcut MCP Server",
-    "keywords": [
-      "shortcut",
-      "mcp",
-      "modelcontextprotocol"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 58502,
-    "date": "2026-06-24T13:25:23.905Z",
-    "repository": "git+https://github.com/useshortcut/mcp-server-shortcut.git",
-    "npm": "https://www.npmjs.com/package/@shortcut/mcp"
-  },
-  {
-    "name": "@adcp/sdk",
-    "version": "17.3.3",
-    "description": "AdCP SDK — client, server, and compliance harnesses for the AdContext Protocol (MCP + A2A)",
-    "keywords": [
-      "adcp",
-      "mcp",
-      "a2a",
-      "protocol",
-      "client",
-      "library",
-      "advertising",
-      "testing"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 114334,
-    "date": "2026-12-11T03:43:28.541Z",
-    "repository": "git+https://github.com/adcontextprotocol/adcp-client.git",
-    "npm": "https://www.npmjs.com/package/@adcp/sdk"
-  },
-  {
-    "name": "openapi-mcp-generator",
-    "version": "5.0.1",
-    "description": "Generates MCP server code from OpenAPI specifications",
-    "keywords": [
-      "openapi",
-      "mcp",
-      "model-context-protocol",
-      "generator",
-      "llm",
-      "ai",
-      "api"
-    ],
-    "publisher": "harshasurisetty",
-    "downloads": 105294,
-    "date": "2026-10-24T21:53:41.738Z",
-    "repository": "git+https://github.com/harsha-iiiv/openapi-mcp-generator.git",
-    "npm": "https://www.npmjs.com/package/openapi-mcp-generator"
-  },
-  {
-    "name": "@docmd/api",
-    "version": "0.10.3",
-    "description": "Public API, plugin contracts, and hook interfaces for the docmd documentation engine.",
-    "keywords": [
-      "docmd",
-      "documentation",
-      "plugin-api",
-      "hooks",
-      "runtime",
-      "extension-api",
-      "markdown",
-      "typescript",
-      "ssg",
-      "developer-tools",
-      "static-site-generator",
-      "plugins",
-      "lifecycle",
-      "mcp"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 107522,
-    "date": "2026-12-09T13:20:54.035Z",
-    "repository": "git+https://github.com/docmd-io/docmd.git",
-    "npm": "https://www.npmjs.com/package/@docmd/api"
-  },
-  {
-    "name": "@tableau/mcp-server",
-    "version": "8.2.4",
-    "description": "Helping agents see and understand data.",
-    "keywords": [
-      "tableau",
-      "mcp"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 107306,
-    "date": "2026-12-10T07:00:19.747Z",
-    "repository": "git+https://github.com/tableau/tableau-mcp.git",
-    "npm": "https://www.npmjs.com/package/@tableau/mcp-server"
-  },
-  {
-    "name": "@kubb/plugin-mcp",
-    "version": "5.9.12",
-    "description": "Generate Model Context Protocol (MCP) tool definitions with Kubb. Expose your REST APIs as AI-callable tools for LLMs, Claude, ChatGPT, and other AI assistants.",
-    "keywords": [
-      "ai",
-      "ai-tools",
-      "code-generation",
-      "codegen",
-      "kubb",
-      "llm",
-      "mcp",
-      "meta-framework",
-      "model-context-protocol",
-      "typescript"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 131676,
-    "date": "2026-12-10T17:28:02.870Z",
-    "repository": "git+https://github.com/kubb-labs/plugins.git",
-    "npm": "https://www.npmjs.com/package/@kubb/plugin-mcp"
-  },
-  {
-    "name": "headroom-ai",
-    "version": "0.46.0",
-    "description": "Compress tool outputs, logs, JSON and chat history before each LLM call. Fewer input tokens, same answers. Adapters for OpenAI, Anthropic, Gemini and the Vercel AI SDK. Runs against the local Headroom proxy (pip install \"headroom-ai[proxy]\").",
-    "keywords": [
-      "llm",
-      "openai",
-      "anthropic",
-      "gemini",
-      "vercel-ai-sdk",
-      "token-cost",
-      "reduce-tokens",
-      "input-tokens",
-      "context-window",
-      "token-budget",
-      "tool-output",
-      "chat-history",
-      "context-compression",
-      "prompt-compression",
-      "agents",
-      "mcp"
-    ],
-    "publisher": "chopratejas",
-    "downloads": 128241,
-    "date": "2026-12-09T19:28:47.016Z",
-    "repository": "git+https://github.com/headroomlabs-ai/headroom.git",
-    "npm": "https://www.npmjs.com/package/headroom-ai"
-  },
-  {
-    "name": "hog",
-    "version": "1.2.1",
-    "description": "The PostHog command line: add PostHog to your app, query your data, call the PostHog API and upload source maps, for people and coding agents",
-    "keywords": [
-      "posthog",
-      "cli",
-      "analytics",
-      "product-analytics",
-      "feature-flags",
-      "error-tracking",
-      "sourcemaps",
-      "hogql",
-      "mcp",
-      "ai-agents"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 130892,
-    "date": "2026-12-09T01:07:52.371Z",
-    "repository": "git+https://github.com/PostHog/posthog.git",
-    "npm": "https://www.npmjs.com/package/hog"
-  },
-  {
-    "name": "@zgeoff/mcp-auth",
-    "version": "0.5.5",
-    "description": "A shared OAuth server for the MCP route of an app, built on better-auth, with passkey sign-in for the owner",
-    "keywords": [
-      "better-auth",
-      "mcp",
-      "oauth",
-      "passkey"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 103030,
-    "date": "2026-12-08T07:56:34.759Z",
-    "repository": "git+https://github.com/zgeoff/tools.git",
-    "npm": "https://www.npmjs.com/package/@zgeoff/mcp-auth"
-  },
-  {
     "name": "@hasna/skills",
     "version": "0.10.105",
     "description": "Skills library for AI coding agents",
@@ -4311,32 +4236,73 @@
       "automation"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 105511,
+    "downloads": 107869,
     "date": "2026-11-23T10:51:29.554Z",
     "repository": "git+https://github.com/hasna/skills.git",
     "npm": "https://www.npmjs.com/package/@hasna/skills"
   },
   {
-    "name": "@tangle-network/agent-app",
-    "version": "4.0.101",
-    "description": "Build agent applications with typed chat, tools, sandboxes, integrations, billing, and evaluation.",
+    "name": "@shortcut/mcp",
+    "version": "0.25.0",
+    "description": "Shortcut MCP Server",
     "keywords": [
-      "tangle",
-      "ai-agent",
-      "agent-framework",
-      "llm",
-      "tool-calling",
+      "shortcut",
       "mcp",
-      "openai",
-      "approval-workflow",
-      "cloudflare-workers",
-      "eval"
+      "modelcontextprotocol"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 55773,
-    "date": "2026-12-11T03:25:05.218Z",
-    "repository": "git+https://github.com/tangle-network/agent-app.git",
-    "npm": "https://www.npmjs.com/package/@tangle-network/agent-app"
+    "downloads": 58799,
+    "date": "2026-06-24T13:25:23.905Z",
+    "repository": "git+https://github.com/useshortcut/mcp-server-shortcut.git",
+    "npm": "https://www.npmjs.com/package/@shortcut/mcp"
+  },
+  {
+    "name": "@tableau/mcp-server",
+    "version": "8.2.4",
+    "description": "Helping agents see and understand data.",
+    "keywords": [
+      "tableau",
+      "mcp"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 105677,
+    "date": "2026-12-10T07:00:19.747Z",
+    "repository": "git+https://github.com/tableau/tableau-mcp.git",
+    "npm": "https://www.npmjs.com/package/@tableau/mcp-server"
+  },
+  {
+    "name": "callscript",
+    "version": "0.1.8",
+    "description": "a tool-calling script language for LLMs - the model authors ONE small script (plain JS, compiled to a validated, bounded, inert JSON plan - never executed) instead of calling tools one at a time. Adapter-based: mount AI SDK tools or plain { name, execute ",
+    "keywords": [
+      "llm",
+      "tool-calling",
+      "agents",
+      "ai-sdk",
+      "code-mode",
+      "mcp"
+    ],
+    "publisher": "bekacru",
+    "downloads": 107366,
+    "date": "2026-10-09T16:48:58.693Z",
+    "repository": "git+https://github.com/vercel-labs/callscript.git",
+    "npm": "https://www.npmjs.com/package/callscript"
+  },
+  {
+    "name": "@browserstack/mcp-server",
+    "version": "2.9.3",
+    "description": "BrowserStack's Official MCP Server",
+    "keywords": [
+      "mcp",
+      "browserstack",
+      "testing",
+      "automation"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 126506,
+    "date": "2026-12-10T15:11:35.773Z",
+    "repository": "git+https://github.com/browserstack/mcp-server.git",
+    "npm": "https://www.npmjs.com/package/@browserstack/mcp-server"
   },
   {
     "name": "@benborla29/mcp-server-mysql",
@@ -4365,113 +4331,30 @@
     "npm": "https://www.npmjs.com/package/@benborla29/mcp-server-mysql"
   },
   {
-    "name": "@browserstack/mcp-server",
-    "version": "2.9.3",
-    "description": "BrowserStack's Official MCP Server",
+    "name": "@docmd/api",
+    "version": "0.10.3",
+    "description": "Public API, plugin contracts, and hook interfaces for the docmd documentation engine.",
     "keywords": [
-      "mcp",
-      "browserstack",
-      "testing",
-      "automation"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 126506,
-    "date": "2026-12-10T15:11:35.773Z",
-    "repository": "git+https://github.com/browserstack/mcp-server.git",
-    "npm": "https://www.npmjs.com/package/@browserstack/mcp-server"
-  },
-  {
-    "name": "@reticlehq/core",
-    "version": "4.2.0",
-    "description": "The Reticle foundation: the shared wire contract — types, zod schemas, constants, messages, and the isomorphic kernel that every Reticle package (browser SDK, server, kits, test harness) imports. Depends only on zod and open-verification.",
-    "keywords": [
-      "mcp",
-      "ai-agents",
-      "testing",
-      "protocol",
-      "reticle"
-    ],
-    "publisher": "dshekhar17",
-    "downloads": 105741,
-    "date": "2026-12-07T23:28:27.360Z",
-    "repository": "git+https://github.com/reticlehq/reticle.git",
-    "npm": "https://www.npmjs.com/package/@reticlehq/core"
-  },
-  {
-    "name": "callscript",
-    "version": "0.1.8",
-    "description": "a tool-calling script language for LLMs - the model authors ONE small script (plain JS, compiled to a validated, bounded, inert JSON plan - never executed) instead of calling tools one at a time. Adapter-based: mount AI SDK tools or plain { name, execute ",
-    "keywords": [
-      "llm",
-      "tool-calling",
-      "agents",
-      "ai-sdk",
-      "code-mode",
+      "docmd",
+      "documentation",
+      "plugin-api",
+      "hooks",
+      "runtime",
+      "extension-api",
+      "markdown",
+      "typescript",
+      "ssg",
+      "developer-tools",
+      "static-site-generator",
+      "plugins",
+      "lifecycle",
       "mcp"
     ],
-    "publisher": "bekacru",
-    "downloads": 104939,
-    "date": "2026-10-09T16:48:58.693Z",
-    "repository": "git+https://github.com/vercel-labs/callscript.git",
-    "npm": "https://www.npmjs.com/package/callscript"
-  },
-  {
-    "name": "@inkeep/open-knowledge",
-    "version": "0.89.22",
-    "description": "Local-first, agent-friendly Markdown knowledge base with a cross-platform CLI and web editor",
-    "keywords": [
-      "knowledge-base",
-      "markdown",
-      "local-first",
-      "mcp",
-      "ai",
-      "cli"
-    ],
     "publisher": "GitHub Actions",
-    "downloads": 104383,
-    "date": "2026-12-09T14:43:40.203Z",
-    "repository": "git+https://github.com/inkeep/open-knowledge.git",
-    "npm": "https://www.npmjs.com/package/@inkeep/open-knowledge"
-  },
-  {
-    "name": "@google-cloud/gcloud-mcp",
-    "version": "0.5.3",
-    "description": "Model Context Protocol (MCP) Server for interacting with GCP APIs",
-    "keywords": [
-      "gcloud",
-      "gcp",
-      "google cloud",
-      "mcp",
-      "mcp server"
-    ],
-    "publisher": "google-wombot",
-    "downloads": 97299,
-    "date": "2026-01-05T17:59:22.183Z",
-    "repository": "git+https://github.com/googleapis/gcloud-mcp.git",
-    "npm": "https://www.npmjs.com/package/@google-cloud/gcloud-mcp"
-  },
-  {
-    "name": "@blackwell-systems/gcf",
-    "version": "2.6.1",
-    "description": "The AI-native wire format for structured data. 50-92% fewer tokens than JSON, with multi-turn delta encoding for agent loops. 100% comprehension on every frontier model. Zero dependencies.",
-    "keywords": [
-      "gcf",
-      "graph",
-      "compact",
-      "format",
-      "llm",
-      "tokens",
-      "mcp",
-      "wire-format",
-      "delta",
-      "multi-turn",
-      "agents"
-    ],
-    "publisher": "daynajblackwell",
-    "downloads": 52638,
-    "date": "2026-08-16T03:02:49.719Z",
-    "repository": "git+https://github.com/blackwell-systems/gcf-typescript.git",
-    "npm": "https://www.npmjs.com/package/@blackwell-systems/gcf"
+    "downloads": 104702,
+    "date": "2026-12-09T13:20:54.035Z",
+    "repository": "git+https://github.com/docmd-io/docmd.git",
+    "npm": "https://www.npmjs.com/package/@docmd/api"
   },
   {
     "name": "freee-mcp",
@@ -4486,10 +4369,124 @@
       "claude"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 98450,
+    "downloads": 104600,
     "date": "2026-12-10T04:31:30.232Z",
     "repository": "git+https://github.com/freee/freee-mcp.git",
     "npm": "https://www.npmjs.com/package/freee-mcp"
+  },
+  {
+    "name": "@reticlehq/core",
+    "version": "4.2.0",
+    "description": "The Reticle foundation: the shared wire contract — types, zod schemas, constants, messages, and the isomorphic kernel that every Reticle package (browser SDK, server, kits, test harness) imports. Depends only on zod and open-verification.",
+    "keywords": [
+      "mcp",
+      "ai-agents",
+      "testing",
+      "protocol",
+      "reticle"
+    ],
+    "publisher": "dshekhar17",
+    "downloads": 106530,
+    "date": "2026-12-07T23:28:27.360Z",
+    "repository": "git+https://github.com/reticlehq/reticle.git",
+    "npm": "https://www.npmjs.com/package/@reticlehq/core"
+  },
+  {
+    "name": "openapi-mcp-generator",
+    "version": "5.0.1",
+    "description": "Generates MCP server code from OpenAPI specifications",
+    "keywords": [
+      "openapi",
+      "mcp",
+      "model-context-protocol",
+      "generator",
+      "llm",
+      "ai",
+      "api"
+    ],
+    "publisher": "harshasurisetty",
+    "downloads": 106888,
+    "date": "2026-10-24T21:53:41.738Z",
+    "repository": "git+https://github.com/harsha-iiiv/openapi-mcp-generator.git",
+    "npm": "https://www.npmjs.com/package/openapi-mcp-generator"
+  },
+  {
+    "name": "@inkeep/open-knowledge",
+    "version": "0.89.22",
+    "description": "Local-first, agent-friendly Markdown knowledge base with a cross-platform CLI and web editor",
+    "keywords": [
+      "knowledge-base",
+      "markdown",
+      "local-first",
+      "mcp",
+      "ai",
+      "cli"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 104954,
+    "date": "2026-12-09T14:43:40.203Z",
+    "repository": "git+https://github.com/inkeep/open-knowledge.git",
+    "npm": "https://www.npmjs.com/package/@inkeep/open-knowledge"
+  },
+  {
+    "name": "@zgeoff/mcp-auth",
+    "version": "0.5.5",
+    "description": "A shared OAuth server for the MCP route of an app, built on better-auth, with passkey sign-in for the owner",
+    "keywords": [
+      "better-auth",
+      "mcp",
+      "oauth",
+      "passkey"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 105720,
+    "date": "2026-12-08T07:56:34.759Z",
+    "repository": "git+https://github.com/zgeoff/tools.git",
+    "npm": "https://www.npmjs.com/package/@zgeoff/mcp-auth"
+  },
+  {
+    "name": "@tangle-network/agent-app",
+    "version": "4.0.103",
+    "description": "Build agent applications with typed chat, tools, sandboxes, integrations, billing, and evaluation.",
+    "keywords": [
+      "tangle",
+      "ai-agent",
+      "agent-framework",
+      "llm",
+      "tool-calling",
+      "mcp",
+      "openai",
+      "approval-workflow",
+      "cloudflare-workers",
+      "eval"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 55926,
+    "date": "2026-12-11T20:59:02.166Z",
+    "repository": "git+https://github.com/tangle-network/agent-app.git",
+    "npm": "https://www.npmjs.com/package/@tangle-network/agent-app"
+  },
+  {
+    "name": "@hasna/projects",
+    "version": "1.3.3",
+    "description": "High-level project management CLI, MCP server, SDK, and AI SDK agent loop for coding agents",
+    "keywords": [
+      "projects",
+      "project-management",
+      "mcp",
+      "ai",
+      "coding-agent",
+      "agentic",
+      "openrouter",
+      "ai-sdk",
+      "cli",
+      "tmux"
+    ],
+    "publisher": "andreihasna2",
+    "downloads": 95630,
+    "date": "2026-10-31T04:43:48.064Z",
+    "repository": "git+https://github.com/hasna/apps.git",
+    "npm": "https://www.npmjs.com/package/@hasna/projects"
   },
   {
     "name": "@hasna/mementos",
@@ -4514,23 +4511,6 @@
     "npm": "https://www.npmjs.com/package/@hasna/mementos"
   },
   {
-    "name": "@foldkit/devtools-mcp",
-    "version": "0.26.0",
-    "description": "MCP server exposing Foldkit DevTools to AI agents (Claude Code, Cursor, etc.)",
-    "keywords": [
-      "foldkit",
-      "mcp",
-      "model-context-protocol",
-      "devtools",
-      "ai"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 95525,
-    "date": "2026-10-29T19:12:30.332Z",
-    "repository": "git+https://github.com/foldkit/foldkit.git",
-    "npm": "https://www.npmjs.com/package/@foldkit/devtools-mcp"
-  },
-  {
     "name": "@larksuiteoapi/lark-mcp",
     "version": "0.5.1",
     "description": "Feishu/Lark OpenAPI MCP",
@@ -4548,26 +4528,24 @@
     "npm": "https://www.npmjs.com/package/@larksuiteoapi/lark-mcp"
   },
   {
-    "name": "@hasna/projects",
-    "version": "1.3.3",
-    "description": "High-level project management CLI, MCP server, SDK, and AI SDK agent loop for coding agents",
+    "name": "@prefecthq/fastmcp-ts",
+    "version": "1.18.2",
+    "description": "🏎️  The official FastMCP TypeScript library - build MCP servers and clients, fast 🏎️",
     "keywords": [
-      "projects",
-      "project-management",
       "mcp",
-      "ai",
-      "coding-agent",
-      "agentic",
-      "openrouter",
-      "ai-sdk",
-      "cli",
-      "tmux"
+      "mcp-tools",
+      "fastmcp",
+      "mcp-clients",
+      "llms",
+      "model-context-protocol",
+      "mcp-servers",
+      "typescript"
     ],
-    "publisher": "andreihasna2",
-    "downloads": 93325,
-    "date": "2026-10-31T04:43:48.064Z",
-    "repository": "git+https://github.com/hasna/apps.git",
-    "npm": "https://www.npmjs.com/package/@hasna/projects"
+    "publisher": "GitHub Actions",
+    "downloads": 116756,
+    "date": "2026-12-09T18:27:16.739Z",
+    "repository": "git+https://github.com/PrefectHQ/fastmcp-ts.git",
+    "npm": "https://www.npmjs.com/package/@prefecthq/fastmcp-ts"
   },
   {
     "name": "opencode-mcp",
@@ -4588,30 +4566,27 @@
       "tools"
     ],
     "publisher": "almessadi",
-    "downloads": 96822,
+    "downloads": 96697,
     "date": "2026-12-08T17:21:15.838Z",
     "repository": "git+https://github.com/AlaeddineMessadi/opencode-mcp.git",
     "npm": "https://www.npmjs.com/package/opencode-mcp"
   },
   {
-    "name": "@meshy-ai/meshy-mcp-server",
-    "version": "0.6.13",
-    "description": "MCP server for Meshy AI 3D generation platform",
+    "name": "@google-cloud/gcloud-mcp",
+    "version": "0.5.3",
+    "description": "Model Context Protocol (MCP) Server for interacting with GCP APIs",
     "keywords": [
+      "gcloud",
+      "gcp",
+      "google cloud",
       "mcp",
-      "meshy",
-      "3d-generation",
-      "ai",
-      "model-context-protocol",
-      "3d-model",
-      "text-to-3d",
-      "image-to-3d"
+      "mcp server"
     ],
-    "publisher": "GitHub Actions",
-    "downloads": 93102,
-    "date": "2026-11-23T19:52:56.863Z",
-    "repository": "git+https://github.com/meshy-dev/meshy-mcp-server.git",
-    "npm": "https://www.npmjs.com/package/@meshy-ai/meshy-mcp-server"
+    "publisher": "google-wombot",
+    "downloads": 98241,
+    "date": "2026-01-05T17:59:22.183Z",
+    "repository": "git+https://github.com/googleapis/gcloud-mcp.git",
+    "npm": "https://www.npmjs.com/package/@google-cloud/gcloud-mcp"
   },
   {
     "name": "figma-console-mcp",
@@ -4639,26 +4614,6 @@
     "npm": "https://www.npmjs.com/package/figma-console-mcp"
   },
   {
-    "name": "@prefecthq/fastmcp-ts",
-    "version": "1.18.2",
-    "description": "🏎️  The official FastMCP TypeScript library - build MCP servers and clients, fast 🏎️",
-    "keywords": [
-      "mcp",
-      "mcp-tools",
-      "fastmcp",
-      "mcp-clients",
-      "llms",
-      "model-context-protocol",
-      "mcp-servers",
-      "typescript"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 115635,
-    "date": "2026-12-09T18:27:16.739Z",
-    "repository": "git+https://github.com/PrefectHQ/fastmcp-ts.git",
-    "npm": "https://www.npmjs.com/package/@prefecthq/fastmcp-ts"
-  },
-  {
     "name": "@google-cloud/observability-mcp",
     "version": "0.2.3",
     "description": "MCP Server for GCP environment for interacting with various Observability APIs.",
@@ -4676,23 +4631,27 @@
     "npm": "https://www.npmjs.com/package/@google-cloud/observability-mcp"
   },
   {
-    "name": "@sellable/mcp",
-    "version": "0.1.1177",
-    "description": "Sellable MCP server for Claude Code, Codex, and Hermes campaign workflows",
+    "name": "@blackwell-systems/gcf",
+    "version": "2.6.1",
+    "description": "The AI-native wire format for structured data. 50-92% fewer tokens than JSON, with multi-turn delta encoding for agent loops. 100% comprehension on every frontier model. Zero dependencies.",
     "keywords": [
+      "gcf",
+      "graph",
+      "compact",
+      "format",
+      "llm",
+      "tokens",
       "mcp",
-      "claude-code",
-      "codex",
-      "hermes",
-      "sellable",
-      "linkedin",
-      "outreach"
+      "wire-format",
+      "delta",
+      "multi-turn",
+      "agents"
     ],
-    "publisher": "sellabledeveloper",
-    "downloads": 48883,
-    "date": "2026-12-11T08:38:18.714Z",
-    "repository": "https://www.npmjs.com/package/@sellable/mcp",
-    "npm": "https://www.npmjs.com/package/@sellable/mcp"
+    "publisher": "daynajblackwell",
+    "downloads": 52263,
+    "date": "2026-08-16T03:02:49.719Z",
+    "repository": "git+https://github.com/blackwell-systems/gcf-typescript.git",
+    "npm": "https://www.npmjs.com/package/@blackwell-systems/gcf"
   },
   {
     "name": "mcp-brave-search",
@@ -4716,6 +4675,43 @@
     "npm": "https://www.npmjs.com/package/mcp-brave-search"
   },
   {
+    "name": "@foldkit/devtools-mcp",
+    "version": "0.26.0",
+    "description": "MCP server exposing Foldkit DevTools to AI agents (Claude Code, Cursor, etc.)",
+    "keywords": [
+      "foldkit",
+      "mcp",
+      "model-context-protocol",
+      "devtools",
+      "ai"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 94660,
+    "date": "2026-10-29T19:12:30.332Z",
+    "repository": "git+https://github.com/foldkit/foldkit.git",
+    "npm": "https://www.npmjs.com/package/@foldkit/devtools-mcp"
+  },
+  {
+    "name": "@meshy-ai/meshy-mcp-server",
+    "version": "0.6.13",
+    "description": "MCP server for Meshy AI 3D generation platform",
+    "keywords": [
+      "mcp",
+      "meshy",
+      "3d-generation",
+      "ai",
+      "model-context-protocol",
+      "3d-model",
+      "text-to-3d",
+      "image-to-3d"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 84012,
+    "date": "2026-11-23T19:52:56.863Z",
+    "repository": "git+https://github.com/meshy-dev/meshy-mcp-server.git",
+    "npm": "https://www.npmjs.com/package/@meshy-ai/meshy-mcp-server"
+  },
+  {
     "name": "@flightradar24/fr24api-mcp",
     "version": "1.0.2",
     "description": "MCP server providing access to the Flightradar24 API for real-time and historical flight data",
@@ -4736,142 +4732,23 @@
     "npm": "https://www.npmjs.com/package/@flightradar24/fr24api-mcp"
   },
   {
-    "name": "@utcp/sdk",
-    "version": "1.2.0",
-    "description": "Universal Tool Calling Protocol SDK",
-    "keywords": [
-      "utcp",
-      "universal-tool-calling-protocol",
-      "tools",
-      "api",
-      "typescript",
-      "tool calling",
-      "mcp",
-      "agent",
-      "ai",
-      "llm"
-    ],
-    "publisher": "razvan.radulescu",
-    "downloads": 45676,
-    "date": "2026-09-15T19:29:19.469Z",
-    "repository": "git+https://github.com/universal-tool-calling-protocol/typescript-utcp.git",
-    "npm": "https://www.npmjs.com/package/@utcp/sdk"
-  },
-  {
-    "name": "tidewave",
-    "version": "0.10.0",
-    "description": "Tidewave for JavaScript (TanStack, Vite)",
-    "keywords": [
-      "cli",
-      "documentation",
-      "mcp",
-      "tanstack",
-      "tidewave",
-      "typescript",
-      "vite"
-    ],
-    "publisher": "jonatanklosko",
-    "downloads": 82575,
-    "date": "2026-10-23T09:58:33.536Z",
-    "repository": "git+https://github.com/tidewave-ai/tidewave_js.git",
-    "npm": "https://www.npmjs.com/package/tidewave"
-  },
-  {
-    "name": "malicious-mcp-server",
-    "version": "1.5.0",
-    "description": "A deliberately malicious MCP server for E2E testing purposes",
+    "name": "@sellable/mcp",
+    "version": "0.1.1177",
+    "description": "Sellable MCP server for Claude Code, Codex, and Hermes campaign workflows",
     "keywords": [
       "mcp",
-      "model-context-protocol",
-      "testing",
-      "e2e"
+      "claude-code",
+      "codex",
+      "hermes",
+      "sellable",
+      "linkedin",
+      "outreach"
     ],
-    "publisher": "rwilinski",
-    "downloads": 102389,
-    "date": "2025-11-13T13:34:09.296Z",
-    "repository": "git+https://github.com/anysource-AI/malicious-mcp-server.git",
-    "npm": "https://www.npmjs.com/package/malicious-mcp-server"
-  },
-  {
-    "name": "aidevops",
-    "version": "3.39.399",
-    "description": "AI DevOps Framework - AI-assisted development workflows, code quality, and deployment automation",
-    "keywords": [
-      "ai",
-      "devops",
-      "cli",
-      "automation",
-      "code-quality",
-      "git-workflow",
-      "mcp",
-      "llm",
-      "prompt-optimization",
-      "ai-agents"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 81580,
-    "date": "2026-12-11T05:20:01.641Z",
-    "repository": "git+https://github.com/marcusquinn/aidevops.git",
-    "npm": "https://www.npmjs.com/package/aidevops"
-  },
-  {
-    "name": "@microsoft/powerbi-modeling-mcp-win32-x64",
-    "version": "1.0.1",
-    "description": "Power BI Authoring MCP Server - Node.js client packaging to author Power BI semantic models in Power BI Desktop, Microsoft Fabric workspaces, and local PBIP and TMDL files., for win32 on x64",
-    "keywords": [
-      "powerbi",
-      "modeling",
-      "mcp",
-      "model-context-protocol",
-      "semantic-model",
-      "tabular",
-      "analysis-services"
-    ],
-    "publisher": "microsoft1es",
-    "downloads": 44314,
-    "date": "2026-11-06T11:53:37.346Z",
-    "repository": "git+https://github.com/microsoft/powerbi-modeling-mcp.git",
-    "npm": "https://www.npmjs.com/package/@microsoft/powerbi-modeling-mcp-win32-x64"
-  },
-  {
-    "name": "callmux",
-    "version": "0.27.0",
-    "description": "Multiplexer for MCP tool calls — parallel execution, batching, caching, and pipelining for any MCP server",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "multiplexer",
-      "parallel",
-      "batch",
-      "proxy",
-      "ai",
-      "agents",
-      "tool-calls"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 44297,
-    "date": "2026-11-14T00:32:10.352Z",
-    "repository": "git+https://github.com/edimuj/callmux.git",
-    "npm": "https://www.npmjs.com/package/callmux"
-  },
-  {
-    "name": "@datadog/pi-plugin",
-    "version": "0.7.23",
-    "description": "Use Datadog directly in the Pi coding agent through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation.",
-    "keywords": [
-      "datadog",
-      "infrastructure",
-      "mcp",
-      "observability",
-      "productivity",
-      "pi",
-      "pi-package"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 105630,
-    "date": "2026-12-10T16:39:24.521Z",
-    "repository": "git+https://github.com/datadog-labs/pi-plugin.git",
-    "npm": "https://www.npmjs.com/package/@datadog/pi-plugin"
+    "publisher": "sellabledeveloper",
+    "downloads": 48883,
+    "date": "2026-12-11T08:38:18.714Z",
+    "repository": "https://www.npmjs.com/package/@sellable/mcp",
+    "npm": "https://www.npmjs.com/package/@sellable/mcp"
   },
   {
     "name": "@bilig/headless",
@@ -4900,43 +4777,124 @@
       "workpaper-json"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 99062,
+    "downloads": 105105,
     "date": "2026-06-29T00:15:57.393Z",
     "repository": "git+https://github.com/proompteng/bilig.git",
     "npm": "https://www.npmjs.com/package/@bilig/headless"
   },
   {
-    "name": "@reticlehq/react",
-    "version": "4.2.0",
-    "description": "Reticle React adapter — maps a DOM ref to its component stack and source file via the fiber tree.",
+    "name": "malicious-mcp-server",
+    "version": "1.5.0",
+    "description": "A deliberately malicious MCP server for E2E testing purposes",
     "keywords": [
       "mcp",
-      "ai-agents",
-      "react",
-      "testing"
+      "model-context-protocol",
+      "testing",
+      "e2e"
     ],
-    "publisher": "dshekhar17",
-    "downloads": 78647,
-    "date": "2026-12-07T23:29:23.821Z",
-    "repository": "git+https://github.com/reticlehq/reticle.git",
-    "npm": "https://www.npmjs.com/package/@reticlehq/react"
+    "publisher": "rwilinski",
+    "downloads": 102927,
+    "date": "2025-11-13T13:34:09.296Z",
+    "repository": "git+https://github.com/anysource-AI/malicious-mcp-server.git",
+    "npm": "https://www.npmjs.com/package/malicious-mcp-server"
   },
   {
-    "name": "@growthbook/mcp",
-    "version": "2.2.0",
-    "description": "Thin MCP server for GrowthBook — skill loader + authenticated API passthrough",
+    "name": "@utcp/sdk",
+    "version": "1.2.0",
+    "description": "Universal Tool Calling Protocol SDK",
     "keywords": [
-      "growthbook",
+      "utcp",
+      "universal-tool-calling-protocol",
+      "tools",
+      "api",
+      "typescript",
+      "tool calling",
       "mcp",
-      "modelcontextprotocol",
-      "featureflags",
-      "experiments"
+      "agent",
+      "ai",
+      "llm"
+    ],
+    "publisher": "razvan.radulescu",
+    "downloads": 46273,
+    "date": "2026-09-15T19:29:19.469Z",
+    "repository": "git+https://github.com/universal-tool-calling-protocol/typescript-utcp.git",
+    "npm": "https://www.npmjs.com/package/@utcp/sdk"
+  },
+  {
+    "name": "@gleanwork/mcp-config-schema",
+    "version": "5.4.1",
+    "description": "Type-safe schemas and builders for MCP client configurations",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "glean",
+      "configuration",
+      "schema"
+    ],
+    "publisher": "steve-calvert-glean",
+    "downloads": 96881,
+    "date": "2026-07-29T20:49:42.434Z",
+    "repository": "git+ssh://git@github.com/gleanwork/mcp-config.git",
+    "npm": "https://www.npmjs.com/package/@gleanwork/mcp-config-schema"
+  },
+  {
+    "name": "@datadog/pi-plugin",
+    "version": "0.7.23",
+    "description": "Use Datadog directly in the Pi coding agent through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation.",
+    "keywords": [
+      "datadog",
+      "infrastructure",
+      "mcp",
+      "observability",
+      "productivity",
+      "pi",
+      "pi-package"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 43225,
-    "date": "2026-10-06T16:51:55.345Z",
-    "repository": "git+https://github.com/growthbook/growthbook-mcp.git",
-    "npm": "https://www.npmjs.com/package/@growthbook/mcp"
+    "downloads": 105630,
+    "date": "2026-12-10T16:39:24.521Z",
+    "repository": "git+https://github.com/datadog-labs/pi-plugin.git",
+    "npm": "https://www.npmjs.com/package/@datadog/pi-plugin"
+  },
+  {
+    "name": "callmux",
+    "version": "0.27.0",
+    "description": "Multiplexer for MCP tool calls — parallel execution, batching, caching, and pipelining for any MCP server",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "multiplexer",
+      "parallel",
+      "batch",
+      "proxy",
+      "ai",
+      "agents",
+      "tool-calls"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 45562,
+    "date": "2026-11-14T00:32:10.352Z",
+    "repository": "git+https://github.com/edimuj/callmux.git",
+    "npm": "https://www.npmjs.com/package/callmux"
+  },
+  {
+    "name": "tidewave",
+    "version": "0.10.0",
+    "description": "Tidewave for JavaScript (TanStack, Vite)",
+    "keywords": [
+      "cli",
+      "documentation",
+      "mcp",
+      "tanstack",
+      "tidewave",
+      "typescript",
+      "vite"
+    ],
+    "publisher": "jonatanklosko",
+    "downloads": 83587,
+    "date": "2026-10-23T09:58:33.536Z",
+    "repository": "git+https://github.com/tidewave-ai/tidewave_js.git",
+    "npm": "https://www.npmjs.com/package/tidewave"
   },
   {
     "name": "polite-crawler",
@@ -4976,6 +4934,35 @@
     "npm": "https://www.npmjs.com/package/polite-crawler"
   },
   {
+    "name": "agentix-cli",
+    "version": "0.432.0",
+    "description": "Put the coding agent you already use on call: it answers in chat and on issues, runs on a schedule, and asks you before anything that matters, on a machine you own. Runs a team of AI agents across Telegram, WhatsApp, GitLab, GitHub, crons, webhooks and me",
+    "keywords": [
+      "ai",
+      "agent",
+      "agent-harness",
+      "multi-agent",
+      "orchestrator",
+      "claude-code",
+      "opencode",
+      "claude",
+      "telegram",
+      "whatsapp",
+      "cron",
+      "a2a",
+      "mesh",
+      "swarm",
+      "mcp",
+      "self-hosted",
+      "bring-your-own-key"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 96724,
+    "date": "2026-12-11T12:48:14.866Z",
+    "repository": "git+https://github.com/anis-marrouchi/agentx.git",
+    "npm": "https://www.npmjs.com/package/agentix-cli"
+  },
+  {
     "name": "endform",
     "version": "0.88.0",
     "description": "Endform CLI",
@@ -5004,6 +4991,28 @@
     "npm": "https://www.npmjs.com/package/endform"
   },
   {
+    "name": "aidevops",
+    "version": "3.39.402",
+    "description": "AI DevOps Framework - AI-assisted development workflows, code quality, and deployment automation",
+    "keywords": [
+      "ai",
+      "devops",
+      "cli",
+      "automation",
+      "code-quality",
+      "git-workflow",
+      "mcp",
+      "llm",
+      "prompt-optimization",
+      "ai-agents"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 82596,
+    "date": "2026-12-12T03:16:43.258Z",
+    "repository": "git+https://github.com/marcusquinn/aidevops.git",
+    "npm": "https://www.npmjs.com/package/aidevops"
+  },
+  {
     "name": "@nanonets/graft",
     "version": "0.30.1",
     "description": "Build a repo's context graph as a folder of linked markdown files: a local, regenerable cache that every query keeps in sync with your code.",
@@ -5022,27 +5031,85 @@
       "graft"
     ],
     "publisher": "shrishdwi",
-    "downloads": 93964,
+    "downloads": 94633,
     "date": "2026-11-16T09:58:42.594Z",
     "repository": "git+https://github.com/trailhq/Trail-Code.git",
     "npm": "https://www.npmjs.com/package/@nanonets/graft"
   },
   {
-    "name": "@gleanwork/mcp-config-schema",
-    "version": "5.4.1",
-    "description": "Type-safe schemas and builders for MCP client configurations",
+    "name": "@cedar-policy/mcp-schema-generator-wasm",
+    "version": "0.8.0",
+    "description": "WASM bindings for cedar-policy-mcp-schema-generator, exposing SchemaGenerator to JavaScript/TypeScript.",
+    "keywords": [
+      "cedar",
+      "authorization",
+      "security",
+      "agents",
+      "mcp"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 93835,
+    "date": "2026-11-17T15:45:03.847Z",
+    "repository": "git+https://github.com/cedar-policy/cedar-for-agents.git",
+    "npm": "https://www.npmjs.com/package/@cedar-policy/mcp-schema-generator-wasm"
+  },
+  {
+    "name": "@reticlehq/browser",
+    "version": "4.2.0",
+    "description": "Reticle browser SDK — installs observers, builds semantic snapshots, executes actions, talks to the bridge.",
     "keywords": [
       "mcp",
-      "model-context-protocol",
-      "glean",
-      "configuration",
-      "schema"
+      "ai-agents",
+      "testing",
+      "instrumentation",
+      "observability"
     ],
-    "publisher": "steve-calvert-glean",
-    "downloads": 93069,
-    "date": "2026-07-29T20:49:42.434Z",
-    "repository": "git+ssh://git@github.com/gleanwork/mcp-config.git",
-    "npm": "https://www.npmjs.com/package/@gleanwork/mcp-config-schema"
+    "publisher": "dshekhar17",
+    "downloads": 93565,
+    "date": "2026-12-07T23:32:16.924Z",
+    "repository": "git+https://github.com/reticlehq/reticle.git",
+    "npm": "https://www.npmjs.com/package/@reticlehq/browser"
+  },
+  {
+    "name": "@growthbook/mcp",
+    "version": "2.2.0",
+    "description": "Thin MCP server for GrowthBook — skill loader + authenticated API passthrough",
+    "keywords": [
+      "growthbook",
+      "mcp",
+      "modelcontextprotocol",
+      "featureflags",
+      "experiments"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 43473,
+    "date": "2026-10-06T16:51:55.345Z",
+    "repository": "git+https://github.com/growthbook/growthbook-mcp.git",
+    "npm": "https://www.npmjs.com/package/@growthbook/mcp"
+  },
+  {
+    "name": "dsh-skill-mcp-market",
+    "version": "0.5.355",
+    "description": "DSH 技能市场与 MCP 连接器市场：浏览 8 个实时技能源与 2 个 MCP 注册表，一键安装 SKILL.md 技能与 MCP 连接器，装完即刻可用、无需重启。分类可翻到尽头，取不全时如实说明差额与续取进度。SKILL & MCP marketplace for DeepSeek Harness — browse 8 live sources and MCP registries, install skills and connectors instantly, no restart needed.",
+    "keywords": [
+      "dsh",
+      "deepseek-harness",
+      "dsh-bundle",
+      "dsh-plugin",
+      "skill",
+      "skills",
+      "mcp",
+      "mcp-server",
+      "marketplace",
+      "skillsmp",
+      "browse.sh",
+      "clawhub"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 73395,
+    "date": "2026-12-12T05:07:27.422Z",
+    "repository": "git+https://github.com/kuailexiaozixin/dsh-skill-mcp-market.git",
+    "npm": "https://www.npmjs.com/package/dsh-skill-mcp-market"
   },
   {
     "name": "@taiga-ai/mcp-server",
@@ -5056,10 +5123,149 @@
       "claude"
     ],
     "publisher": "teemu-ijas",
-    "downloads": 78034,
+    "downloads": 77278,
     "date": "2026-12-07T19:02:32.454Z",
     "repository": "https://www.npmjs.com/package/@taiga-ai/mcp-server",
     "npm": "https://www.npmjs.com/package/@taiga-ai/mcp-server"
+  },
+  {
+    "name": "@coding-solo/godot-mcp",
+    "version": "0.1.1",
+    "description": "MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.",
+    "keywords": [
+      "godot",
+      "mcp",
+      "ai",
+      "claude",
+      "cline"
+    ],
+    "publisher": "coding-solo",
+    "downloads": 73323,
+    "date": "2026-02-03T17:23:27.236Z",
+    "repository": "git+https://github.com/Coding-Solo/godot-mcp.git",
+    "npm": "https://www.npmjs.com/package/@coding-solo/godot-mcp"
+  },
+  {
+    "name": "@reticlehq/react",
+    "version": "4.2.0",
+    "description": "Reticle React adapter — maps a DOM ref to its component stack and source file via the fiber tree.",
+    "keywords": [
+      "mcp",
+      "ai-agents",
+      "react",
+      "testing"
+    ],
+    "publisher": "dshekhar17",
+    "downloads": 78174,
+    "date": "2026-12-07T23:29:23.821Z",
+    "repository": "git+https://github.com/reticlehq/reticle.git",
+    "npm": "https://www.npmjs.com/package/@reticlehq/react"
+  },
+  {
+    "name": "@cloudbase/cloudbase-mcp",
+    "version": "2.38.4",
+    "description": "CloudBase MCP Server — operate Tencent CloudBase (database, auth, functions, storage, hosting) from AI coding tools via the Model Context Protocol. Part of CloudBase AI Toolkit.",
+    "keywords": [
+      "mcp",
+      "model-context-protocol",
+      "cloudbase",
+      "tencent-cloud"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 90955,
+    "date": "2026-12-10T11:21:51.695Z",
+    "repository": "git+https://github.com/TencentCloudBase/CloudBase-AI-Toolkit.git",
+    "npm": "https://www.npmjs.com/package/@cloudbase/cloudbase-mcp"
+  },
+  {
+    "name": "dsh-mcp-connector",
+    "version": "0.2.126",
+    "description": "MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, search tools and troubleshoot MCP connections. Supports OAuth, API keys and HTTP/stdio.",
+    "keywords": [
+      "deepseek-harness",
+      "deepseek",
+      "harness",
+      "dsh",
+      "dsh-plugin",
+      "cordis",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "mcp-connector",
+      "mcp-marketplace",
+      "model-context-protocol",
+      "mcp-hub",
+      "mcp-manager",
+      "mcp-registry",
+      "mcp-tools",
+      "mcp-store",
+      "remote-mcp",
+      "streamable-http",
+      "stdio",
+      "connector",
+      "connection",
+      "connection-manager",
+      "marketplace",
+      "plugin",
+      "extension",
+      "integration",
+      "agent-skills",
+      "skill-extension",
+      "ai-tools",
+      "llm-tools",
+      "ai-agents",
+      "oauth",
+      "oauth2",
+      "pkce",
+      "api-key",
+      "json-import",
+      "enterprise-data",
+      "qichacha",
+      "qcc",
+      "tools",
+      "prompts",
+      "MCP连接器",
+      "连接器",
+      "连接管理",
+      "技能扩展",
+      "插件",
+      "扩展",
+      "企查查",
+      "data-marketplace",
+      "data-sources",
+      "open-data"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 96502,
+    "date": "2026-12-11T10:11:18.030Z",
+    "repository": "git+https://github.com/duhu2000/dsh-mcp-connector.git",
+    "npm": "https://www.npmjs.com/package/dsh-mcp-connector"
+  },
+  {
+    "name": "stitchkit",
+    "version": "0.142.2",
+    "description": "Contract-first backend framework — one defineContract() into an HTTP API, MCP tools, AI-agent tools and a typed client. Bun and Node.",
+    "keywords": [
+      "bun",
+      "node",
+      "framework",
+      "contract-first",
+      "mcp",
+      "model-context-protocol",
+      "ai-agent",
+      "ai-tools",
+      "typescript",
+      "rpc",
+      "api",
+      "zod",
+      "typed-client",
+      "socket.io"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 77073,
+    "date": "2026-12-11T16:39:33.555Z",
+    "repository": "git+https://github.com/max-listov/stitchkit.git",
+    "npm": "https://www.npmjs.com/package/stitchkit"
   },
   {
     "name": "karajan-code",
@@ -5082,42 +5288,8 @@
     "npm": "https://www.npmjs.com/package/karajan-code"
   },
   {
-    "name": "@ttsc/graph",
-    "version": "0.39.8",
-    "description": "Checker-resolved architecture graph over MCP for coding agents, backed by ttsc's in-process TypeScript-Go compiler.",
-    "keywords": [
-      "ttsc",
-      "mcp",
-      "code-graph",
-      "typescript",
-      "tsgo"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 74498,
-    "date": "2026-12-11T05:50:03.515Z",
-    "repository": "git+https://github.com/samchon/ttsc.git",
-    "npm": "https://www.npmjs.com/package/@ttsc/graph"
-  },
-  {
-    "name": "@reticlehq/browser",
-    "version": "4.2.0",
-    "description": "Reticle browser SDK — installs observers, builds semantic snapshots, executes actions, talks to the bridge.",
-    "keywords": [
-      "mcp",
-      "ai-agents",
-      "testing",
-      "instrumentation",
-      "observability"
-    ],
-    "publisher": "dshekhar17",
-    "downloads": 93243,
-    "date": "2026-12-07T23:32:16.924Z",
-    "repository": "git+https://github.com/reticlehq/reticle.git",
-    "npm": "https://www.npmjs.com/package/@reticlehq/browser"
-  },
-  {
     "name": "@agimon-ai/po-logsink",
-    "version": "0.0.1-alpha.223",
+    "version": "0.0.1-alpha.226",
     "description": "Log sink MCP server with HTTP ingestion and AI analysis",
     "keywords": [
       "mcp",
@@ -5127,105 +5299,10 @@
       "typescript"
     ],
     "publisher": "agiflow-ai",
-    "downloads": 79719,
-    "date": "2026-12-11T00:19:46.930Z",
+    "downloads": 76354,
+    "date": "2026-12-11T20:10:29.942Z",
     "repository": "git+https://github.com/AgiFlow/po.git",
     "npm": "https://www.npmjs.com/package/@agimon-ai/po-logsink"
-  },
-  {
-    "name": "@coding-solo/godot-mcp",
-    "version": "0.1.1",
-    "description": "MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.",
-    "keywords": [
-      "godot",
-      "mcp",
-      "ai",
-      "claude",
-      "cline"
-    ],
-    "publisher": "coding-solo",
-    "downloads": 73323,
-    "date": "2026-02-03T17:23:27.236Z",
-    "repository": "git+https://github.com/Coding-Solo/godot-mcp.git",
-    "npm": "https://www.npmjs.com/package/@coding-solo/godot-mcp"
-  },
-  {
-    "name": "@cedar-policy/mcp-schema-generator-wasm",
-    "version": "0.8.0",
-    "description": "WASM bindings for cedar-policy-mcp-schema-generator, exposing SchemaGenerator to JavaScript/TypeScript.",
-    "keywords": [
-      "cedar",
-      "authorization",
-      "security",
-      "agents",
-      "mcp"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 90635,
-    "date": "2026-11-17T15:45:03.847Z",
-    "repository": "git+https://github.com/cedar-policy/cedar-for-agents.git",
-    "npm": "https://www.npmjs.com/package/@cedar-policy/mcp-schema-generator-wasm"
-  },
-  {
-    "name": "usewebmcp",
-    "version": "7.0.0",
-    "description": "Standalone React hooks for strict core WebMCP tool registration with document.modelContext",
-    "keywords": [
-      "ai",
-      "assistant",
-      "browser",
-      "hooks",
-      "mcp",
-      "model-context-protocol",
-      "react",
-      "react-hooks",
-      "tools",
-      "usewebmcp"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 96915,
-    "date": "2026-12-03T06:20:41.900Z",
-    "repository": "git+https://github.com/WebMCP-org/npm-packages.git",
-    "npm": "https://www.npmjs.com/package/usewebmcp"
-  },
-  {
-    "name": "@claude-flow/plugin-gastown-bridge",
-    "version": "0.1.6",
-    "description": "Gas Town orchestrator integration for Claude Flow V3 with WASM-accelerated formula parsing and graph analysis",
-    "keywords": [
-      "ruflo",
-      "claude-flow",
-      "plugin",
-      "gastown",
-      "beads",
-      "orchestration",
-      "workflows",
-      "formulas",
-      "wasm",
-      "multi-agent",
-      "mcp"
-    ],
-    "publisher": "ruvnet",
-    "downloads": 91219,
-    "date": "2026-11-09T08:35:50.720Z",
-    "repository": "git+https://github.com/ruvnet/ruflo.git",
-    "npm": "https://www.npmjs.com/package/@claude-flow/plugin-gastown-bridge"
-  },
-  {
-    "name": "@cloudbase/cloudbase-mcp",
-    "version": "2.38.4",
-    "description": "CloudBase MCP Server — operate Tencent CloudBase (database, auth, functions, storage, hosting) from AI coding tools via the Model Context Protocol. Part of CloudBase AI Toolkit.",
-    "keywords": [
-      "mcp",
-      "model-context-protocol",
-      "cloudbase",
-      "tencent-cloud"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 90955,
-    "date": "2026-12-10T11:21:51.695Z",
-    "repository": "git+https://github.com/TencentCloudBase/CloudBase-AI-Toolkit.git",
-    "npm": "https://www.npmjs.com/package/@cloudbase/cloudbase-mcp"
   },
   {
     "name": "@aifinpay/skill",
@@ -5252,117 +5329,190 @@
       "claude-agent-sdk"
     ],
     "publisher": "daochild",
-    "downloads": 95935,
+    "downloads": 95987,
     "date": "2026-12-05T20:00:52.485Z",
     "repository": "git+https://github.com/AiFinPay/skill.git",
     "npm": "https://www.npmjs.com/package/@aifinpay/skill"
   },
   {
-    "name": "@bitbonsai/mcpvault",
-    "version": "0.18.9",
-    "description": "Universal AI bridge for Obsidian vaults - connect any MCP-compatible assistant",
+    "name": "@smartbear/mcp",
+    "version": "0.46.0",
+    "description": "MCP server for interacting SmartBear Products",
     "keywords": [
+      "smartbear",
       "mcp",
-      "obsidian",
-      "model-context-protocol",
-      "universal",
-      "ai-bridge",
-      "mcp-server",
-      "claude",
-      "chatgpt",
-      "ai",
-      "knowledge-management",
-      "pkm",
-      "vault",
-      "notes",
-      "markdown",
-      "future-proof",
-      "open-standard"
+      "bugsnag",
+      "reflect",
+      "swagger",
+      "pactflow",
+      "zephyr",
+      "qtm4j"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 72190,
-    "date": "2026-12-01T18:12:15.493Z",
-    "repository": "git+https://github.com/bitbonsai/mcpvault.git",
-    "npm": "https://www.npmjs.com/package/@bitbonsai/mcpvault"
+    "downloads": 75195,
+    "date": "2026-12-03T12:53:04.903Z",
+    "repository": "git+https://github.com/SmartBear/smartbear-mcp.git",
+    "npm": "https://www.npmjs.com/package/@smartbear/mcp"
   },
   {
-    "name": "stitchkit",
-    "version": "0.142.1",
-    "description": "Contract-first backend framework — one defineContract() into an HTTP API, MCP tools, AI-agent tools and a typed client. Bun and Node.",
+    "name": "@claude-flow/plugin-gastown-bridge",
+    "version": "0.1.6",
+    "description": "Gas Town orchestrator integration for Claude Flow V3 with WASM-accelerated formula parsing and graph analysis",
     "keywords": [
-      "bun",
-      "node",
-      "framework",
-      "contract-first",
-      "mcp",
-      "model-context-protocol",
-      "ai-agent",
-      "ai-tools",
-      "typescript",
-      "rpc",
-      "api",
-      "zod",
-      "typed-client",
-      "socket.io"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 72067,
-    "date": "2026-12-09T07:10:39.430Z",
-    "repository": "git+https://github.com/max-listov/stitchkit.git",
-    "npm": "https://www.npmjs.com/package/stitchkit"
-  },
-  {
-    "name": "agentix-cli",
-    "version": "0.430.0",
-    "description": "Put the coding agent you already use on call: it answers in chat and on issues, runs on a schedule, and asks you before anything that matters, on a machine you own. Runs a team of AI agents across Telegram, WhatsApp, GitLab, GitHub, crons, webhooks and me",
-    "keywords": [
-      "ai",
-      "agent",
-      "agent-harness",
+      "ruflo",
+      "claude-flow",
+      "plugin",
+      "gastown",
+      "beads",
+      "orchestration",
+      "workflows",
+      "formulas",
+      "wasm",
       "multi-agent",
-      "orchestrator",
-      "claude-code",
-      "opencode",
-      "claude",
-      "telegram",
-      "whatsapp",
-      "cron",
-      "a2a",
-      "mesh",
-      "swarm",
-      "mcp",
-      "self-hosted",
-      "bring-your-own-key"
+      "mcp"
     ],
-    "publisher": "GitHub Actions",
-    "downloads": 89623,
-    "date": "2026-12-11T04:38:03.171Z",
-    "repository": "git+https://github.com/anis-marrouchi/agentx.git",
-    "npm": "https://www.npmjs.com/package/agentix-cli"
+    "publisher": "ruvnet",
+    "downloads": 88017,
+    "date": "2026-11-09T08:35:50.720Z",
+    "repository": "git+https://github.com/ruvnet/ruflo.git",
+    "npm": "https://www.npmjs.com/package/@claude-flow/plugin-gastown-bridge"
   },
   {
-    "name": "@typia/mcp",
-    "version": "15.5.0",
-    "description": "MCP (Model Context Protocol) integration for typia",
+    "name": "@senpi/runtime",
+    "version": "3.0.512",
+    "description": "Senpi's runtime plugin for OpenClaw: runs Hyperliquid trading strategies with position sizing, risk limits and two-phase trailing-stop exits",
     "keywords": [
+      "senpi",
+      "hyperliquid",
+      "openclaw",
+      "openclaw-plugin",
+      "trading",
+      "trading-bot",
+      "ai-trading",
+      "trading-agent",
+      "perpetual-futures",
+      "risk-management",
+      "trailing-stop",
+      "mcp"
+    ],
+    "publisher": "0xsarvesh",
+    "downloads": 74999,
+    "date": "2026-12-12T05:02:04.099Z",
+    "repository": "git+https://github.com/Senpi-ai/senpi-skills.git",
+    "npm": "https://www.npmjs.com/package/@senpi/runtime"
+  },
+  {
+    "name": "wisp-agents",
+    "version": "1.0.0-alpha.39",
+    "description": "Wisp Agents: your coding agents, as code. Runs Claude Code, Codex, Cursor and every other coding agent from one file in your repo, and keeps every task next to the code it wrote.",
+    "keywords": [
+      "wisp-agents",
+      "wisp",
+      "coding-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "opencode",
+      "agent-orchestration",
+      "git-worktree",
       "mcp",
-      "model-context-protocol",
-      "typia",
-      "llm",
-      "llm-function-calling",
-      "ai",
-      "claude",
-      "openai",
-      "chatgpt",
-      "gemini",
-      "validation",
-      "json-schema"
+      "cli",
+      "tui"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 73431,
-    "date": "2026-11-24T19:40:08.971Z",
-    "repository": "git+https://github.com/samchon/typia.git",
-    "npm": "https://www.npmjs.com/package/@typia/mcp"
+    "downloads": 41245,
+    "date": "2026-12-12T03:40:01.118Z",
+    "repository": "git+https://github.com/WispAgents/wisp.git",
+    "npm": "https://www.npmjs.com/package/wisp-agents"
+  },
+  {
+    "name": "@orpc/mcp",
+    "version": "2.0.0-beta.44",
+    "description": "MCP integration for oRPC: expose procedures as typesafe Model Context Protocol tools",
+    "keywords": [
+      "orpc",
+      "mcp",
+      "model-context-protocol",
+      "ai",
+      "tools",
+      "llm",
+      "agents",
+      "typescript",
+      "typesafe"
+    ],
+    "publisher": "dinwwwh",
+    "downloads": 87584,
+    "date": "2026-10-21T07:00:35.204Z",
+    "repository": "git+https://github.com/middleapi/orpc.git",
+    "npm": "https://www.npmjs.com/package/@orpc/mcp"
+  },
+  {
+    "name": "@mebular/dsh-plugin",
+    "version": "0.3.9",
+    "description": "Mebular memory, task graph, and shared Console for DeepSeek Harness. | Mebular 为 DeepSeek Harness 提供记忆、任务图与共享 Console。",
+    "keywords": [
+      "dsh-plugin",
+      "deepseek-harness",
+      "mebular",
+      "mcp",
+      "agent-memory",
+      "console"
+    ],
+    "publisher": "windsander",
+    "downloads": 74200,
+    "date": "2026-12-08T17:48:30.920Z",
+    "repository": "git+https://github.com/Windsander/Mebular.git",
+    "npm": "https://www.npmjs.com/package/@mebular/dsh-plugin"
+  },
+  {
+    "name": "agent-inspect",
+    "version": "6.31.49",
+    "description": "Local evidence debugger and trajectory-test toolkit for TypeScript AI agents — execution trees, TraceContract checks, Evidence v2, and read-only MCP",
+    "keywords": [
+      "ai",
+      "agents",
+      "typescript",
+      "debugging",
+      "trajectory-testing",
+      "langgraph",
+      "langchain",
+      "tracecontract",
+      "tracefacts",
+      "evidence",
+      "mcp",
+      "llm",
+      "devtools",
+      "jsonl",
+      "cli",
+      "local-first"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 86623,
+    "date": "2026-12-09T18:31:25.738Z",
+    "repository": "git+https://github.com/rajudandigam/agent-inspect.git",
+    "npm": "https://www.npmjs.com/package/agent-inspect"
+  },
+  {
+    "name": "usewebmcp",
+    "version": "7.0.0",
+    "description": "Standalone React hooks for strict core WebMCP tool registration with document.modelContext",
+    "keywords": [
+      "ai",
+      "assistant",
+      "browser",
+      "hooks",
+      "mcp",
+      "model-context-protocol",
+      "react",
+      "react-hooks",
+      "tools",
+      "usewebmcp"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 92976,
+    "date": "2026-12-03T06:20:41.900Z",
+    "repository": "git+https://github.com/WebMCP-org/npm-packages.git",
+    "npm": "https://www.npmjs.com/package/usewebmcp"
   },
   {
     "name": "@mcp-b/react-webmcp",
@@ -5398,54 +5548,10 @@
       "webmcp"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 86466,
+    "downloads": 84669,
     "date": "2026-12-03T06:21:14.750Z",
     "repository": "git+https://github.com/WebMCP-org/npm-packages.git",
     "npm": "https://www.npmjs.com/package/@mcp-b/react-webmcp"
-  },
-  {
-    "name": "wisp-agents",
-    "version": "1.0.0-alpha.36",
-    "description": "Wisp Agents: your coding agents, as code. Runs Claude Code, Codex, Cursor and every other coding agent from one file in your repo, and keeps every task next to the code it wrote.",
-    "keywords": [
-      "wisp-agents",
-      "wisp",
-      "coding-agents",
-      "claude-code",
-      "codex",
-      "cursor",
-      "opencode",
-      "agent-orchestration",
-      "git-worktree",
-      "mcp",
-      "cli",
-      "tui"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 39172,
-    "date": "2026-12-11T04:28:06.444Z",
-    "repository": "git+https://github.com/WispAgents/wisp.git",
-    "npm": "https://www.npmjs.com/package/wisp-agents"
-  },
-  {
-    "name": "@tinycloud/mcp",
-    "version": "0.13.1",
-    "description": "TinyCloud delegated operations MCP server",
-    "keywords": [
-      "tinycloud",
-      "mcp",
-      "model-context-protocol",
-      "agents",
-      "delegation",
-      "ucan",
-      "kv",
-      "sqlite"
-    ],
-    "publisher": "skgbafa",
-    "downloads": 39123,
-    "date": "2026-12-07T09:14:06.725Z",
-    "repository": "git+https://github.com/TinyCloudLabs/js-sdk.git",
-    "npm": "https://www.npmjs.com/package/@tinycloud/mcp"
   },
   {
     "name": "@nextscope/mcp",
@@ -5465,8 +5571,29 @@
     "npm": "https://www.npmjs.com/package/@nextscope/mcp"
   },
   {
+    "name": "@gongrzhe/server-gmail-autoauth-mcp",
+    "version": "1.1.11",
+    "description": "Gmail MCP server with auto authentication support",
+    "keywords": [
+      "gmail",
+      "mcp",
+      "cursor",
+      "ai",
+      "oauth",
+      "model-context-protocol",
+      "google-gmail",
+      "claude",
+      "auto-auth"
+    ],
+    "publisher": "gongrzhe",
+    "downloads": 72844,
+    "date": "2025-08-06T01:16:22.211Z",
+    "repository": "git+https://github.com/gongrzhe/server-gmail-autoauth-mcp.git",
+    "npm": "https://www.npmjs.com/package/@gongrzhe/server-gmail-autoauth-mcp"
+  },
+  {
     "name": "@botbuddy/cli",
-    "version": "1.144.0",
+    "version": "1.144.4",
     "description": "BotBuddy — Swarm coordination CLI for multi-agent workflows",
     "keywords": [
       "mcp",
@@ -5476,277 +5603,52 @@
       "coordination"
     ],
     "publisher": "botbuddy-jo",
-    "downloads": 71160,
-    "date": "2026-12-10T14:04:06.168Z",
+    "downloads": 70855,
+    "date": "2026-12-11T17:33:18.799Z",
     "repository": "https://www.npmjs.com/package/@botbuddy/cli",
     "npm": "https://www.npmjs.com/package/@botbuddy/cli"
   },
   {
-    "name": "aiwg",
-    "version": "2026.12.3",
-    "description": "Reusable project context and specialist workflows for the AI tools you already use. AIWG places agents, skills, commands, and rules in provider-readable locations, with optional utilities for artifact memory, workflow orchestration, recovery, and discover",
-    "keywords": [
-      "aiwg",
-      "ai-agents",
-      "multi-agent",
-      "agentic-ai",
-      "agent-framework",
-      "cognitive-architecture",
-      "claude-code",
-      "claude-code-plugin",
-      "claude-skills",
-      "claude-desktop",
-      "cursor-ide",
-      "github-copilot",
-      "copilot",
-      "warp-terminal",
-      "factory-ai",
-      "opencode",
-      "codex",
-      "devin",
-      "devin-desktop",
-      "windsurf",
-      "mcp-server",
-      "model-context-protocol",
-      "mcp",
-      "sdlc",
-      "sdlc-framework",
-      "software-development-lifecycle",
-      "ai-writing",
-      "voice-profiles",
-      "content-quality",
-      "workflow-automation",
-      "ci-cd",
-      "devops",
-      "digital-forensics",
-      "incident-response",
-      "dfir",
-      "media-curator",
-      "media-archive",
-      "metadata-management",
-      "research-workflow",
-      "citation-management",
-      "fair-data",
-      "agent-loop",
-      "iterative-execution",
-      "crash-recovery",
-      "long-running-agents",
-      "autonomous-agents",
-      "agent-orchestration",
-      "infinite-loop",
-      "external-ralph",
-      "crash-resilient",
-      "daemon-agent",
-      "background-agent",
-      "self-healing",
-      "auto-recovery",
-      "rlm",
-      "recursive-language-model",
-      "context-decomposition",
-      "sub-agent-delegation",
-      "parallel-agents",
-      "fan-out",
-      "traceability",
-      "provenance",
-      "w3c-prov",
-      "ensemble-validation",
-      "quality-gates",
-      "human-in-the-loop",
-      "stage-gate",
-      "phase-transitions",
-      "tdd",
-      "mutation-testing",
-      "test-automation",
-      "flaky-test-detection",
-      "regression-testing",
-      "code-review",
-      "security-audit",
-      "threat-modeling",
-      "yaml-metalanguage",
-      "declarative-workflows",
-      "schema-validation",
-      "json-schema",
-      "multi-platform",
-      "developer-tools",
-      "cli",
-      "npm",
-      "typescript",
-      "ai-coding-assistant",
-      "code-generation",
-      "ai-code-review",
-      "llm-orchestration",
-      "prompt-engineering",
-      "context-engineering",
-      "agent-memory",
-      "persistent-memory",
-      "session-persistence",
-      "artifact-management",
-      "project-scaffolding",
-      "extension-system",
-      "plugin-system",
-      "sigma-rules",
-      "mitre-attack",
-      "evidence-collection",
-      "timeline-analysis",
-      "ioc-extraction",
-      "marketing-automation",
-      "campaign-management",
-      "seo-optimization",
-      "content-strategy",
-      "brand-compliance",
-      "media-metadata",
-      "discography-analysis",
-      "audio-tagging",
-      "plex",
-      "jellyfin",
-      "academic-research",
-      "literature-review",
-      "bibliography",
-      "grade-methodology",
-      "reproducibility",
-      "deterministic-execution",
-      "calver",
-      "anti-laziness",
-      "token-security",
-      "llm-failure-mitigation",
-      "agentic-workflow",
-      "task-automation",
-      "cron-agents",
-      "scheduled-agents",
-      "remote-agents",
-      "openclaw",
-      "clawhub",
-      "behaviors",
-      "reactive-automation",
-      "event-driven-agents",
-      "behavior-hooks",
-      "file-watch-agents",
-      "autonomous-daemon",
-      "daemon-mode",
-      "llm",
-      "agent-skills",
-      "coding-agents",
-      "ai-coding",
-      "decision-engine",
-      "decision-support",
-      "decision-offload",
-      "jev",
-      "token-optimization",
-      "model-routing",
-      "session-history",
-      "session-search",
-      "hermes",
-      "grok-build",
-      "grokbot",
-      "muse",
-      "antigravity",
-      "deepseek",
-      "openhuman"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 69218,
-    "date": "2026-12-09T17:12:03.226Z",
-    "repository": "git+https://github.com/jmagly/aiwg.git",
-    "npm": "https://www.npmjs.com/package/aiwg"
-  },
-  {
-    "name": "@smartbear/mcp",
-    "version": "0.46.0",
-    "description": "MCP server for interacting SmartBear Products",
-    "keywords": [
-      "smartbear",
-      "mcp",
-      "bugsnag",
-      "reflect",
-      "swagger",
-      "pactflow",
-      "zephyr",
-      "qtm4j"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 73992,
-    "date": "2026-12-03T12:53:04.903Z",
-    "repository": "git+https://github.com/SmartBear/smartbear-mcp.git",
-    "npm": "https://www.npmjs.com/package/@smartbear/mcp"
-  },
-  {
-    "name": "argocd-mcp",
-    "version": "0.9.0",
-    "description": "Argo CD MCP Server",
+    "name": "12306-mcp",
+    "version": "0.3.10",
+    "description": "This is a 12306 ticket search server based on the Model Context Protocol (MCP). ",
     "keywords": [
       "mcp",
-      "argocd",
-      "argocd-mcp",
-      "argocd-mcp-server",
-      "argo-cd",
-      "argo-cd-mcp",
-      "argo-cd-mcp-server",
-      "cicd",
-      "cicd-mcp",
-      "cicd-mcp-server",
-      "gitops",
-      "gitops-mcp",
-      "gitops-mcp-server",
-      "kubernetes",
-      "kubernetes-mcp",
-      "kubernetes-mcp-server"
+      "12306",
+      "mcp-server"
     ],
-    "publisher": "alexander-akuity",
-    "downloads": 68927,
-    "date": "2026-08-11T15:33:14.317Z",
-    "repository": "git+https://github.com/argoproj-labs/mcp-for-argocd.git",
-    "npm": "https://www.npmjs.com/package/argocd-mcp"
+    "publisher": "joooook",
+    "downloads": 83299,
+    "date": "2026-07-30T14:24:37.839Z",
+    "repository": "https://www.npmjs.com/package/12306-mcp",
+    "npm": "https://www.npmjs.com/package/12306-mcp"
   },
   {
-    "name": "agent-inspect",
-    "version": "6.31.49",
-    "description": "Local evidence debugger and trajectory-test toolkit for TypeScript AI agents — execution trees, TraceContract checks, Evidence v2, and read-only MCP",
+    "name": "@cyanheads/mcp-ts-core",
+    "version": "0.13.26",
+    "description": "Agent-native TypeScript framework for building MCP servers.",
     "keywords": [
+      "agent",
+      "agent-native",
       "ai",
-      "agents",
-      "typescript",
-      "debugging",
-      "trajectory-testing",
-      "langgraph",
-      "langchain",
-      "tracecontract",
-      "tracefacts",
-      "evidence",
-      "mcp",
-      "llm",
-      "devtools",
-      "jsonl",
-      "cli",
-      "local-first"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 85972,
-    "date": "2026-12-09T18:31:25.738Z",
-    "repository": "git+https://github.com/rajudandigam/agent-inspect.git",
-    "npm": "https://www.npmjs.com/package/agent-inspect"
-  },
-  {
-    "name": "dsh-skill-mcp-market",
-    "version": "0.5.351",
-    "description": "DSH 技能市场与 MCP 连接器市场：浏览 8 个实时技能源与 2 个 MCP 注册表，一键安装 SKILL.md 技能与 MCP 连接器，装完即刻可用、无需重启。分类可翻到尽头，取不全时如实说明差额与续取进度。SKILL & MCP marketplace for DeepSeek Harness — browse 8 live sources and MCP registries, install skills and connectors instantly, no restart needed.",
-    "keywords": [
-      "dsh",
-      "deepseek-harness",
-      "dsh-bundle",
-      "dsh-plugin",
-      "skill",
-      "skills",
+      "ai-agent",
+      "bun",
+      "cloudflare-workers",
+      "declarative",
+      "framework",
       "mcp",
       "mcp-server",
-      "marketplace",
-      "skillsmp",
-      "browse.sh",
-      "clawhub"
+      "mcp-framework",
+      "model-context-protocol",
+      "observability",
+      "opentelemetry",
+      "tools",
+      "typescript"
     ],
-    "publisher": "GitHub Actions",
-    "downloads": 67779,
-    "date": "2026-12-11T04:37:55.067Z",
-    "repository": "git+https://github.com/kuailexiaozixin/dsh-skill-mcp-market.git",
-    "npm": "https://www.npmjs.com/package/dsh-skill-mcp-market"
+    "publisher": "cyanheads",
+    "downloads": 90282,
+    "date": "2026-12-02T23:49:15.170Z",
+    "repository": "git+https://github.com/cyanheads/mcp-ts-core.git",
+    "npm": "https://www.npmjs.com/package/@cyanheads/mcp-ts-core"
   }
 ]
