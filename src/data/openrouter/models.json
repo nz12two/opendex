@@ -1346,9 +1346,9 @@
     "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000765",
-      "completion": "0.000002385",
-      "input_cache_read": "0.0000000256275"
+      "prompt": "0.0000006375",
+      "completion": "0.0000019875",
+      "input_cache_read": "0.00000002135625"
     },
     "architecture": {
       "modality": "text->text",
@@ -3677,9 +3677,9 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000028913",
-      "completion": "0.0000015368",
-      "input_cache_read": "0.00000024"
+      "prompt": "0.00000089",
+      "completion": "0.0000015069",
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text->text",
@@ -3750,9 +3750,9 @@
     "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000005",
-      "completion": "0.00000048",
-      "input_cache_read": "0.000000018"
+      "prompt": "0.00000015",
+      "completion": "0.0000002",
+      "input_cache_read": "0.00000002"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -7488,9 +7488,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000015",
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000075",
       "overrides": [
         {
           "utc_start": 1500,
@@ -8252,9 +8252,9 @@
     "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000192",
-      "completion": "0.0000159",
-      "input_cache_read": "0.000000182"
+      "prompt": "0.0000015",
+      "completion": "0.0000075",
+      "input_cache_read": "0.00000015"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -10708,18 +10708,18 @@
     "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
     "context_length": 1050000,
     "pricing": {
-      "prompt": "0.0000055",
-      "completion": "0.000033",
+      "prompt": "0.000005",
+      "completion": "0.00003",
       "web_search": "0.01",
-      "input_cache_read": "0.00000055",
-      "input_cache_write": "0.000006875",
+      "input_cache_read": "0.0000005",
+      "input_cache_write": "0.00000625",
       "overrides": [
         {
           "min_prompt_tokens": 272000,
-          "prompt": "0.000011",
-          "completion": "0.0000495",
-          "input_cache_read": "0.0000011",
-          "input_cache_write": "0.00001375"
+          "prompt": "0.00001",
+          "completion": "0.000045",
+          "input_cache_read": "0.000001",
+          "input_cache_write": "0.0000125"
         }
       ]
     },
@@ -10739,7 +10739,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -14351,9 +14351,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000116",
-      "completion": "0.000000872",
-      "input_cache_read": "0.000000105"
+      "prompt": "0.00000012",
+      "completion": "0.0000009",
+      "input_cache_read": "0.000000108"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14657,9 +14657,9 @@
     "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
     "context_length": 1024000,
     "pricing": {
-      "prompt": "0.00000004",
-      "completion": "0.00000135",
-      "input_cache_read": "0.000000018"
+      "prompt": "0.00000006",
+      "completion": "0.00000196",
+      "input_cache_read": "0.000000059"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14676,7 +14676,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 235929,
       "is_moderated": false
     },
     "reasoning": {
@@ -15010,9 +15010,9 @@
     "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000039",
-      "completion": "0.00000029",
-      "input_cache_read": "0.000000002925"
+      "prompt": "0.000000029",
+      "completion": "0.000000175",
+      "input_cache_read": "0.00000000145"
     },
     "architecture": {
       "modality": "text+image+video->text",
