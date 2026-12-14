@@ -614,7 +614,7 @@
     "description": "This model always redirects to the latest model in the Kimi Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000253",
+      "prompt": "0.00000023",
       "completion": "0.0000081",
       "input_cache_read": "0.00000018"
     },
@@ -1010,7 +1010,7 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.0000000356",
-      "completion": "0.0000000784",
+      "completion": "0.0000000815",
       "input_cache_read": "0.00000003"
     },
     "architecture": {
@@ -3789,9 +3789,9 @@
     "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003",
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006",
       "overrides": [
         {
           "utc_days": [
@@ -6968,9 +6968,9 @@
     "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.00000004"
+      "prompt": "0.00000013",
+      "completion": "0.0000009",
+      "input_cache_read": "0.00000002"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6986,7 +6986,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 117964,
       "is_moderated": false
     },
     "reasoning": {
@@ -8332,7 +8332,7 @@
     "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000253",
+      "prompt": "0.00000023",
       "completion": "0.0000081",
       "input_cache_read": "0.00000018"
     },
@@ -8752,9 +8752,9 @@
     "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000005",
-      "completion": "0.00000016",
-      "input_cache_read": "0.00000001"
+      "prompt": "0.00000002",
+      "completion": "0.00000009",
+      "input_cache_read": "0.000000005"
     },
     "architecture": {
       "modality": "text->text",
@@ -10117,6 +10117,7 @@
     "pricing": {
       "prompt": "0.00003",
       "completion": "0.00018",
+      "web_search": "0.01",
       "overrides": [
         {
           "min_prompt_tokens": 272000,
@@ -10141,7 +10142,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -14112,9 +14113,9 @@
     "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000045",
-      "completion": "0.000003",
-      "input_cache_read": "0.00000022"
+      "prompt": "0.0000006",
+      "completion": "0.0000036",
+      "input_cache_read": "0.00000012"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14130,8 +14131,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 81920,
+      "context_length": 256000,
+      "max_completion_tokens": 64000,
       "is_moderated": false
     },
     "reasoning": {
@@ -14285,9 +14286,8 @@
     "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000249",
-      "completion": "0.00000243",
-      "input_cache_read": "0.00000009462"
+      "prompt": "0.00000032",
+      "completion": "0.0000032"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14304,7 +14304,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 81920,
       "is_moderated": false
     },
     "reasoning": {
@@ -14351,9 +14351,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000012",
-      "completion": "0.0000009",
-      "input_cache_read": "0.000000108"
+      "prompt": "0.000000117",
+      "completion": "0.000000878",
+      "input_cache_read": "0.000000105"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14657,9 +14657,9 @@
     "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
     "context_length": 1024000,
     "pricing": {
-      "prompt": "0.00000006",
-      "completion": "0.00000196",
-      "input_cache_read": "0.000000059"
+      "prompt": "0.00000045",
+      "completion": "0.000003",
+      "input_cache_read": "0.0000001"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14675,8 +14675,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "context_length": 1000000,
+      "max_completion_tokens": 900000,
       "is_moderated": false
     },
     "reasoning": {
@@ -15159,9 +15159,9 @@
     "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000003",
+      "prompt": "0.00000025",
       "completion": "0.000001",
-      "input_cache_read": "0.00000004"
+      "input_cache_read": "0.00000005"
     },
     "architecture": {
       "modality": "text->text",
@@ -15176,7 +15176,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 131072,
       "is_moderated": false
     },
     "reasoning": {
@@ -15970,9 +15970,9 @@
     "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000006",
-      "completion": "0.00000024",
-      "input_cache_read": "0.000000012"
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.000000015"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -15988,7 +15988,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -17103,9 +17103,9 @@
     "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
     "context_length": 202752,
     "pricing": {
-      "prompt": "0.0000004",
-      "completion": "0.00000175",
-      "input_cache_read": "0.00000008"
+      "prompt": "0.0000006",
+      "completion": "0.0000022",
+      "input_cache_read": "0.00000011"
     },
     "architecture": {
       "modality": "text->text",
