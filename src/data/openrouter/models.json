@@ -81,7 +81,7 @@
     "top_provider": {
       "context_length": 1000000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -168,7 +168,7 @@
     "top_provider": {
       "context_length": 1000000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -188,9 +188,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000026",
-      "completion": "0.00000026",
-      "input_cache_read": "0.0000000013"
+      "prompt": "0.0000001",
+      "completion": "0.0000004",
+      "input_cache_read": "0.000000002"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -206,7 +206,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 384000,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -266,9 +266,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000054912",
-      "completion": "0.00000164736",
-      "input_cache_read": "0.000000017472"
+      "prompt": "0.00000055",
+      "completion": "0.000002",
+      "input_cache_read": "0.0000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -303,9 +303,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000000458",
-      "completion": "0.00000027",
-      "input_cache_read": "0.000000035"
+      "prompt": "0.00000006",
+      "completion": "0.00000018",
+      "input_cache_read": "0.000000015"
     },
     "architecture": {
       "modality": "text->text",
@@ -320,7 +320,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 384000,
       "is_moderated": false
     },
     "reasoning": {
@@ -508,7 +508,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -574,9 +574,9 @@
     "description": "This model always redirects to the latest model in the Kimi family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000192",
-      "completion": "0.0000159",
-      "input_cache_read": "0.000000182"
+      "prompt": "0.0000015",
+      "completion": "0.0000075",
+      "input_cache_read": "0.00000015"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -614,7 +614,7 @@
     "description": "This model always redirects to the latest model in the Kimi Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000023",
+      "prompt": "0.00000021",
       "completion": "0.0000081",
       "input_cache_read": "0.00000018"
     },
@@ -709,6 +709,7 @@
     "pricing": {
       "prompt": "0.0000001",
       "completion": "0.0000005",
+      "web_search": "0.01",
       "input_cache_read": "0.00000001",
       "input_cache_write": "0.000000125",
       "overrides": [
@@ -737,7 +738,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -761,6 +762,7 @@
     "pricing": {
       "prompt": "0.00000075",
       "completion": "0.0000045",
+      "web_search": "0.01",
       "input_cache_read": "0.000000075"
     },
     "architecture": {
@@ -779,7 +781,7 @@
     "top_provider": {
       "context_length": 400000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -802,6 +804,7 @@
     "pricing": {
       "prompt": "0.000002",
       "completion": "0.00001",
+      "web_search": "0.01",
       "input_cache_read": "0.0000001",
       "input_cache_write": "0.0000025",
       "overrides": [
@@ -830,7 +833,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -853,6 +856,7 @@
     "pricing": {
       "prompt": "0.000001",
       "completion": "0.000005",
+      "web_search": "0.01",
       "input_cache_read": "0.00000005",
       "input_cache_write": "0.00000125",
       "overrides": [
@@ -881,7 +885,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -961,15 +965,14 @@
     "pricing": {
       "prompt": "0.000002",
       "completion": "0.000006",
+      "web_search": "0.005",
       "input_cache_read": "0.0000005",
-      "input_cache_write": "0",
       "overrides": [
         {
           "min_prompt_tokens": 200000,
           "prompt": "0.000004",
           "completion": "0.000012",
-          "input_cache_read": "0.000001",
-          "input_cache_write": "0"
+          "input_cache_read": "0.000001"
         }
       ]
     },
@@ -1009,9 +1012,9 @@
     "description": "This model always redirects to the latest model in the GLM Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000000356",
-      "completion": "0.0000000815",
-      "input_cache_read": "0.00000003"
+      "prompt": "0.000000042",
+      "completion": "0.000000184",
+      "input_cache_read": "0.000000041"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -1028,7 +1031,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -1087,9 +1090,9 @@
     "description": "This model always redirects to the latest GLM model from Z.ai.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000012",
-      "completion": "0.000004",
-      "input_cache_read": "0.00000022"
+      "prompt": "0.0000014",
+      "completion": "0.0000044",
+      "input_cache_read": "0.00000026"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -1097,6 +1100,42 @@
         "text",
         "image",
         "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Router",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
+    "id": "~z-ai/glm-latest:free",
+    "name": "Z.ai: GLM Latest (free)",
+    "description": "This model always redirects to the latest GLM model from Z.ai.",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
       ],
       "output_modalities": [
         "text"
@@ -3677,9 +3716,9 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000089",
-      "completion": "0.0000015069",
-      "input_cache_read": "0.0000002"
+      "prompt": "0.00000073022",
+      "completion": "0.0000015777",
+      "input_cache_read": "0.00000029"
     },
     "architecture": {
       "modality": "text->text",
@@ -3750,9 +3789,9 @@
     "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000000498",
-      "completion": "0.0000001992",
-      "input_cache_read": "0.000000000996"
+      "prompt": "0.00000005",
+      "completion": "0.00000048",
+      "input_cache_read": "0.000000018"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -3768,7 +3807,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -3789,90 +3828,9 @@
     "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006",
-      "overrides": [
-        {
-          "utc_days": [
-            "saturday",
-            "sunday"
-          ],
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 0,
-          "utc_end": 100,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 100,
-          "utc_end": 400,
-          "prompt": "0.0000003",
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 400,
-          "utc_end": 600,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 600,
-          "utc_end": 1000,
-          "prompt": "0.0000003",
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 1000,
-          "utc_end": 0,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        }
-      ]
+      "prompt": "0.000000036",
+      "completion": "0.0000005",
+      "input_cache_read": "0.00000001"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -3888,7 +3846,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -3951,6 +3909,45 @@
       "prompt": "0.0000003",
       "completion": "0.0000012",
       "input_cache_read": "0.000000006"
+    },
+    "architecture": {
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "DeepSeek",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "high"
+    }
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000004",
+      "input_cache_read": "0.000000002"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6015,9 +6012,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000675",
-      "completion": "0.0000002025",
-      "input_cache_read": "0.00000003375"
+      "prompt": "0.0000000765",
+      "completion": "0.0000002295",
+      "input_cache_read": "0.00000003825"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7488,9 +7485,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000015",
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000075",
       "overrides": [
         {
           "utc_start": 1500,
@@ -8332,7 +8329,7 @@
     "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000023",
+      "prompt": "0.00000021",
       "completion": "0.0000081",
       "input_cache_read": "0.00000018"
     },
@@ -8752,9 +8749,9 @@
     "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000002",
-      "completion": "0.00000009",
-      "input_cache_read": "0.000000005"
+      "prompt": "0.00000003",
+      "completion": "0.00000015",
+      "input_cache_read": "0.000000006"
     },
     "architecture": {
       "modality": "text->text",
@@ -10709,18 +10706,18 @@
     "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
     "context_length": 1050000,
     "pricing": {
-      "prompt": "0.0000055",
-      "completion": "0.000033",
+      "prompt": "0.000005",
+      "completion": "0.00003",
       "web_search": "0.01",
-      "input_cache_read": "0.00000055",
-      "input_cache_write": "0.000006875",
+      "input_cache_read": "0.0000005",
+      "input_cache_write": "0.00000625",
       "overrides": [
         {
           "min_prompt_tokens": 272000,
-          "prompt": "0.000011",
-          "completion": "0.0000495",
-          "input_cache_read": "0.0000011",
-          "input_cache_write": "0.00001375"
+          "prompt": "0.00001",
+          "completion": "0.000045",
+          "input_cache_read": "0.000001",
+          "input_cache_write": "0.0000125"
         }
       ]
     },
@@ -10740,7 +10737,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -14145,9 +14142,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000085",
-      "completion": "0.000000125",
-      "input_cache_read": "0.0000000765"
+      "prompt": "0.00000008",
+      "completion": "0.000000117",
+      "input_cache_read": "0.000000072"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14547,17 +14544,17 @@
     "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its...",
     "context_length": 1000000,
     "pricing": {
-      "prompt": "0.0000002208",
-      "completion": "0.0000008808",
-      "input_cache_read": "0.0000000448",
-      "input_cache_write": "0.0000002752",
+      "prompt": "0.00000032",
+      "completion": "0.00000128",
+      "input_cache_read": "0.000000064",
+      "input_cache_write": "0.0000004",
       "overrides": [
         {
           "min_prompt_tokens": 256000,
-          "prompt": "0.0000006608",
-          "completion": "0.0000026408",
-          "input_cache_read": "0.0000001328",
-          "input_cache_write": "0.0000008256"
+          "prompt": "0.00000096",
+          "completion": "0.00000384",
+          "input_cache_read": "0.000000192",
+          "input_cache_write": "0.0000012"
         }
       ]
     },
@@ -14657,9 +14654,9 @@
     "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
     "context_length": 1024000,
     "pricing": {
-      "prompt": "0.00000045",
-      "completion": "0.000003",
-      "input_cache_read": "0.0000001"
+      "prompt": "0.000000035",
+      "completion": "0.0000015",
+      "input_cache_read": "0.0000000175"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14675,8 +14672,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1000000,
-      "max_completion_tokens": 900000,
+      "context_length": 262144,
+      "max_completion_tokens": 131072,
       "is_moderated": false
     },
     "reasoning": {
@@ -15159,9 +15156,9 @@
     "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000025",
+      "prompt": "0.0000003",
       "completion": "0.000001",
-      "input_cache_read": "0.00000005"
+      "input_cache_read": "0.00000004"
     },
     "architecture": {
       "modality": "text->text",
@@ -15176,7 +15173,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -17226,9 +17223,9 @@
     "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
     "context_length": 204800,
     "pricing": {
-      "prompt": "0.0000009394",
-      "completion": "0.0000029524",
-      "input_cache_read": "0.00000017446"
+      "prompt": "0.0000014",
+      "completion": "0.0000044",
+      "input_cache_read": "0.00000026"
     },
     "architecture": {
       "modality": "text->text",
@@ -17362,9 +17359,9 @@
     "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000074",
-      "completion": "0.00000024",
-      "input_cache_read": "0.00000002"
+      "prompt": "0.000000042",
+      "completion": "0.000000184",
+      "input_cache_read": "0.000000041"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -17381,8 +17378,8 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
-      "is_moderated": true
+      "max_completion_tokens": 943718,
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
@@ -17612,6 +17609,42 @@
     "top_provider": {
       "context_length": 1048575,
       "max_completion_tokens": 943717,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
+    "id": "z-ai/glm-5.3:free",
+    "name": "Z.ai: GLM 5.3 (free)",
+    "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0",
+      "completion": "0"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
