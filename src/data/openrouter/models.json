@@ -188,9 +188,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003",
       "overrides": [
         {
           "utc_days": [
@@ -347,9 +347,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000132",
-      "completion": "0.00000396",
-      "input_cache_read": "0.000000044",
+      "prompt": "0.00000066",
+      "completion": "0.00000198",
+      "input_cache_read": "0.000000022",
       "overrides": [
         {
           "utc_days": [
@@ -3879,9 +3879,9 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000057136",
-      "completion": "0.0000015451",
-      "input_cache_read": "0.00000022"
+      "prompt": "0.00000082655",
+      "completion": "0.0000015369",
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text->text",
@@ -3915,9 +3915,9 @@
     "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000132",
-      "completion": "0.00000396",
-      "input_cache_read": "0.000000044",
+      "prompt": "0.00000066",
+      "completion": "0.00000198",
+      "input_cache_read": "0.000000022",
       "overrides": [
         {
           "utc_days": [
@@ -4072,9 +4072,9 @@
     "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000036",
-      "completion": "0.0000005",
-      "input_cache_read": "0.00000001"
+      "prompt": "0.000000045",
+      "completion": "0.00000025",
+      "input_cache_read": "0.0000000025"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -4189,9 +4189,9 @@
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003",
       "overrides": [
         {
           "utc_days": [
@@ -6376,9 +6376,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000765",
-      "completion": "0.0000002295",
-      "input_cache_read": "0.00000003825"
+      "prompt": "0.00000009",
+      "completion": "0.00000027",
+      "input_cache_read": "0.000000045"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7305,13 +7305,14 @@
     }
   },
   {
-    "id": "meta/muse-ember-1.1:free",
-    "name": "Meta: Muse Ember 1.1 (free)",
+    "id": "meta/muse-ember-1.1",
+    "name": "Meta: Muse Ember 1.1",
     "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0",
-      "completion": "0"
+      "prompt": "0.00000007",
+      "completion": "0.00000035",
+      "input_cache_read": "0.000000002"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -7330,8 +7331,8 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 524288,
-      "is_moderated": false
+      "max_completion_tokens": 943718,
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -7872,9 +7873,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000015",
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000075",
       "overrides": [
         {
           "utc_start": 1500,
@@ -14263,8 +14264,9 @@
     "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000009",
-      "completion": "0.0000011"
+      "prompt": "0.0000001",
+      "completion": "0.0000011",
+      "input_cache_read": "0.00000007"
     },
     "architecture": {
       "modality": "text->text",
@@ -14279,7 +14281,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 235929,
       "is_moderated": false
     }
   },
@@ -14289,9 +14291,9 @@
     "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets general vision-language use (VQA, document parsing, chart/table...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000002",
-      "completion": "0.00000088",
-      "input_cache_read": "0.00000011"
+      "prompt": "0.00000021",
+      "completion": "0.0000019",
+      "input_cache_read": "0.0000001"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -14306,8 +14308,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 16384,
+      "context_length": 131072,
+      "max_completion_tokens": 32768,
       "is_moderated": false
     }
   },
@@ -14466,9 +14468,9 @@
     "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.000001",
-      "input_cache_read": "0.00000005"
+      "prompt": "0.000000065",
+      "completion": "0.00000075",
+      "input_cache_read": "0.0000000325"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14485,7 +14487,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 131072,
       "is_moderated": false
     },
     "reasoning": {
@@ -14530,9 +14532,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000071",
-      "completion": "0.000000104",
-      "input_cache_read": "0.000000064"
+      "prompt": "0.000000085",
+      "completion": "0.000000125",
+      "input_cache_read": "0.0000000765"
     },
     "architecture": {
       "modality": "text+image+video->text",
