@@ -3879,9 +3879,9 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000082655",
-      "completion": "0.0000015369",
-      "input_cache_read": "0.0000002"
+      "prompt": "0.00000064403",
+      "completion": "0.0000015804",
+      "input_cache_read": "0.00000021"
     },
     "architecture": {
       "modality": "text->text",
@@ -4072,9 +4072,9 @@
     "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000045",
-      "completion": "0.00000025",
-      "input_cache_read": "0.0000000025"
+      "prompt": "0.0000001",
+      "completion": "0.0000004",
+      "input_cache_read": "0.000000002"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -4310,8 +4310,8 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.00000005",
-      "completion": "0.0000002",
-      "input_cache_read": "0.000000002"
+      "completion": "0.00000015",
+      "input_cache_read": "0"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -4327,7 +4327,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 384000,
       "is_moderated": false
     },
     "reasoning": {
@@ -6376,9 +6376,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000009",
-      "completion": "0.00000027",
-      "input_cache_read": "0.000000045"
+      "prompt": "0.0000000765",
+      "completion": "0.0000002295",
+      "input_cache_read": "0.00000003825"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -6933,8 +6933,8 @@
     "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
     "context_length": 32000,
     "pricing": {
-      "prompt": "0.000004",
-      "completion": "0.000022"
+      "prompt": "0.0000032",
+      "completion": "0.0000176"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -13349,7 +13349,7 @@
   {
     "id": "openrouter/auto",
     "name": "Auto Router",
-    "description": "Auto is OpenRouter’s flagship model router, built for general-purpose usage. It adapts to each request, choosing cost-optimal models and adjusting reasoning effort. It balances task difficulty, benchmark results, live prices,...",
+    "description": "Auto is OpenRouter’s flagship model router, built for general-purpose usage. Each request bills at the routed model's rate (API pricing shows -1). It adapts to each request, choosing cost-optimal models...",
     "context_length": 2000000,
     "pricing": {
       "prompt": "-1",
@@ -13380,7 +13380,7 @@
   {
     "id": "openrouter/auto-beta",
     "name": "Auto Router (Beta)",
-    "description": "The experimental version of our Auto Router where we test new improvements. Use it to get the latest and greatest version of our general purpose auto router, but expect beta...",
+    "description": "The experimental version of our Auto Router where we test new improvements. Each request bills at the routed model's rate (API pricing shows -1). Use it to get the latest...",
     "context_length": 2000000,
     "pricing": {
       "prompt": "-1",
@@ -13411,7 +13411,7 @@
   {
     "id": "openrouter/auto-code",
     "name": "Auto Code",
-    "description": "Auto Code is OpenRouter’s router built specifically for coding agents and harnesses. It uses the same routing engine as the [Auto Router](https://openrouter.ai/openrouter/auto), with every request treated as part of an...",
+    "description": "Auto Code is OpenRouter’s router built specifically for coding agents and harnesses. Each request bills at the routed model's rate (API pricing shows -1). It uses the same routing engine...",
     "context_length": 2000000,
     "pricing": {
       "prompt": "-1",
@@ -13495,7 +13495,7 @@
   {
     "id": "openrouter/fusion",
     "name": "OpenRouter: Fusion",
-    "description": "Fusion turns your prompt into a small multi-model deliberation. A panel of expert models (see below) analyzes your prompt in parallel with web search and web fetch enabled, then a...",
+    "description": "Fusion turns your prompt into a small multi-model deliberation. Each request bills at the rates of the models it calls (API pricing shows -1). A panel of expert models (see...",
     "context_length": 1000000,
     "pricing": {
       "prompt": "-1",
@@ -13521,7 +13521,7 @@
   {
     "id": "openrouter/pareto-code",
     "name": "Pareto Code Router",
-    "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Set min_coding_score between 0 and 1 on the [pareto-router plugin](https://openrouter.ai/docs/guides/routing/routers/pareto-router#the-min_coding_score-parameter) to control how...",
+    "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Each request bills at the routed model's rate (API pricing shows -1). Set...",
     "context_length": 2000000,
     "pricing": {
       "prompt": "-1",
@@ -15044,9 +15044,9 @@
     "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
     "context_length": 1024000,
     "pricing": {
-      "prompt": "0.000000035",
-      "completion": "0.0000015",
-      "input_cache_read": "0.0000000175"
+      "prompt": "0.00000045",
+      "completion": "0.000003",
+      "input_cache_read": "0.0000001"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15062,8 +15062,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 131072,
+      "context_length": 1000000,
+      "max_completion_tokens": 900000,
       "is_moderated": false
     },
     "reasoning": {
@@ -15580,7 +15580,7 @@
     "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000003",
+      "prompt": "0.00000026",
       "completion": "0.000001",
       "input_cache_read": "0.00000004"
     },
