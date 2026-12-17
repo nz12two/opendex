@@ -695,9 +695,9 @@
     "description": "This model always redirects to the latest model in the Kimi Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000021",
+      "prompt": "0.000000207",
       "completion": "0.0000081",
-      "input_cache_read": "0.00000018"
+      "input_cache_read": "0.000000155"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -3587,9 +3587,9 @@
     "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
     "context_length": 163840,
     "pricing": {
-      "prompt": "0.00000028",
-      "completion": "0.00000042",
-      "input_cache_read": "0.000000028"
+      "prompt": "0.00000026",
+      "completion": "0.00000038",
+      "input_cache_read": "0.00000013"
     },
     "architecture": {
       "modality": "text->text",
@@ -3603,8 +3603,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 131072,
-      "max_completion_tokens": 65536,
+      "context_length": 163840,
+      "max_completion_tokens": 147456,
       "is_moderated": false
     },
     "reasoning": {
@@ -6214,9 +6214,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000765",
-      "completion": "0.0000002295",
-      "input_cache_read": "0.00000003825"
+      "prompt": "0.00000009",
+      "completion": "0.00000027",
+      "input_cache_read": "0.000000045"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -8556,9 +8556,9 @@
     "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000021",
+      "prompt": "0.000000207",
       "completion": "0.0000081",
-      "input_cache_read": "0.00000018"
+      "input_cache_read": "0.000000155"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14577,9 +14577,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000117",
-      "completion": "0.000000878",
-      "input_cache_read": "0.000000105"
+      "prompt": "0.00000012",
+      "completion": "0.0000009",
+      "input_cache_read": "0.000000108"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15033,40 +15033,6 @@
     }
   },
   {
-    "id": "qwen/qwen3.8-flash-next",
-    "name": "Qwen: Qwen3.8 Flash Next",
-    "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
-    "context_length": 262144,
-    "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000005",
-      "input_cache_read": "0.00000003"
-    },
-    "architecture": {
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Qwen",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 32768,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "default_enabled": true,
-      "supports_max_tokens": true
-    }
-  },
-  {
     "id": "qwen/qwen3.8-max-0902",
     "name": "Qwen: Qwen3.8 Max (0902)",
     "description": "Qwen3.8 Max 0902 is an updated snapshot of Qwen3.8 Max from Alibaba's Qwen team. It is a 2.4-trillion-parameter mixture-of-experts model that accepts text, image, and video input and returns text,...",
@@ -15230,9 +15196,8 @@
     "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000024",
-      "completion": "0.000000144",
-      "input_cache_read": "0.0000000012"
+      "prompt": "0.00000002",
+      "completion": "0.00000015"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15248,7 +15213,7 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1048576,
+      "context_length": 500000,
       "max_completion_tokens": 65536,
       "is_moderated": false
     },
@@ -15419,9 +15384,9 @@
     "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000026",
-      "completion": "0.000001",
-      "input_cache_read": "0.00000004"
+      "prompt": "0.000000125",
+      "completion": "0.0000004",
+      "input_cache_read": "0.000000015"
     },
     "architecture": {
       "modality": "text->text",
@@ -15436,7 +15401,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 131072,
       "is_moderated": false
     },
     "reasoning": {
