@@ -3798,8 +3798,8 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000888188",
-      "completion": "0.0000015082",
+      "prompt": "0.00000084347",
+      "completion": "0.0000015381",
       "input_cache_read": "0.0000002"
     },
     "architecture": {
@@ -3991,9 +3991,9 @@
     "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000045",
-      "completion": "0.00000025",
-      "input_cache_read": "0.0000000025"
+      "prompt": "0.0000001",
+      "completion": "0.0000004",
+      "input_cache_read": "0.000000002"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6214,9 +6214,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000009",
-      "completion": "0.00000027",
-      "input_cache_read": "0.000000045"
+      "prompt": "0.0000000765",
+      "completion": "0.0000002295",
+      "input_cache_read": "0.00000003825"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7712,9 +7712,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000015",
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000075",
       "overrides": [
         {
           "utc_start": 1500,
@@ -7766,7 +7766,7 @@
     "id": "minimax/minimax-m4",
     "name": "MiniMax: MiniMax M4",
     "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
-    "context_length": 1000000,
+    "context_length": 1048576,
     "pricing": {
       "prompt": "0.0000008",
       "completion": "0.0000031",
@@ -7968,6 +7968,82 @@
       "context_length": 262144,
       "max_completion_tokens": 209715,
       "is_moderated": false
+    }
+  },
+  {
+    "id": "mistralai/mistral-5-flash",
+    "name": "Mistral: Mistral 5 Flash",
+    "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.000000105",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000125"
+    },
+    "architecture": {
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Mistral",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 262144,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low"
+      ],
+      "default_effort": "high"
+    }
+  },
+  {
+    "id": "mistralai/mistral-5-nano",
+    "name": "Mistral: Mistral 5 Nano",
+    "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.0000000525",
+      "completion": "0.00000015",
+      "input_cache_read": "0.00000000625"
+    },
+    "architecture": {
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Mistral",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 262144,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low"
+      ],
+      "default_effort": "high"
     }
   },
   {
@@ -8653,32 +8729,6 @@
     "top_provider": {
       "context_length": 262144,
       "max_completion_tokens": 131072,
-      "is_moderated": false
-    }
-  },
-  {
-    "id": "morph/morph-v3-fast:batch",
-    "name": "Morph: Morph V3 Fast (batch)",
-    "description": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code>{initial_code}</code> <update>{edit_snippet}</update>...",
-    "context_length": 81920,
-    "pricing": {
-      "prompt": "0.0000004",
-      "completion": "0.0000006"
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 81920,
-      "max_completion_tokens": 38000,
       "is_moderated": false
     }
   },
@@ -14371,9 +14421,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000085",
-      "completion": "0.000000125",
-      "input_cache_read": "0.0000000765"
+      "prompt": "0.00000007",
+      "completion": "0.000000103",
+      "input_cache_read": "0.000000063"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14577,9 +14627,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000012",
-      "completion": "0.0000009",
-      "input_cache_read": "0.000000108"
+      "prompt": "0.000000117",
+      "completion": "0.000000878",
+      "input_cache_read": "0.000000105"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14883,9 +14933,9 @@
     "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
     "context_length": 1024000,
     "pricing": {
-      "prompt": "0.000000035",
-      "completion": "0.0000015",
-      "input_cache_read": "0.0000000175"
+      "prompt": "0.00000045",
+      "completion": "0.000003",
+      "input_cache_read": "0.0000001"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14901,8 +14951,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 262144,
-      "max_completion_tokens": 131072,
+      "context_length": 1000000,
+      "max_completion_tokens": 900000,
       "is_moderated": false
     },
     "reasoning": {
@@ -15316,9 +15366,9 @@
     "description": "DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, trained from [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b) using reinforcement learning only on long-horizon agent tasks, with no supervised fine-tuning or distillation. It is...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.000001875",
-      "input_cache_read": "0.0000000375"
+      "prompt": "0.0000002",
+      "completion": "0.0000025",
+      "input_cache_read": "0.00000005"
     },
     "architecture": {
       "modality": "text+image->text",
