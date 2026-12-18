@@ -189,8 +189,8 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.000000034",
-      "completion": "0.0000005",
-      "input_cache_read": "0.000000011"
+      "completion": "0.0000006",
+      "input_cache_read": "0.0000000165"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -206,7 +206,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -227,9 +227,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000006",
-      "completion": "0.00000145",
-      "input_cache_read": "0.00000001"
+      "prompt": "0.00000055",
+      "completion": "0.0000014",
+      "input_cache_read": "0.000000077"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -245,7 +245,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 393216,
       "is_moderated": false
     },
     "reasoning": {
@@ -429,8 +429,7 @@
       "input_audio_cache": "0.0000002",
       "web_search": "0.014",
       "internal_reasoning": "0.00002",
-      "input_cache_read": "0.0000002",
-      "input_cache_write": "0.000000375"
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -475,8 +474,7 @@
       "input_audio_cache": "0.000000075",
       "web_search": "0.014",
       "internal_reasoning": "0.0000075",
-      "input_cache_read": "0.000000075",
-      "input_cache_write": "0.0000000833333333333333"
+      "input_cache_read": "0.000000075"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -495,7 +493,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "reasoning": {
@@ -504,15 +502,16 @@
         "xhigh",
         "high",
         "medium",
-        "low"
+        "low",
+        "minimal"
       ],
       "default_effort": "medium"
     }
   },
   {
-    "id": "~google/gemini-hydrogen-latest",
-    "name": "Google: Gemini Hydrogen Latest",
-    "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
+    "id": "~google/gemini-helium-latest",
+    "name": "Google: Gemini Helium Latest",
+    "description": "This model always redirects to the latest model in the Gemini Helium family.",
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.0000015",
@@ -522,8 +521,7 @@
       "input_audio_cache": "0.000000075",
       "web_search": "0.014",
       "internal_reasoning": "0.0000075",
-      "input_cache_read": "0.000000075",
-      "input_cache_write": "0.0000000833333333333333"
+      "input_cache_read": "0.000000075"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -542,7 +540,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "reasoning": {
@@ -551,7 +549,8 @@
         "xhigh",
         "high",
         "medium",
-        "low"
+        "low",
+        "minimal"
       ],
       "default_effort": "medium"
     }
@@ -569,8 +568,7 @@
       "input_audio_cache": "0.00000015",
       "web_search": "0.014",
       "internal_reasoning": "0.000015",
-      "input_cache_read": "0.00000015",
-      "input_cache_write": "0.0000000833333333333333"
+      "input_cache_read": "0.00000015"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -616,8 +614,7 @@
       "input_audio_cache": "0.0000002",
       "web_search": "0.014",
       "internal_reasoning": "0.00002",
-      "input_cache_read": "0.0000002",
-      "input_cache_write": "0.000000375"
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -3445,8 +3442,8 @@
     "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
     "context_length": 163840,
     "pricing": {
-      "prompt": "0.00000032",
-      "completion": "0.00000089"
+      "prompt": "0.0000002574",
+      "completion": "0.0000010287"
     },
     "architecture": {
       "modality": "text->text",
@@ -3460,8 +3457,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 163840,
-      "max_completion_tokens": 16384,
+      "context_length": 128000,
+      "max_completion_tokens": 16000,
       "is_moderated": false
     }
   },
@@ -3797,7 +3794,7 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000888188",
+      "prompt": "0.000000881228",
       "completion": "0.0000015082",
       "input_cache_read": "0.0000002"
     },
@@ -4108,8 +4105,8 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.000000034",
-      "completion": "0.0000005",
-      "input_cache_read": "0.000000011"
+      "completion": "0.0000006",
+      "input_cache_read": "0.0000000165"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -4125,7 +4122,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -4185,9 +4182,9 @@
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000006",
-      "completion": "0.00000145",
-      "input_cache_read": "0.00000001"
+      "prompt": "0.00000055",
+      "completion": "0.0000014",
+      "input_cache_read": "0.000000077"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -4203,7 +4200,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 393216,
       "is_moderated": false
     },
     "reasoning": {
@@ -5582,8 +5579,7 @@
       "input_audio_cache": "0.0000002",
       "web_search": "0.014",
       "internal_reasoning": "0.00002",
-      "input_cache_read": "0.0000002",
-      "input_cache_write": "0.000000375"
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -5628,8 +5624,7 @@
       "input_audio_cache": "0.0000001",
       "web_search": "0.014",
       "internal_reasoning": "0.00001",
-      "input_cache_read": "0.0000001",
-      "input_cache_write": "0.000000375"
+      "input_cache_read": "0.0000001"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -5674,8 +5669,7 @@
       "input_audio_cache": "0.0000002",
       "web_search": "0.014",
       "internal_reasoning": "0.00002",
-      "input_cache_read": "0.0000002",
-      "input_cache_write": "0.000000375"
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -5720,8 +5714,7 @@
       "input_audio_cache": "0.0000001",
       "web_search": "0.014",
       "internal_reasoning": "0.00001",
-      "input_cache_read": "0.0000001",
-      "input_cache_write": "0.000000375"
+      "input_cache_read": "0.0000001"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -5766,8 +5759,7 @@
       "input_audio_cache": "0.000000075",
       "web_search": "0.014",
       "internal_reasoning": "0.0000075",
-      "input_cache_read": "0.000000075",
-      "input_cache_write": "0.0000000833333333333333"
+      "input_cache_read": "0.000000075"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -5813,8 +5805,7 @@
       "input_audio_cache": "0.0000000375",
       "web_search": "0.014",
       "internal_reasoning": "0.00000375",
-      "input_cache_read": "0.0000000375",
-      "input_cache_write": "0.0000000833333333333333"
+      "input_cache_read": "0.0000000375"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -5860,8 +5851,7 @@
       "input_audio_cache": "0.00000015",
       "web_search": "0.014",
       "internal_reasoning": "0.000015",
-      "input_cache_read": "0.00000015",
-      "input_cache_write": "0.0000000833333333333333"
+      "input_cache_read": "0.00000015"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -5907,8 +5897,7 @@
       "input_audio_cache": "0.000000075",
       "web_search": "0.014",
       "internal_reasoning": "0.0000075",
-      "input_cache_read": "0.000000075",
-      "input_cache_write": "0.0000000833333333333333"
+      "input_cache_read": "0.000000075"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -5937,6 +5926,100 @@
         "high",
         "medium",
         "low"
+      ],
+      "default_effort": "medium"
+    }
+  },
+  {
+    "id": "google/gemini-helium",
+    "name": "Google: Gemini Helium",
+    "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.0000015",
+      "completion": "0.0000075",
+      "image": "0.0000015",
+      "audio": "0.0000015",
+      "input_audio_cache": "0.000000075",
+      "web_search": "0.014",
+      "internal_reasoning": "0.0000075",
+      "input_cache_read": "0.000000075"
+    },
+    "architecture": {
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Gemini",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "default_effort": "medium"
+    }
+  },
+  {
+    "id": "google/gemini-helium:batch",
+    "name": "Google: Gemini Helium (batch)",
+    "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.00000075",
+      "completion": "0.00000375",
+      "image": "0.00000075",
+      "audio": "0.00000075",
+      "input_audio_cache": "0.0000000375",
+      "web_search": "0.014",
+      "internal_reasoning": "0.00000375",
+      "input_cache_read": "0.0000000375"
+    },
+    "architecture": {
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Gemini",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
       ],
       "default_effort": "medium"
     }
@@ -6317,9 +6400,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000004",
-      "completion": "0.000000146",
-      "input_cache_read": "0.0000000108"
+      "prompt": "0.000000032",
+      "completion": "0.000000117",
+      "input_cache_read": "0.00000000864"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -6336,8 +6419,8 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 65536,
-      "is_moderated": false
+      "max_completion_tokens": 235929,
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -7229,9 +7312,9 @@
     "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000013",
-      "completion": "0.0000009",
-      "input_cache_read": "0.00000002"
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.00000004"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -7247,7 +7330,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     },
     "reasoning": {
@@ -7664,9 +7747,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000015",
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000075",
       "overrides": [
         {
           "utc_start": 1500,
@@ -8767,6 +8850,37 @@
     }
   },
   {
+    "id": "nex-agi/nex-ic",
+    "name": "Nex AGI: Nex-IC",
+    "description": "Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.0000006",
+      "completion": "0.0000024",
+      "input_cache_read": "0.000000012"
+    },
+    "architecture": {
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false
+    }
+  },
+  {
     "id": "nousresearch/hermes-4-405b",
     "name": "Nous: Hermes 4 405B",
     "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with...",
@@ -8976,11 +9090,11 @@
     "id": "nvidia/nemotron-3.5-lightning",
     "name": "NVIDIA: Nemotron 3.5 Lightning",
     "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
-    "context_length": 1048576,
+    "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000003",
-      "completion": "0.00000015",
-      "input_cache_read": "0.000000006"
+      "prompt": "0.00000002",
+      "completion": "0.000000096",
+      "input_cache_read": "0.00000001"
     },
     "architecture": {
       "modality": "text->text",
@@ -8994,8 +9108,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "reasoning": {
@@ -13214,7 +13328,7 @@
     },
     "top_provider": {
       "context_length": null,
-      "max_completion_tokens": 128000,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     }
   },
@@ -13245,7 +13359,7 @@
     },
     "top_provider": {
       "context_length": null,
-      "max_completion_tokens": 128000,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     }
   },
@@ -13276,7 +13390,7 @@
     },
     "top_provider": {
       "context_length": null,
-      "max_completion_tokens": 128000,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     }
   },
@@ -14373,9 +14487,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000081",
-      "completion": "0.000000119",
-      "input_cache_read": "0.000000073"
+      "prompt": "0.000000085",
+      "completion": "0.000000125",
+      "input_cache_read": "0.0000000765"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14580,9 +14694,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000117",
-      "completion": "0.000000878",
-      "input_cache_read": "0.000000105"
+      "prompt": "0.00000012",
+      "completion": "0.0000009",
+      "input_cache_read": "0.000000108"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -16481,7 +16595,7 @@
     },
     "top_provider": {
       "context_length": null,
-      "max_completion_tokens": 128000,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     }
   },
