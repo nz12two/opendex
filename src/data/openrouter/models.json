@@ -189,8 +189,8 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.000000034",
-      "completion": "0.00000046",
-      "input_cache_read": "0.000000009"
+      "completion": "0.0000005",
+      "input_cache_read": "0.000000011"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -266,9 +266,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000132",
-      "completion": "0.00000396",
-      "input_cache_read": "0.000000044",
+      "prompt": "0.00000066",
+      "completion": "0.00000198",
+      "input_cache_read": "0.000000022",
       "overrides": [
         {
           "utc_days": [
@@ -1094,9 +1094,9 @@
     "description": "This model always redirects to the latest model in the GLM Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000074",
-      "completion": "0.00000024",
-      "input_cache_read": "0.00000002"
+      "prompt": "0.000000042",
+      "completion": "0.000000184",
+      "input_cache_read": "0.000000041"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -1113,8 +1113,8 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
-      "is_moderated": true
+      "max_completion_tokens": 943718,
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
@@ -3833,9 +3833,9 @@
     "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000132",
-      "completion": "0.00000396",
-      "input_cache_read": "0.000000044",
+      "prompt": "0.00000066",
+      "completion": "0.00000198",
+      "input_cache_read": "0.000000022",
       "overrides": [
         {
           "utc_days": [
@@ -4108,8 +4108,8 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.000000034",
-      "completion": "0.00000046",
-      "input_cache_read": "0.000000009"
+      "completion": "0.0000005",
+      "input_cache_read": "0.000000011"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -7391,7 +7391,6 @@
     "pricing": {
       "prompt": "0.00000125",
       "completion": "0.00000425",
-      "web_search": "0.0025",
       "input_cache_read": "0.00000015"
     },
     "architecture": {
@@ -7411,7 +7410,7 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 943718,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
@@ -14150,8 +14149,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 131072,
-      "max_completion_tokens": 32768,
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
       "is_moderated": false
     }
   },
@@ -14374,9 +14373,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000072",
-      "completion": "0.000000107",
-      "input_cache_read": "0.000000065"
+      "prompt": "0.000000081",
+      "completion": "0.000000119",
+      "input_cache_read": "0.000000073"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14515,8 +14514,9 @@
     "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000032",
-      "completion": "0.0000032"
+      "prompt": "0.00000045",
+      "completion": "0.0000032",
+      "input_cache_read": "0.0000001"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14533,7 +14533,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 81920,
+      "max_completion_tokens": 32768,
       "is_moderated": false
     },
     "reasoning": {
@@ -14580,9 +14580,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000012",
-      "completion": "0.0000009",
-      "input_cache_read": "0.000000108"
+      "prompt": "0.000000117",
+      "completion": "0.000000878",
+      "input_cache_read": "0.000000105"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15199,8 +15199,9 @@
     "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000002",
-      "completion": "0.00000015"
+      "prompt": "0.00000006",
+      "completion": "0.00000036",
+      "input_cache_read": "0.000000003"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15216,7 +15217,7 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 500000,
+      "context_length": 1048576,
       "max_completion_tokens": 65536,
       "is_moderated": false
     },
@@ -17616,9 +17617,9 @@
     "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000074",
-      "completion": "0.00000024",
-      "input_cache_read": "0.00000002"
+      "prompt": "0.000000042",
+      "completion": "0.000000184",
+      "input_cache_read": "0.000000041"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -17635,8 +17636,8 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 131072,
-      "is_moderated": true
+      "max_completion_tokens": 943718,
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
