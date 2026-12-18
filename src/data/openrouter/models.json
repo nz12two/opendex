@@ -227,9 +227,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006"
+      "prompt": "0.0000006",
+      "completion": "0.00000145",
+      "input_cache_read": "0.00000001"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -266,9 +266,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000066",
-      "completion": "0.00000198",
-      "input_cache_read": "0.000000022",
+      "prompt": "0.00000132",
+      "completion": "0.00000396",
+      "input_cache_read": "0.000000044",
       "overrides": [
         {
           "utc_days": [
@@ -1435,10 +1435,9 @@
     "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000001",
-      "completion": "0.000003",
-      "web_search": "0.012",
-      "input_cache_read": "0.00000003"
+      "prompt": "0.00000078",
+      "completion": "0.00000234",
+      "input_cache_read": "0.00000002574"
     },
     "architecture": {
       "modality": "text->text",
@@ -1452,9 +1451,9 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1048568,
+      "context_length": 1048576,
       "max_completion_tokens": 131072,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
@@ -1467,9 +1466,9 @@
     "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000006375",
-      "completion": "0.0000019875",
-      "input_cache_read": "0.00000002135625"
+      "prompt": "0.00000085",
+      "completion": "0.00000265",
+      "input_cache_read": "0.000000028475"
     },
     "architecture": {
       "modality": "text->text",
@@ -2518,7 +2517,7 @@
     "top_provider": {
       "context_length": 1000000,
       "max_completion_tokens": 128000,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": false,
@@ -3446,8 +3445,8 @@
     "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
     "context_length": 163840,
     "pricing": {
-      "prompt": "0.0000002574",
-      "completion": "0.0000010287"
+      "prompt": "0.00000032",
+      "completion": "0.00000089"
     },
     "architecture": {
       "modality": "text->text",
@@ -3461,8 +3460,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 128000,
-      "max_completion_tokens": 16000,
+      "context_length": 163840,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     }
   },
@@ -3798,8 +3797,8 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000084347",
-      "completion": "0.0000015381",
+      "prompt": "0.000000888188",
+      "completion": "0.0000015082",
       "input_cache_read": "0.0000002"
     },
     "architecture": {
@@ -3834,9 +3833,9 @@
     "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000066",
-      "completion": "0.00000198",
-      "input_cache_read": "0.000000022",
+      "prompt": "0.00000132",
+      "completion": "0.00000396",
+      "input_cache_read": "0.000000044",
       "overrides": [
         {
           "utc_days": [
@@ -4166,6 +4165,45 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 384000,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "high"
+    }
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.0000006",
+      "completion": "0.00000145",
+      "input_cache_read": "0.00000001"
+    },
+    "architecture": {
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "DeepSeek",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -6214,9 +6252,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000765",
-      "completion": "0.0000002295",
-      "input_cache_read": "0.00000003825"
+      "prompt": "0.000000032878",
+      "completion": "0.000000120553",
+      "input_cache_read": "0.000000009225"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -6279,9 +6317,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000032",
-      "completion": "0.000000117",
-      "input_cache_read": "0.00000000864"
+      "prompt": "0.00000004",
+      "completion": "0.000000146",
+      "input_cache_read": "0.0000000108"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -6376,9 +6414,9 @@
     "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.000000096",
-      "completion": "0.000000296",
-      "input_cache_read": "0.00000005664"
+      "prompt": "0.00000012",
+      "completion": "0.00000037",
+      "input_cache_read": "0.0000000708"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7346,48 +7384,6 @@
     }
   },
   {
-    "id": "meta/muse-spark-1.2-contributor",
-    "name": "Meta: Muse Spark 1.2 Contributor",
-    "description": "Muse Spark 1.2 contributor tier is a reasoning model from Meta designed for developers who want to start building at an even lower cost. It’s meaningfully cheaper than Muse Spark...",
-    "context_length": 1048576,
-    "pricing": {
-      "prompt": "0.0000001",
-      "completion": "0.0000002",
-      "web_search": "0.0025",
-      "input_cache_read": "0.000000002"
-    },
-    "architecture": {
-      "modality": "text+image+file+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "is_moderated": true
-    },
-    "reasoning": {
-      "mandatory": true,
-      "supported_efforts": [
-        "xhigh",
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "default_effort": "medium"
-    }
-  },
-  {
     "id": "meta/muse-spark-1.3",
     "name": "Meta: Muse Spark 1.3",
     "description": "Muse Spark 1.3 is a multimodal reasoning model from Meta for long-running agentic, multi-agent, and coding workflows. It is designed to keep track of information across extended tasks, work through...",
@@ -7397,49 +7393,6 @@
       "completion": "0.00000425",
       "web_search": "0.0025",
       "input_cache_read": "0.00000015"
-    },
-    "architecture": {
-      "modality": "text+image+file+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "is_moderated": true
-    },
-    "reasoning": {
-      "mandatory": true,
-      "supported_efforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "default_effort": "medium"
-    }
-  },
-  {
-    "id": "meta/muse-spark-1.3-contributor",
-    "name": "Meta: Muse Spark 1.3 Contributor",
-    "description": "Muse Spark 1.3 Contributor is the cost-efficient contributor tier of Meta’s multimodal reasoning model for experimentation, learning, and early-stage agentic, multi-agent, and coding workflows. It is designed to track information...",
-    "context_length": 1048576,
-    "pricing": {
-      "prompt": "0.0000001",
-      "completion": "0.0000002",
-      "web_search": "0.0025",
-      "input_cache_read": "0.000000002"
     },
     "architecture": {
       "modality": "text+image+file+video->text",
@@ -7712,9 +7665,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000075",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015",
       "overrides": [
         {
           "utc_start": 1500,
@@ -7976,9 +7929,9 @@
     "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000105",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000125"
+      "prompt": "0.000000084",
+      "completion": "0.00000024",
+      "input_cache_read": "0.00000001"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -8014,9 +7967,9 @@
     "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000000525",
-      "completion": "0.00000015",
-      "input_cache_read": "0.00000000625"
+      "prompt": "0.000000042",
+      "completion": "0.00000012",
+      "input_cache_read": "0.000000005"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -14325,9 +14278,9 @@
     "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000018",
-      "completion": "0.0000015",
-      "input_cache_read": "0.000000045"
+      "prompt": "0.000000225",
+      "completion": "0.00000188",
+      "input_cache_read": "0.00000005625"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14421,9 +14374,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000007",
-      "completion": "0.000000103",
-      "input_cache_read": "0.000000063"
+      "prompt": "0.000000072",
+      "completion": "0.000000107",
+      "input_cache_read": "0.000000065"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14594,9 +14547,9 @@
     "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000249",
-      "completion": "0.00000243",
-      "input_cache_read": "0.00000009462"
+      "prompt": "0.00000031",
+      "completion": "0.00000304",
+      "input_cache_read": "0.0000001178"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14627,9 +14580,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000117",
-      "completion": "0.000000878",
-      "input_cache_read": "0.000000105"
+      "prompt": "0.00000012",
+      "completion": "0.0000009",
+      "input_cache_read": "0.000000108"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14933,9 +14886,9 @@
     "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
     "context_length": 1024000,
     "pricing": {
-      "prompt": "0.00000045",
-      "completion": "0.000003",
-      "input_cache_read": "0.0000001"
+      "prompt": "0.00000004",
+      "completion": "0.00000135",
+      "input_cache_read": "0.000000018"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14951,8 +14904,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1000000,
-      "max_completion_tokens": 900000,
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "reasoning": {
@@ -15013,9 +14966,9 @@
     "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000006",
-      "completion": "0.00000125",
-      "input_cache_read": "0.00000001632"
+      "prompt": "0.000000075",
+      "completion": "0.00000156",
+      "input_cache_read": "0.0000000204"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15285,9 +15238,9 @@
     "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000029",
-      "completion": "0.000000175",
-      "input_cache_read": "0.00000000145"
+      "prompt": "0.000000036",
+      "completion": "0.00000022",
+      "input_cache_read": "0.0000000018"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -16271,9 +16224,9 @@
     "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.000000015"
+      "prompt": "0.00000002475",
+      "completion": "0.000000099",
+      "input_cache_read": "0.00000001176"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -16289,7 +16242,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "reasoning": {
@@ -16312,9 +16265,9 @@
     "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000241",
-      "completion": "0.0000000965",
-      "input_cache_read": "0.0000000113993"
+      "prompt": "0.00000006",
+      "completion": "0.00000024",
+      "input_cache_read": "0.00000002838"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -17404,9 +17357,9 @@
     "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
     "context_length": 202752,
     "pricing": {
-      "prompt": "0.0000004",
-      "completion": "0.00000175",
-      "input_cache_read": "0.00000008"
+      "prompt": "0.0000006",
+      "completion": "0.0000022",
+      "input_cache_read": "0.00000011"
     },
     "architecture": {
       "modality": "text->text",
