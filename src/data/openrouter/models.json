@@ -190,7 +190,7 @@
     "pricing": {
       "prompt": "0.000000034",
       "completion": "0.0000006",
-      "input_cache_read": "0.0000000165"
+      "input_cache_read": "0.0000000135"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -672,6 +672,46 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
+    "id": "~moonshotai/kimi-latest:tee",
+    "name": "MoonshotAI: Kimi Latest (TEE)",
+    "description": "This model always redirects to the latest model in the Kimi family.",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.00000185",
+      "completion": "0.0000095",
+      "input_cache_read": "0.000000140045"
+    },
+    "architecture": {
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Router",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 65535,
       "is_moderated": false
     },
     "reasoning": {
@@ -1435,6 +1475,37 @@
       "prompt": "0.00000078",
       "completion": "0.00000234",
       "input_cache_read": "0.00000002574"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 131072,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "default_enabled": true
+    }
+  },
+  {
+    "id": "amazon/ergo-1.0:batch",
+    "name": "Amazon Ergo (batch)",
+    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.0000005",
+      "completion": "0.0000015",
+      "input_cache_read": "0.000000015"
     },
     "architecture": {
       "modality": "text->text",
@@ -2514,7 +2585,7 @@
     "top_provider": {
       "context_length": 1000000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -3442,8 +3513,8 @@
     "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
     "context_length": 163840,
     "pricing": {
-      "prompt": "0.0000002574",
-      "completion": "0.0000010287"
+      "prompt": "0.00000032",
+      "completion": "0.00000089"
     },
     "architecture": {
       "modality": "text->text",
@@ -3457,8 +3528,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 128000,
-      "max_completion_tokens": 16000,
+      "context_length": 163840,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     }
   },
@@ -4106,7 +4177,7 @@
     "pricing": {
       "prompt": "0.000000034",
       "completion": "0.0000006",
-      "input_cache_read": "0.0000000165"
+      "input_cache_read": "0.0000000135"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -4143,9 +4214,9 @@
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000005",
-      "completion": "0.00000015",
-      "input_cache_read": "0"
+      "prompt": "0.000000048",
+      "completion": "0.00000019",
+      "input_cache_read": "0.000000002"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -4161,7 +4232,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 384000,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -6282,7 +6353,8 @@
     "context_length": 131072,
     "pricing": {
       "prompt": "0.00000008",
-      "completion": "0.00000016"
+      "completion": "0.00000045",
+      "input_cache_read": "0.00000004"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6298,7 +6370,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 117964,
       "is_moderated": false
     }
   },
@@ -6335,9 +6407,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000032878",
-      "completion": "0.000000120553",
-      "input_cache_read": "0.000000009225"
+      "prompt": "0.00000005625",
+      "completion": "0.00000016875",
+      "input_cache_read": "0.000000028125"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -6495,11 +6567,11 @@
     "id": "google/gemma-4-31b-it:tee",
     "name": "Google: Gemma 4 31B (TEE)",
     "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-    "context_length": 131072,
+    "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000012",
-      "completion": "0.00000037",
-      "input_cache_read": "0.0000000708"
+      "prompt": "0.000000096",
+      "completion": "0.000000296",
+      "input_cache_read": "0.00000005664"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -6515,9 +6587,9 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 131072,
-      "max_completion_tokens": 65536,
-      "is_moderated": false
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -7747,9 +7819,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000075",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015",
       "overrides": [
         {
           "utc_start": 1500,
@@ -8647,6 +8719,46 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 16384,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
+    "id": "moonshotai/kimi-k3:tee",
+    "name": "MoonshotAI: Kimi K3 (TEE)",
+    "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.00000185",
+      "completion": "0.0000095",
+      "input_cache_read": "0.000000140045"
+    },
+    "architecture": {
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 65535,
       "is_moderated": false
     },
     "reasoning": {
@@ -13136,8 +13248,9 @@
     "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000009",
-      "completion": "0.00000036"
+      "prompt": "0.000000037",
+      "completion": "0.00000017",
+      "input_cache_read": "0.0000000185"
     },
     "architecture": {
       "modality": "text->text",
@@ -14694,9 +14807,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000012",
-      "completion": "0.0000009",
-      "input_cache_read": "0.000000108"
+      "prompt": "0.000000117",
+      "completion": "0.000000878",
+      "input_cache_read": "0.000000105"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15000,9 +15113,9 @@
     "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
     "context_length": 1024000,
     "pricing": {
-      "prompt": "0.00000004",
-      "completion": "0.00000135",
-      "input_cache_read": "0.000000018"
+      "prompt": "0.00000006",
+      "completion": "0.00000196",
+      "input_cache_read": "0.000000059"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15019,7 +15132,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 235929,
       "is_moderated": false
     },
     "reasoning": {
@@ -15313,9 +15426,8 @@
     "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000006",
-      "completion": "0.00000036",
-      "input_cache_read": "0.000000003"
+      "prompt": "0.00000002",
+      "completion": "0.00000015"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15331,7 +15443,7 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1048576,
+      "context_length": 500000,
       "max_completion_tokens": 65536,
       "is_moderated": false
     },
@@ -15353,9 +15465,9 @@
     "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000036",
-      "completion": "0.00000022",
-      "input_cache_read": "0.0000000018"
+      "prompt": "0.000000029",
+      "completion": "0.000000175",
+      "input_cache_read": "0.00000000145"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15371,9 +15483,9 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "is_moderated": false
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": false,
@@ -17314,36 +17426,6 @@
     }
   },
   {
-    "id": "z-ai/glm-4.5",
-    "name": "Z.ai: GLM 4.5",
-    "description": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly...",
-    "context_length": 131072,
-    "pricing": {
-      "prompt": "0.0000006",
-      "completion": "0.0000022",
-      "input_cache_read": "0.00000011"
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 131072,
-      "max_completion_tokens": 98304,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false
-    }
-  },
-  {
     "id": "z-ai/glm-4.5-air",
     "name": "Z.ai: GLM 4.5 Air",
     "description": "GLM-4.5-Air is the lightweight variant of our latest flagship model family, also purpose-built for agent-centric applications. Like GLM-4.5, it adopts the Mixture-of-Experts (MoE) architecture but with a more compact parameter...",
@@ -17367,37 +17449,6 @@
     "top_provider": {
       "context_length": 131072,
       "max_completion_tokens": 98304,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false
-    }
-  },
-  {
-    "id": "z-ai/glm-4.5v",
-    "name": "Z.ai: GLM 4.5V",
-    "description": "GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding,...",
-    "context_length": 65536,
-    "pricing": {
-      "prompt": "0.0000006",
-      "completion": "0.0000018",
-      "input_cache_read": "0.00000011"
-    },
-    "architecture": {
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 65536,
-      "max_completion_tokens": 16384,
       "is_moderated": false
     },
     "reasoning": {
@@ -17472,9 +17523,9 @@
     "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
     "context_length": 202752,
     "pricing": {
-      "prompt": "0.0000006",
-      "completion": "0.0000022",
-      "input_cache_read": "0.00000011"
+      "prompt": "0.0000004",
+      "completion": "0.00000175",
+      "input_cache_read": "0.00000008"
     },
     "architecture": {
       "modality": "text->text",
@@ -17533,9 +17584,9 @@
     "description": "GLM-5 is Z.ai’s flagship open-source foundation model engineered for complex systems design and long-horizon agent workflows. Built for expert developers, it delivers production-grade performance on large-scale programming tasks, rivaling leading...",
     "context_length": 204800,
     "pricing": {
-      "prompt": "0.000001",
-      "completion": "0.0000032",
-      "input_cache_read": "0.0000002"
+      "prompt": "0.0000006",
+      "completion": "0.00000192",
+      "input_cache_read": "0.00000012"
     },
     "architecture": {
       "modality": "text->text",
@@ -17549,39 +17600,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 202752,
-      "max_completion_tokens": 131072,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "default_enabled": true
-    }
-  },
-  {
-    "id": "z-ai/glm-5-turbo",
-    "name": "Z.ai: GLM 5 Turbo",
-    "description": "GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong performance in agent-driven environments such as OpenClaw scenarios. It is deeply optimized for real-world agent workflows...",
-    "context_length": 202752,
-    "pricing": {
-      "prompt": "0.0000012",
-      "completion": "0.000004",
-      "input_cache_read": "0.00000024"
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 202752,
-      "max_completion_tokens": 131072,
+      "context_length": 198000,
+      "max_completion_tokens": 128000,
       "is_moderated": false
     },
     "reasoning": {
@@ -17595,9 +17615,9 @@
     "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
     "context_length": 204800,
     "pricing": {
-      "prompt": "0.0000014",
-      "completion": "0.0000044",
-      "input_cache_read": "0.00000026"
+      "prompt": "0.00000094",
+      "completion": "0.00000295",
+      "input_cache_read": "0.00000017014"
     },
     "architecture": {
       "modality": "text->text",
@@ -17612,7 +17632,7 @@
     },
     "top_provider": {
       "context_length": 202752,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 65535,
       "is_moderated": false
     },
     "reasoning": {
