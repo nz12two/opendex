@@ -1472,9 +1472,10 @@
     "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000078",
-      "completion": "0.00000234",
-      "input_cache_read": "0.00000002574"
+      "prompt": "0.000001",
+      "completion": "0.000003",
+      "web_search": "0.012",
+      "input_cache_read": "0.00000003"
     },
     "architecture": {
       "modality": "text->text",
@@ -1488,9 +1489,9 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1048576,
+      "context_length": 1048568,
       "max_completion_tokens": 131072,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -8602,8 +8603,9 @@
     "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000006",
-      "completion": "0.000003"
+      "prompt": "0.0000005",
+      "completion": "0.0000025",
+      "input_cache_read": "0.00000015"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -8619,8 +8621,8 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 131072,
-      "is_moderated": true
+      "max_completion_tokens": 235929,
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": false,
@@ -14645,9 +14647,9 @@
     "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.000001",
-      "input_cache_read": "0.00000005"
+      "prompt": "0.000000065",
+      "completion": "0.00000075",
+      "input_cache_read": "0.0000000325"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14664,7 +14666,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 131072,
       "is_moderated": false
     },
     "reasoning": {
