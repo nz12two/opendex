@@ -188,9 +188,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000032",
-      "completion": "0.00000035",
-      "input_cache_read": "0.0000000089"
+      "prompt": "0.000000034",
+      "completion": "0.0000006",
+      "input_cache_read": "0.0000000165"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -732,9 +732,9 @@
     "description": "This model always redirects to the latest model in the Kimi Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000207",
-      "completion": "0.0000081",
-      "input_cache_read": "0.000000155"
+      "prompt": "0.0000002298",
+      "completion": "0.000008991",
+      "input_cache_read": "0.00000017205"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -750,8 +750,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 770000,
-      "max_completion_tokens": 693000,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -1250,6 +1250,43 @@
     "pricing": {
       "prompt": "0",
       "completion": "0"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Router",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
+    "id": "~z-ai/glm-latest:tee",
+    "name": "Z.ai: GLM Latest (TEE)",
+    "description": "This model always redirects to the latest GLM model from Z.ai.",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.0000018",
+      "completion": "0.00000575",
+      "input_cache_read": "0.00000045"
     },
     "architecture": {
       "modality": "text->text",
@@ -4176,9 +4213,9 @@
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000032",
-      "completion": "0.00000035",
-      "input_cache_read": "0.0000000089"
+      "prompt": "0.000000034",
+      "completion": "0.0000006",
+      "input_cache_read": "0.0000000165"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -4216,7 +4253,7 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.000000045",
-      "completion": "0.000000191",
+      "completion": "0.000000196",
       "input_cache_read": "0.000000002"
     },
     "architecture": {
@@ -6407,9 +6444,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000005625",
-      "completion": "0.00000016875",
-      "input_cache_read": "0.000000028125"
+      "prompt": "0.000000075",
+      "completion": "0.000000225",
+      "input_cache_read": "0.0000000375"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -8818,9 +8855,9 @@
     "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000207",
-      "completion": "0.0000081",
-      "input_cache_read": "0.000000155"
+      "prompt": "0.0000002298",
+      "completion": "0.000008991",
+      "input_cache_read": "0.00000017205"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -8836,8 +8873,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 770000,
-      "max_completion_tokens": 693000,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -14711,9 +14748,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000085",
-      "completion": "0.000000125",
-      "input_cache_read": "0.0000000765"
+      "prompt": "0.000000075",
+      "completion": "0.00000011",
+      "input_cache_read": "0.000000067"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -14918,9 +14955,9 @@
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000111",
-      "completion": "0.000000835",
-      "input_cache_read": "0.0000001"
+      "prompt": "0.00000012",
+      "completion": "0.0000009",
+      "input_cache_read": "0.000000108"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -17905,9 +17942,9 @@
     "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.0000000697",
-      "completion": "0.0000014",
-      "input_cache_read": "0.0000000689"
+      "prompt": "0.0000000774",
+      "completion": "0.000001554",
+      "input_cache_read": "0.0000000765"
     },
     "architecture": {
       "modality": "text->text",
@@ -18213,6 +18250,43 @@
     "pricing": {
       "prompt": "0",
       "completion": "0"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
+    "id": "z-ai/glm-5.3:tee",
+    "name": "Z.ai: GLM 5.3 (TEE)",
+    "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.0000018",
+      "completion": "0.00000575",
+      "input_cache_read": "0.00000045"
     },
     "architecture": {
       "modality": "text->text",
