@@ -136,7 +136,7 @@
         "medium",
         "low"
       ],
-      "default_effort": "high"
+      "default_effort": "medium"
     }
   },
   {
@@ -179,7 +179,7 @@
         "medium",
         "low"
       ],
-      "default_effort": "high"
+      "default_effort": "medium"
     }
   },
   {
@@ -189,8 +189,8 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.000000034",
-      "completion": "0.0000006",
-      "input_cache_read": "0.0000000165"
+      "completion": "0.00000046",
+      "input_cache_read": "0.000000009"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -767,6 +767,46 @@
     }
   },
   {
+    "id": "~moonshotai/kimi-pro-latest:tee",
+    "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+    "description": "This model always redirects to the latest model in the Kimi Pro family.",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.000004",
+      "completion": "0.00002",
+      "input_cache_read": "0.0000004"
+    },
+    "architecture": {
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Router",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
     "id": "~openai/gpt-astra-latest",
     "name": "OpenAI: GPT Astra Latest",
     "description": "This model always redirects to the latest model in the GPT Astra family.",
@@ -1131,9 +1171,9 @@
     "description": "This model always redirects to the latest model in the GLM Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000042",
-      "completion": "0.000000184",
-      "input_cache_read": "0.000000041"
+      "prompt": "0.00000011",
+      "completion": "0.0000006",
+      "input_cache_read": "0.00000002"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -2861,6 +2901,49 @@
     }
   },
   {
+    "id": "anthropic/claude-opus-5.6",
+    "name": "Anthropic: Claude Opus 5.6",
+    "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+    "context_length": 1000000,
+    "pricing": {
+      "prompt": "0.000004",
+      "completion": "0.00002",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000002",
+      "input_cache_write": "0.000005",
+      "input_cache_write_1h": "0.000008"
+    },
+    "architecture": {
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Claude",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1000000,
+      "max_completion_tokens": 128000,
+      "is_moderated": true
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium"
+    }
+  },
+  {
     "id": "anthropic/claude-sonnet-4.5",
     "name": "Anthropic: Claude Sonnet 4.5",
     "description": "Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflows. It delivers state-of-the-art performance on coding benchmarks such as SWE-bench Verified, with...",
@@ -3158,6 +3241,49 @@
     }
   },
   {
+    "id": "anthropic/claude-sonnet-5.6",
+    "name": "Anthropic: Claude Sonnet 5.6",
+    "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+    "context_length": 1000000,
+    "pricing": {
+      "prompt": "0.000002",
+      "completion": "0.00001",
+      "web_search": "0.01",
+      "input_cache_read": "0.0000001",
+      "input_cache_write": "0.0000025",
+      "input_cache_write_1h": "0.000004"
+    },
+    "architecture": {
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Claude",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1000000,
+      "max_completion_tokens": 128000,
+      "is_moderated": true
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default_effort": "medium"
+    }
+  },
+  {
     "id": "baidu/ernie-5.5-flash-preview",
     "name": "Baidu: ERNIE-5.5-Flash-Preview",
     "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
@@ -3390,8 +3516,8 @@
     "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
     "context_length": 128000,
     "pricing": {
-      "prompt": "0.0000002",
-      "completion": "0.0000009"
+      "prompt": "0.0000001",
+      "completion": "0.00000045"
     },
     "architecture": {
       "modality": "text->text",
@@ -3903,9 +4029,9 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000888188",
-      "completion": "0.0000015082",
-      "input_cache_read": "0.0000002"
+      "prompt": "0.0000006829",
+      "completion": "0.0000015522",
+      "input_cache_read": "0.00000021"
     },
     "architecture": {
       "modality": "text->text",
@@ -4214,8 +4340,8 @@
     "context_length": 1048576,
     "pricing": {
       "prompt": "0.000000034",
-      "completion": "0.0000006",
-      "input_cache_read": "0.0000000165"
+      "completion": "0.00000046",
+      "input_cache_read": "0.000000009"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6444,9 +6570,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.000000225",
-      "input_cache_read": "0.0000000375"
+      "prompt": "0.00000006375",
+      "completion": "0.00000019125",
+      "input_cache_read": "0.000000031875"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7895,9 +8021,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000015",
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000075",
       "overrides": [
         {
           "utc_start": 1500,
@@ -7969,8 +8095,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1000000,
-      "max_completion_tokens": 524288,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -8898,6 +9024,46 @@
       "prompt": "0.000000372",
       "completion": "0.000005583",
       "input_cache_read": "0.0000001"
+    },
+    "architecture": {
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "default_effort": "max"
+    }
+  },
+  {
+    "id": "moonshotai/kimi-k3.1-pro:tee",
+    "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+    "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.000004",
+      "completion": "0.00002",
+      "input_cache_read": "0.0000004"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -12914,6 +13080,46 @@
     }
   },
   {
+    "id": "openai/gpt-6.2-cyber",
+    "name": "OpenAI: GPT-6.2 Cyber",
+    "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+    "context_length": 1050000,
+    "pricing": {
+      "prompt": "0.00004",
+      "completion": "0.0002",
+      "input_cache_read": "0.000002",
+      "input_cache_write": "0.00005",
+      "overrides": [
+        {
+          "min_prompt_tokens": 272000,
+          "prompt": "0.00008",
+          "completion": "0.0003",
+          "input_cache_read": "0.000004",
+          "input_cache_write": "0.0001"
+        }
+      ]
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "GPT",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 1050000,
+      "max_completion_tokens": 128000,
+      "is_moderated": true
+    },
+    "reasoning": {
+      "mandatory": false
+    }
+  },
+  {
     "id": "openai/gpt-6.2-sol",
     "name": "OpenAI: GPT-6.2 Sol",
     "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited...",
@@ -13324,9 +13530,8 @@
     "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.000000037",
-      "completion": "0.00000017",
-      "input_cache_read": "0.0000000185"
+      "prompt": "0.00000009",
+      "completion": "0.00000036"
     },
     "architecture": {
       "modality": "text->text",
@@ -14748,9 +14953,9 @@
     "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.00000011",
-      "input_cache_read": "0.000000067"
+      "prompt": "0.000000085",
+      "completion": "0.000000125",
+      "input_cache_read": "0.0000000765"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -16361,6 +16566,48 @@
         "low"
       ],
       "default_effort": "max"
+    }
+  },
+  {
+    "id": "subquadratic/subq-savant-1.5",
+    "name": "Subquadratic: SubQ Savant 1.5",
+    "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+    "context_length": 4194304,
+    "pricing": {
+      "prompt": "0.00000005",
+      "completion": "0.00000025",
+      "image_token": "0.0000001",
+      "input_cache_read": "0.000000005"
+    },
+    "architecture": {
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 4194304,
+      "max_completion_tokens": 32768,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": true,
+      "supported_efforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "default_effort": "high"
     }
   },
   {
@@ -17979,9 +18226,9 @@
     "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000042",
-      "completion": "0.000000184",
-      "input_cache_read": "0.000000041"
+      "prompt": "0.00000011",
+      "completion": "0.0000006",
+      "input_cache_read": "0.00000002"
     },
     "architecture": {
       "modality": "text+image+video->text",
