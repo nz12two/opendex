@@ -188,90 +188,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003",
-      "overrides": [
-        {
-          "utc_days": [
-            "saturday",
-            "sunday"
-          ],
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 0,
-          "utc_end": 100,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 100,
-          "utc_end": 400,
-          "prompt": "0.0000003",
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 400,
-          "utc_end": 600,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 600,
-          "utc_end": 1000,
-          "prompt": "0.0000003",
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 1000,
-          "utc_end": 0,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        }
-      ]
+      "prompt": "0.000000034",
+      "completion": "0.00000046",
+      "input_cache_read": "0.000000012"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -287,7 +206,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -1252,9 +1171,9 @@
     "description": "This model always redirects to the latest model in the GLM Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000011",
-      "completion": "0.0000006",
-      "input_cache_read": "0.00000002"
+      "prompt": "0.000000075",
+      "completion": "0.00000025",
+      "input_cache_read": "0.000000015"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -1662,8 +1581,8 @@
     "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000485",
-      "completion": "0.000001466",
+      "prompt": "0.000000448",
+      "completion": "0.000001357",
       "input_cache_read": "0.000000015"
     },
     "architecture": {
@@ -4196,9 +4115,9 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000069135",
-      "completion": "0.0000015451",
-      "input_cache_read": "0.00000021"
+      "prompt": "0.000000888188",
+      "completion": "0.0000015082",
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text->text",
@@ -4506,90 +4425,9 @@
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003",
-      "overrides": [
-        {
-          "utc_days": [
-            "saturday",
-            "sunday"
-          ],
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 0,
-          "utc_end": 100,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 100,
-          "utc_end": 400,
-          "prompt": "0.0000003",
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 400,
-          "utc_end": 600,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 600,
-          "utc_end": 1000,
-          "prompt": "0.0000003",
-          "completion": "0.0000012",
-          "input_cache_read": "0.000000006"
-        },
-        {
-          "utc_days": [
-            "monday",
-            "tuesday",
-            "wednesday",
-            "thursday",
-            "friday"
-          ],
-          "utc_start": 1000,
-          "utc_end": 0,
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000003"
-        }
-      ]
+      "prompt": "0.000000034",
+      "completion": "0.00000046",
+      "input_cache_read": "0.000000012"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -4605,7 +4443,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -4626,8 +4464,8 @@
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000045",
-      "completion": "0.000000174",
+      "prompt": "0.000000039",
+      "completion": "0.000000149",
       "input_cache_read": "0.000000002"
     },
     "architecture": {
@@ -6630,6 +6468,48 @@
     }
   },
   {
+    "id": "google/gemini-nano-banana-3:batch",
+    "name": "Google: Nano Banana 3 (batch)",
+    "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+    "context_length": 131072,
+    "pricing": {
+      "prompt": "0.00000075",
+      "completion": "0.00000375",
+      "image_output": "0.000015",
+      "web_search": "0.014",
+      "input_cache_read": "0.000000075",
+      "input_cache_write": "0"
+    },
+    "architecture": {
+      "modality": "text+image->text+image",
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "output_modalities": [
+        "image",
+        "text"
+      ],
+      "tokenizer": "Gemini",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 131072,
+      "max_completion_tokens": 65536,
+      "is_moderated": false
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true,
+      "supported_efforts": [
+        "high",
+        "minimal",
+        "none"
+      ],
+      "default_effort": "minimal"
+    }
+  },
+  {
     "id": "google/gemini-omni-1.1-flash",
     "name": "Google: Gemini Omni 1.1 Flash",
     "description": "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-video, image-to-video, first and...",
@@ -6765,8 +6645,7 @@
     "context_length": 131072,
     "pricing": {
       "prompt": "0.00000008",
-      "completion": "0.00000045",
-      "input_cache_read": "0.00000004"
+      "completion": "0.00000016"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6782,7 +6661,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     }
   },
@@ -7682,7 +7561,9 @@
     "pricing": {
       "prompt": "0.0000001",
       "completion": "0.0000005",
-      "input_cache_read": "0.000000004"
+      "web_search": "0.0025",
+      "input_cache_read": "0.000000004",
+      "input_cache_write": "0.000000125"
     },
     "architecture": {
       "modality": "text+image+file+audio+video->text",
@@ -7701,8 +7582,8 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 524288,
-      "is_moderated": false
+      "max_completion_tokens": 943718,
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -8240,9 +8121,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000075",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015",
       "overrides": [
         {
           "utc_start": 1500,
@@ -11562,18 +11443,18 @@
     "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
     "context_length": 1050000,
     "pricing": {
-      "prompt": "0.000005",
-      "completion": "0.00003",
+      "prompt": "0.0000055",
+      "completion": "0.000033",
       "web_search": "0.01",
-      "input_cache_read": "0.0000005",
-      "input_cache_write": "0.00000625",
+      "input_cache_read": "0.00000055",
+      "input_cache_write": "0.000006875",
       "overrides": [
         {
           "min_prompt_tokens": 272000,
-          "prompt": "0.00001",
-          "completion": "0.000045",
-          "input_cache_read": "0.000001",
-          "input_cache_write": "0.0000125"
+          "prompt": "0.000011",
+          "completion": "0.0000495",
+          "input_cache_read": "0.0000011",
+          "input_cache_write": "0.00001375"
         }
       ]
     },
@@ -11593,7 +11474,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": false,
@@ -14885,9 +14766,8 @@
     "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000001",
-      "completion": "0.0000011",
-      "input_cache_read": "0.00000007"
+      "prompt": "0.00000009",
+      "completion": "0.0000011"
     },
     "architecture": {
       "modality": "text->text",
@@ -14902,7 +14782,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     }
   },
@@ -15089,9 +14969,9 @@
     "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000065",
-      "completion": "0.00000075",
-      "input_cache_read": "0.0000000325"
+      "prompt": "0.00000015",
+      "completion": "0.000001",
+      "input_cache_read": "0.00000005"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -15108,7 +14988,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 131072,
+      "max_completion_tokens": 235929,
       "is_moderated": false
     },
     "reasoning": {
@@ -16639,32 +16519,6 @@
     }
   },
   {
-    "id": "scaledown/toolcall-fast",
-    "name": "ScaleDown: Toolcall Fast",
-    "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-    "context_length": 100000,
-    "pricing": {
-      "prompt": "0.00000004",
-      "completion": "0"
-    },
-    "architecture": {
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 100000,
-      "max_completion_tokens": 90000,
-      "is_moderated": false
-    }
-  },
-  {
     "id": "scaledown/toolcall:free",
     "name": "ScaleDown: Toolcall (free)",
     "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
@@ -17086,9 +16940,9 @@
     "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000002475",
-      "completion": "0.000000099",
-      "input_cache_read": "0.00000001176"
+      "prompt": "0.00000006",
+      "completion": "0.00000024",
+      "input_cache_read": "0.000000012"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -18290,9 +18144,9 @@
     "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
     "context_length": 204800,
     "pricing": {
-      "prompt": "0.00000125",
-      "completion": "0.000004",
-      "input_cache_read": "0.0000002"
+      "prompt": "0.000000966",
+      "completion": "0.000003036",
+      "input_cache_read": "0.0000001794"
     },
     "architecture": {
       "modality": "text->text",
@@ -18306,8 +18160,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 202752,
-      "max_completion_tokens": 65535,
+      "context_length": 200000,
+      "max_completion_tokens": 128000,
       "is_moderated": false
     },
     "reasoning": {
@@ -18426,9 +18280,9 @@
     "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000011",
-      "completion": "0.0000006",
-      "input_cache_read": "0.00000002"
+      "prompt": "0.000000075",
+      "completion": "0.00000025",
+      "input_cache_read": "0.000000015"
     },
     "architecture": {
       "modality": "text+image+video->text",
