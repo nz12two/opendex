@@ -227,9 +227,9 @@
     "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000055",
-      "completion": "0.0000014",
-      "input_cache_read": "0.000000077"
+      "prompt": "0.00000021",
+      "completion": "0.0000011",
+      "input_cache_read": "0.0000000021"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -245,7 +245,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "reasoning": {
@@ -4464,8 +4464,8 @@
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000035",
-      "completion": "0.000000133",
+      "prompt": "0.00000003",
+      "completion": "0.000000115",
       "input_cache_read": "0.000000001"
     },
     "architecture": {
@@ -4503,9 +4503,9 @@
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000055",
-      "completion": "0.0000014",
-      "input_cache_read": "0.000000077"
+      "prompt": "0.00000021",
+      "completion": "0.0000011",
+      "input_cache_read": "0.0000000021"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -4521,7 +4521,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 65536,
       "is_moderated": false
     },
     "reasoning": {
@@ -6698,9 +6698,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000006375",
-      "completion": "0.00000019125",
-      "input_cache_read": "0.000000031875"
+      "prompt": "0.000000075",
+      "completion": "0.000000225",
+      "input_cache_read": "0.0000000375"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7396,9 +7396,8 @@
     "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000005",
-      "completion": "0.00000008",
-      "input_cache_read": "0.000000025"
+      "prompt": "0.00000002",
+      "completion": "0.00000004"
     },
     "architecture": {
       "modality": "text->text",
@@ -7413,7 +7412,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 117964,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     }
   },
@@ -17152,48 +17151,6 @@
         "medium",
         "low",
         "minimal"
-      ],
-      "default_effort": "high"
-    }
-  },
-  {
-    "id": "thinkingmachines/inkling-small",
-    "name": "Thinking Machines: Inkling Small",
-    "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
-    "context_length": 524288,
-    "pricing": {
-      "prompt": "0.00000045",
-      "completion": "0.0000012",
-      "input_cache_read": "0.0000001"
-    },
-    "architecture": {
-      "modality": "text+image+audio->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 524288,
-      "max_completion_tokens": 262144,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "default_enabled": true,
-      "supported_efforts": [
-        "max",
-        "high",
-        "medium",
-        "low",
-        "minimal",
-        "none"
       ],
       "default_effort": "high"
     }
