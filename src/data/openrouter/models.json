@@ -606,46 +606,6 @@
     }
   },
   {
-    "id": "~moonshotai/kimi-latest:tee",
-    "name": "MoonshotAI: Kimi Latest (TEE)",
-    "description": "This model always redirects to the latest model in the Kimi family.",
-    "context_length": 1048576,
-    "pricing": {
-      "prompt": "0.0000023",
-      "completion": "0.000012",
-      "input_cache_read": "0.00000017411"
-    },
-    "architecture": {
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Router",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 65535,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "default_enabled": true,
-      "supported_efforts": [
-        "max",
-        "high",
-        "low",
-        "none"
-      ],
-      "default_effort": "max"
-    }
-  },
-  {
     "id": "~moonshotai/kimi-pro-latest",
     "name": "MoonshotAI: Kimi Pro Latest",
     "description": "This model always redirects to the latest model in the Kimi Pro family.",
@@ -691,9 +651,9 @@
     "description": "This model always redirects to the latest model in the Kimi Pro family.",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000004",
-      "completion": "0.00002",
-      "input_cache_read": "0.0000004"
+      "prompt": "0.000002",
+      "completion": "0.00001",
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -710,7 +670,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 65535,
       "is_moderated": false
     },
     "reasoning": {
@@ -1500,8 +1460,8 @@
     "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000485",
-      "completion": "0.000001466",
+      "prompt": "0.0000005",
+      "completion": "0.000001286",
       "input_cache_read": "0.000000015"
     },
     "architecture": {
@@ -7956,9 +7916,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000015",
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000075",
       "overrides": [
         {
           "utc_start": 1500,
@@ -8484,6 +8444,33 @@
     }
   },
   {
+    "id": "mistralai/mistral-nemo:tee",
+    "name": "Mistral: Mistral Nemo (TEE)",
+    "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
+    "context_length": 131072,
+    "pricing": {
+      "prompt": "0.00000003",
+      "completion": "0.00000003",
+      "input_cache_read": "0.000000015"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Mistral",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 131072,
+      "max_completion_tokens": 65536,
+      "is_moderated": false
+    }
+  },
+  {
     "id": "mistralai/mistral-small-24b-instruct-2501",
     "name": "Mistral: Mistral Small 3",
     "description": "Mistral Small 3 is a 24B-parameter language model optimized for low-latency performance across common AI tasks. Released under the Apache 2.0 license, it features both pre-trained and instruction-tuned versions designed...",
@@ -8871,46 +8858,6 @@
     }
   },
   {
-    "id": "moonshotai/kimi-k3:tee",
-    "name": "MoonshotAI: Kimi K3 (TEE)",
-    "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
-    "context_length": 1048576,
-    "pricing": {
-      "prompt": "0.0000023",
-      "completion": "0.000012",
-      "input_cache_read": "0.00000017411"
-    },
-    "architecture": {
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "tokenizer": "Other",
-      "instruct_type": null
-    },
-    "top_provider": {
-      "context_length": 1048576,
-      "max_completion_tokens": 65535,
-      "is_moderated": false
-    },
-    "reasoning": {
-      "mandatory": false,
-      "default_enabled": true,
-      "supported_efforts": [
-        "max",
-        "high",
-        "low",
-        "none"
-      ],
-      "default_effort": "max"
-    }
-  },
-  {
     "id": "moonshotai/kimi-k3.1-pro",
     "name": "MoonshotAI: Kimi K3.1 Pro",
     "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
@@ -8996,9 +8943,9 @@
     "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000004",
-      "completion": "0.00002",
-      "input_cache_read": "0.0000004"
+      "prompt": "0.000002",
+      "completion": "0.00001",
+      "input_cache_read": "0.0000002"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -9015,7 +8962,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 65535,
       "is_moderated": false
     },
     "reasoning": {
@@ -14483,6 +14430,33 @@
     }
   },
   {
+    "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+    "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.00000032",
+      "input_cache_read": "0.00000005"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Qwen3",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
+      "is_moderated": false
+    }
+  },
+  {
     "id": "qwen/qwen3-32b",
     "name": "Qwen: Qwen3 32B",
     "description": "Qwen3-32B is a dense 32.8B parameter causal language model from the Qwen3 series, optimized for both complex reasoning and efficient dialogue. It supports seamless switching between a \"thinking\" mode for...",
@@ -14636,6 +14610,33 @@
     }
   },
   {
+    "id": "qwen/qwen3-coder-next:tee",
+    "name": "Qwen: Qwen3 Coder Next (TEE)",
+    "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.00000011",
+      "completion": "0.0000008",
+      "input_cache_read": "0.0000000495"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Qwen",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
+      "is_moderated": false
+    }
+  },
+  {
     "id": "qwen/qwen3-next-80b-a3b-instruct",
     "name": "Qwen: Qwen3 Next 80B A3B Instruct",
     "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
@@ -14697,6 +14698,34 @@
     "pricing": {
       "prompt": "0.00000015",
       "completion": "0.0000006"
+    },
+    "architecture": {
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Qwen3",
+      "instruct_type": null
+    },
+    "top_provider": {
+      "context_length": 262144,
+      "max_completion_tokens": 16384,
+      "is_moderated": false
+    }
+  },
+  {
+    "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+    "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.00000017",
+      "completion": "0.00000065",
+      "input_cache_read": "0.000000085"
     },
     "architecture": {
       "modality": "text+image->text",
