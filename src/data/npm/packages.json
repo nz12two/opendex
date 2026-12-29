@@ -5,32 +5,10 @@
     "description": "Core runtime services for OpenCode.",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 1138092,
+    "downloads": 1158327,
     "date": "2026-12-29T07:51:16.222Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/core"
-  },
-  {
-    "name": "@opencode-ai/sdk",
-    "version": "1.19.6",
-    "description": "The official TypeScript library for the Opencode API",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 99697190,
-    "date": "2026-11-17T07:22:10.408Z",
-    "repository": "https://github.com/sst/opencode-sdk-js.git",
-    "npm": "https://www.npmjs.com/package/@opencode-ai/sdk"
-  },
-  {
-    "name": "@opencode/plugin",
-    "version": "2.7.0",
-    "description": "Authoring interfaces and runtime loader support for OpenCode V2 plugins:",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 3427680,
-    "date": "2026-12-29T07:48:33.007Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/plugin"
   },
   {
     "name": "opencode-poe-auth",
@@ -55,6 +33,28 @@
     "date": "2026-12-14T19:03:57.917Z",
     "repository": "git+https://github.com/poe-platform/poe-code.git",
     "npm": "https://www.npmjs.com/package/opencode-poe-auth"
+  },
+  {
+    "name": "@opencode-ai/sdk",
+    "version": "1.19.6",
+    "description": "The official TypeScript library for the Opencode API",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 99697190,
+    "date": "2026-11-17T07:22:10.408Z",
+    "repository": "https://github.com/sst/opencode-sdk-js.git",
+    "npm": "https://www.npmjs.com/package/@opencode-ai/sdk"
+  },
+  {
+    "name": "@opencode/plugin",
+    "version": "2.7.0",
+    "description": "Authoring interfaces and runtime loader support for OpenCode V2 plugins:",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 3427680,
+    "date": "2026-12-29T07:48:33.007Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/plugin"
   },
   {
     "name": "opencode-gitlab-auth",
@@ -102,12 +102,29 @@
     "npm": "https://www.npmjs.com/package/@ai-sdk/harness-opencode"
   },
   {
+    "name": "@textjs/opencode",
+    "version": "1.6.1",
+    "description": "A loopback bridge that connects textjs.org/opencode to the OpenCode server on your machine.",
+    "keywords": [
+      "opencode",
+      "textjs",
+      "cors",
+      "proxy",
+      "bridge"
+    ],
+    "publisher": "adamelmore",
+    "downloads": 138704,
+    "date": "2026-11-06T13:58:23.252Z",
+    "repository": "git+https://github.com/anomalyco/textjs.git",
+    "npm": "https://www.npmjs.com/package/@textjs/opencode"
+  },
+  {
     "name": "@opencode/cli",
     "version": "2.7.0",
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 4474058,
+    "downloads": 4503119,
     "date": "2026-12-29T08:43:09.858Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/cli"
@@ -118,7 +135,7 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 6194475,
+    "downloads": 6295452,
     "date": "2026-12-29T07:49:34.594Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/schema"
@@ -129,7 +146,7 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 5977862,
+    "downloads": 6077891,
     "date": "2026-12-29T07:49:03.458Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/protocol"
@@ -157,21 +174,24 @@
     "npm": "https://www.npmjs.com/package/@opencode-ai/schema"
   },
   {
-    "name": "@textjs/opencode",
-    "version": "1.6.1",
-    "description": "A loopback bridge that connects textjs.org/opencode to the OpenCode server on your machine.",
+    "name": "ai-sdk-provider-opencode-sdk",
+    "version": "5.0.1",
+    "description": "AI SDK v7 provider for OpenCode 2.x via @opencode/client: sessions, streaming, tool approvals, and interactive forms",
     "keywords": [
+      "ai-sdk",
+      "ai-sdk-provider",
+      "vercel-ai-sdk",
       "opencode",
-      "textjs",
-      "cors",
-      "proxy",
-      "bridge"
+      "opencode-v2",
+      "opencode-sdk",
+      "language-model",
+      "llm"
     ],
-    "publisher": "adamelmore",
-    "downloads": 138704,
-    "date": "2026-11-06T13:58:23.252Z",
-    "repository": "git+https://github.com/anomalyco/textjs.git",
-    "npm": "https://www.npmjs.com/package/@textjs/opencode"
+    "publisher": "benvargas",
+    "downloads": 331760,
+    "date": "2026-10-06T22:13:23.076Z",
+    "repository": "git+https://github.com/ben-vargas/ai-sdk-provider-opencode-sdk.git",
+    "npm": "https://www.npmjs.com/package/ai-sdk-provider-opencode-sdk"
   },
   {
     "name": "@opencode/util",
@@ -196,26 +216,6 @@
     "npm": "https://www.npmjs.com/package/@opencode-ai/protocol"
   },
   {
-    "name": "ai-sdk-provider-opencode-sdk",
-    "version": "5.0.1",
-    "description": "AI SDK v7 provider for OpenCode 2.x via @opencode/client: sessions, streaming, tool approvals, and interactive forms",
-    "keywords": [
-      "ai-sdk",
-      "ai-sdk-provider",
-      "vercel-ai-sdk",
-      "opencode",
-      "opencode-v2",
-      "opencode-sdk",
-      "language-model",
-      "llm"
-    ],
-    "publisher": "benvargas",
-    "downloads": 331760,
-    "date": "2026-10-06T22:13:23.076Z",
-    "repository": "git+https://github.com/ben-vargas/ai-sdk-provider-opencode-sdk.git",
-    "npm": "https://www.npmjs.com/package/ai-sdk-provider-opencode-sdk"
-  },
-  {
     "name": "@opencode/pty",
     "version": "0.6.1",
     "description": "Persistent PTY service for OpenCode",
@@ -232,7 +232,7 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 5739981,
+    "downloads": 5819855,
     "date": "2026-12-29T07:51:03.500Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/cli-linux-x64"
@@ -256,8 +256,24 @@
     "npm": "https://www.npmjs.com/package/@devtheops/opencode-plugin-otel"
   },
   {
+    "name": "@magpie-community/opencode-workbuddy-auth",
+    "version": "0.2.94",
+    "description": "OpenCode provider plugins for WorkBuddy's plans: WorkBuddy (CodeBuddy, copilot.tencent.com) and WorkBuddy AI (www.workbuddy.ai)",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "workbuddy",
+      "codebuddy"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 1931454,
+    "date": "2026-12-29T19:15:33.059Z",
+    "repository": "git+https://github.com/magpie-community/plugins.git",
+    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-workbuddy-auth"
+  },
+  {
     "name": "@soleur/opencode",
-    "version": "3.482.2",
+    "version": "3.485.0",
     "description": "Soleur AI Engineering Department plugin for OpenCode",
     "keywords": [
       "opencode",
@@ -269,36 +285,9 @@
     ],
     "publisher": "GitHub Actions",
     "downloads": 73806,
-    "date": "2026-12-29T14:33:14.366Z",
+    "date": "2026-12-29T22:11:48.302Z",
     "repository": "git+https://github.com/jikig-ai/soleur.git",
     "npm": "https://www.npmjs.com/package/@soleur/opencode"
-  },
-  {
-    "name": "@magpie-community/opencode-workbuddy-auth",
-    "version": "0.2.92",
-    "description": "OpenCode provider plugins for WorkBuddy's plans: WorkBuddy (CodeBuddy, copilot.tencent.com) and WorkBuddy AI (www.workbuddy.ai)",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "workbuddy",
-      "codebuddy"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 2005161,
-    "date": "2026-12-27T23:03:56.040Z",
-    "repository": "git+https://github.com/magpie-community/plugins.git",
-    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-workbuddy-auth"
-  },
-  {
-    "name": "@opencode/cli-linux-x64-baseline",
-    "version": "2.7.0",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 3900656,
-    "date": "2026-12-29T07:51:59.054Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-linux-x64-baseline"
   },
   {
     "name": "@opencode/simulation",
@@ -306,14 +295,25 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 1001052,
+    "downloads": 1018631,
     "date": "2026-12-29T07:47:53.412Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/simulation"
   },
   {
+    "name": "@opencode/cli-linux-x64-baseline",
+    "version": "2.7.0",
+    "description": "OpenCode package bootstrap — not a functional release",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 3922360,
+    "date": "2026-12-29T07:51:59.054Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/cli-linux-x64-baseline"
+  },
+  {
     "name": "@plannotator/opencode",
-    "version": "0.29.61",
+    "version": "0.29.62",
     "description": "Plannotator plugin for OpenCode - interactive plan review with visual annotation",
     "keywords": [
       "opencode",
@@ -324,8 +324,8 @@
       "coding-agent"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 105025,
-    "date": "2026-12-29T09:03:44.251Z",
+    "downloads": 106883,
+    "date": "2026-12-29T15:30:10.062Z",
     "repository": "git+https://github.com/backnotprop/plannotator.git",
     "npm": "https://www.npmjs.com/package/@plannotator/opencode"
   },
@@ -335,7 +335,7 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 1004144,
+    "downloads": 1025511,
     "date": "2026-12-29T07:48:04.419Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/server"
@@ -346,10 +346,21 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 3168610,
+    "downloads": 3180263,
     "date": "2026-12-29T07:50:02.075Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/cli-linux-x64-musl"
+  },
+  {
+    "name": "@opencode/cli-windows-x64",
+    "version": "2.7.0",
+    "description": "OpenCode package bootstrap — not a functional release",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 1660953,
+    "date": "2026-12-29T08:11:05.122Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/cli-windows-x64"
   },
   {
     "name": "@opencode/cli-linux-x64-baseline-musl",
@@ -357,7 +368,7 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 3159939,
+    "downloads": 3171803,
     "date": "2026-12-29T08:41:33.152Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/cli-linux-x64-baseline-musl"
@@ -377,28 +388,6 @@
     "date": "2026-12-18T00:41:24.949Z",
     "repository": "git+https://github.com/mastra-ai/mastra.git",
     "npm": "https://www.npmjs.com/package/@mastra/opencode"
-  },
-  {
-    "name": "@opencode/cli-windows-x64",
-    "version": "2.7.0",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 1655894,
-    "date": "2026-12-29T08:11:05.122Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-windows-x64"
-  },
-  {
-    "name": "@opencode/theme",
-    "version": "2.7.0",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 254822,
-    "date": "2026-12-29T07:47:48.539Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/theme"
   },
   {
     "name": "oh-my-opencode-slim",
@@ -461,28 +450,6 @@
     "npm": "https://www.npmjs.com/package/@joe-broadhead/opencode-mem"
   },
   {
-    "name": "@opencode/cli-darwin-arm64",
-    "version": "2.7.0",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 1055755,
-    "date": "2026-12-29T07:51:41.041Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-darwin-arm64"
-  },
-  {
-    "name": "@opencode/cli-windows-x64-baseline",
-    "version": "2.7.0",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 1091907,
-    "date": "2026-12-29T07:57:02.386Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-windows-x64-baseline"
-  },
-  {
     "name": "@ycodium-ai/agent-opencode",
     "version": "0.2.8412",
     "description": "OpenCode executor: OpenCode CLI (2.x) over its HTTP API.",
@@ -497,21 +464,48 @@
     "npm": "https://www.npmjs.com/package/@ycodium-ai/agent-opencode"
   },
   {
-    "name": "@langfuse/opencode-observability-plugin",
-    "version": "0.7.0",
-    "description": "OpenCode plugin that sends session telemetry to Langfuse.",
-    "keywords": [
-      "langfuse",
-      "opencode",
-      "plugin",
-      "observability",
-      "opentelemetry"
-    ],
+    "name": "opencode-drive",
+    "version": "3.1.0",
+    "description": "Drive real and simulated OpenCode instances",
+    "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 34558,
-    "date": "2026-10-29T11:41:15.508Z",
-    "repository": "git+https://github.com/langfuse/opencode-observability-plugin.git",
-    "npm": "https://www.npmjs.com/package/@langfuse/opencode-observability-plugin"
+    "downloads": 27523,
+    "date": "2026-12-18T19:15:40.057Z",
+    "repository": "git+https://github.com/anomalyco/opencode-drive.git",
+    "npm": "https://www.npmjs.com/package/opencode-drive"
+  },
+  {
+    "name": "@opencode/cli-darwin-arm64",
+    "version": "2.7.0",
+    "description": "OpenCode package bootstrap — not a functional release",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 1062569,
+    "date": "2026-12-29T07:51:41.041Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/cli-darwin-arm64"
+  },
+  {
+    "name": "@opencode/cli-windows-x64-baseline",
+    "version": "2.7.0",
+    "description": "OpenCode package bootstrap — not a functional release",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 1098446,
+    "date": "2026-12-29T07:57:02.386Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/cli-windows-x64-baseline"
+  },
+  {
+    "name": "@opencode/theme",
+    "version": "2.7.0",
+    "description": "OpenCode package bootstrap — not a functional release",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 254822,
+    "date": "2026-12-29T07:47:48.539Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/theme"
   },
   {
     "name": "@coda-console/opencode",
@@ -536,6 +530,17 @@
     "npm": "https://www.npmjs.com/package/@openclaw/opencode-provider"
   },
   {
+    "name": "@opencode-ai/pty",
+    "version": "0.3.1",
+    "description": "Persistent PTY service for OpenCode",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 196023,
+    "date": "2026-10-16T21:03:32.010Z",
+    "repository": "git+https://github.com/anomalyco/opencode-pty.git",
+    "npm": "https://www.npmjs.com/package/@opencode-ai/pty"
+  },
+  {
     "name": "@magpie-community/opencode-kiro-auth",
     "version": "0.1.62",
     "description": "Kiro subscriptions (Free, Pro, Pro+, Power) in OpenCode and magpie",
@@ -550,6 +555,51 @@
     "date": "2026-12-26T07:15:32.287Z",
     "repository": "git+https://github.com/magpie-community/plugins.git",
     "npm": "https://www.npmjs.com/package/@magpie-community/opencode-kiro-auth"
+  },
+  {
+    "name": "@opencode/pty-linux-x64-gnu",
+    "version": "0.6.1",
+    "description": "OpenCode persistent PTY service for linux-x64-gnu",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 963320,
+    "date": "2026-12-11T22:50:02.944Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/pty-linux-x64-gnu"
+  },
+  {
+    "name": "@joe-broadhead/opencode-messaging",
+    "version": "0.9.7",
+    "description": "OpenCode plugin for Messaging agent-to-agent messaging and tasks",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "a2a",
+      "agent-to-agent",
+      "messaging"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 97688,
+    "date": "2026-11-18T16:53:18.650Z",
+    "repository": "git+https://github.com/joe-broadhead/opencode-messaging.git",
+    "npm": "https://www.npmjs.com/package/@joe-broadhead/opencode-messaging"
+  },
+  {
+    "name": "@brendonovich/vite-plugin-opencode",
+    "version": "0.1.5",
+    "description": "Select UI elements in a Vite app and send contextual feedback to OpenCode.",
+    "keywords": [
+      "vite",
+      "opencode",
+      "ai",
+      "ui",
+      "feedback"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 153889,
+    "date": "2026-10-17T00:36:51.599Z",
+    "repository": "git+https://github.com/Brendonovich/vite-plugin-opencode.git",
+    "npm": "https://www.npmjs.com/package/@brendonovich/vite-plugin-opencode"
   },
   {
     "name": "opencode-mcp",
@@ -576,43 +626,24 @@
     "npm": "https://www.npmjs.com/package/opencode-mcp"
   },
   {
-    "name": "@joe-broadhead/opencode-messaging",
-    "version": "0.9.7",
-    "description": "OpenCode plugin for Messaging agent-to-agent messaging and tasks",
+    "name": "opencode-google-antigravity-auth",
+    "version": "0.2.15",
+    "description": "Opencode plugin providing Antigravity OAuth for Gemini models",
     "keywords": [
       "opencode",
-      "opencode-plugin",
-      "a2a",
-      "agent-to-agent",
-      "messaging"
+      "google",
+      "gemini",
+      "oauth",
+      "authentication",
+      "antigravity",
+      "ai",
+      "plugin"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 97688,
-    "date": "2026-11-18T16:53:18.650Z",
-    "repository": "git+https://github.com/joe-broadhead/opencode-messaging.git",
-    "npm": "https://www.npmjs.com/package/@joe-broadhead/opencode-messaging"
-  },
-  {
-    "name": "opencode-drive",
-    "version": "3.1.0",
-    "description": "Drive real and simulated OpenCode instances",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 27523,
-    "date": "2026-12-18T19:15:40.057Z",
-    "repository": "git+https://github.com/anomalyco/opencode-drive.git",
-    "npm": "https://www.npmjs.com/package/opencode-drive"
-  },
-  {
-    "name": "@opencode-ai/pty",
-    "version": "0.3.1",
-    "description": "Persistent PTY service for OpenCode",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 196023,
-    "date": "2026-10-16T21:03:32.010Z",
-    "repository": "git+https://github.com/anomalyco/opencode-pty.git",
-    "npm": "https://www.npmjs.com/package/@opencode-ai/pty"
+    "downloads": 50314,
+    "date": "2026-01-30T13:59:54.721Z",
+    "repository": "git+https://github.com/shekohex/opencode-google-antigravity-auth.git",
+    "npm": "https://www.npmjs.com/package/opencode-google-antigravity-auth"
   },
   {
     "name": "opencode-node",
@@ -631,27 +662,10 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 676010,
+    "downloads": 692271,
     "date": "2026-12-29T07:52:23.205Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/cli-linux-arm64"
-  },
-  {
-    "name": "@brendonovich/vite-plugin-opencode",
-    "version": "0.1.5",
-    "description": "Select UI elements in a Vite app and send contextual feedback to OpenCode.",
-    "keywords": [
-      "vite",
-      "opencode",
-      "ai",
-      "ui",
-      "feedback"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 153889,
-    "date": "2026-10-17T00:36:51.599Z",
-    "repository": "git+https://github.com/Brendonovich/vite-plugin-opencode.git",
-    "npm": "https://www.npmjs.com/package/@brendonovich/vite-plugin-opencode"
   },
   {
     "name": "opencode-subagent-mcp",
@@ -680,46 +694,38 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "thdxr",
-    "downloads": 44572,
+    "downloads": 43719,
     "date": "2026-09-02T21:21:07.571Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/cli-node"
   },
   {
-    "name": "opencode-google-antigravity-auth",
-    "version": "0.2.15",
-    "description": "Opencode plugin providing Antigravity OAuth for Gemini models",
-    "keywords": [
-      "opencode",
-      "google",
-      "gemini",
-      "oauth",
-      "authentication",
-      "antigravity",
-      "ai",
-      "plugin"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 50314,
-    "date": "2026-01-30T13:59:54.721Z",
-    "repository": "git+https://github.com/shekohex/opencode-google-antigravity-auth.git",
-    "npm": "https://www.npmjs.com/package/opencode-google-antigravity-auth"
+    "name": "@opencode-ai/simulation",
+    "version": "0.0.0-reserved",
+    "description": "Reserved for OpenCode",
+    "keywords": [],
+    "publisher": "thdxr",
+    "downloads": 11860,
+    "date": "2026-08-21T21:25:59.456Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode-ai/simulation"
   },
   {
-    "name": "@joe-broadhead/opencode-artifacts",
-    "version": "0.8.0",
-    "description": "OpenCode plugin for toqan artifacts: Studio's tools, skill and default permissions in one install",
+    "name": "@langfuse/opencode-observability-plugin",
+    "version": "0.7.0",
+    "description": "OpenCode plugin that sends session telemetry to Langfuse.",
     "keywords": [
+      "langfuse",
       "opencode",
-      "opencode-plugin",
-      "toqan",
-      "artifacts"
+      "plugin",
+      "observability",
+      "opentelemetry"
     ],
-    "publisher": "deevans",
-    "downloads": 88810,
-    "date": "2026-11-23T11:24:19.383Z",
-    "repository": "git+https://github.com/we-the-rebel-alliance/artifacts.git",
-    "npm": "https://www.npmjs.com/package/@joe-broadhead/opencode-artifacts"
+    "publisher": "GitHub Actions",
+    "downloads": 34558,
+    "date": "2026-10-29T11:41:15.508Z",
+    "repository": "git+https://github.com/langfuse/opencode-observability-plugin.git",
+    "npm": "https://www.npmjs.com/package/@langfuse/opencode-observability-plugin"
   },
   {
     "name": "@opencode-ai/ai",
@@ -731,6 +737,25 @@
     "date": "2026-07-15T19:35:25.330Z",
     "repository": "https://www.npmjs.com/package/@opencode-ai/ai",
     "npm": "https://www.npmjs.com/package/@opencode-ai/ai"
+  },
+  {
+    "name": "@codemem/opencode-plugin",
+    "version": "0.54.0",
+    "description": "Codemem plugin for OpenCode",
+    "keywords": [
+      "codemem",
+      "memory",
+      "ai",
+      "coding",
+      "agent",
+      "opencode",
+      "plugin"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 9254,
+    "date": "2026-12-28T16:26:25.383Z",
+    "repository": "git+https://github.com/kunickiaj/codemem.git",
+    "npm": "https://www.npmjs.com/package/@codemem/opencode-plugin"
   },
   {
     "name": "opencode-browser-plugin",
@@ -750,32 +775,24 @@
     "npm": "https://www.npmjs.com/package/opencode-browser-plugin"
   },
   {
-    "name": "@magpie-community/opencode-zen-free-auth",
-    "version": "0.1.39",
-    "description": "OpenCode Zen free models through the public credential, with native streaming protocols",
+    "name": "opencode-mem",
+    "version": "3.3.0",
+    "description": "OpenCode plugin that gives coding agents persistent memory using local Turso vector search",
     "keywords": [
       "opencode",
-      "opencode-plugin",
-      "zen",
-      "free",
-      "magpie"
+      "plugin",
+      "memory",
+      "vector-database",
+      "ai",
+      "coding-agent",
+      "local",
+      "standalone"
     ],
-    "publisher": "GitHub Actions",
-    "downloads": 168968,
-    "date": "2026-12-27T14:10:10.755Z",
-    "repository": "git+https://github.com/magpie-community/plugins.git",
-    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-zen-free-auth"
-  },
-  {
-    "name": "@opencode-ai/cli-node-linux-arm64",
-    "version": "0.0.0",
-    "description": "Reserved for OpenCode.",
-    "keywords": [],
-    "publisher": "thdxr",
-    "downloads": 10200,
-    "date": "2026-07-17T16:12:07.213Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode-ai/cli-node-linux-arm64"
+    "publisher": "zhafron",
+    "downloads": 49884,
+    "date": "2026-12-27T12:16:11.506Z",
+    "repository": "git+https://github.com/tickernelz/opencode-mem.git",
+    "npm": "https://www.npmjs.com/package/opencode-mem"
   },
   {
     "name": "@opencode/sdk",
@@ -783,32 +800,21 @@
     "description": "In-process OpenCode host for Promise and Effect applications. The SDK executes Server's assembled HTTP router in memory, opening no listener and adding no network hop.",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 825578,
+    "downloads": 834841,
     "date": "2026-12-29T07:47:48.771Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/sdk"
   },
   {
-    "name": "@opencode-ai/simulation",
-    "version": "0.0.0-reserved",
-    "description": "Reserved for OpenCode",
+    "name": "opencode-gemini-auth",
+    "version": "2.0.1",
+    "description": "![License](https://img.shields.io/npm/l/opencode-gemini-auth) ![Version](https://img.shields.io/npm/v/opencode-gemini-auth)",
     "keywords": [],
-    "publisher": "thdxr",
-    "downloads": 11860,
-    "date": "2026-08-21T21:25:59.456Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode-ai/simulation"
-  },
-  {
-    "name": "@opencode/pty-linux-x64-gnu",
-    "version": "0.6.1",
-    "description": "OpenCode persistent PTY service for linux-x64-gnu",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 963320,
-    "date": "2026-12-11T22:50:02.944Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/pty-linux-x64-gnu"
+    "publisher": "jenslys",
+    "downloads": 19471,
+    "date": "2026-09-23T08:46:12.806Z",
+    "repository": "git+https://github.com/jenslys/opencode-gemini-auth.git",
+    "npm": "https://www.npmjs.com/package/opencode-gemini-auth"
   },
   {
     "name": "@cortexkit/opencode-magic-context",
@@ -831,35 +837,21 @@
     "npm": "https://www.npmjs.com/package/@cortexkit/opencode-magic-context"
   },
   {
-    "name": "@opencode/cli-linux-arm64-musl",
-    "version": "2.7.0",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 264340,
-    "date": "2026-12-29T07:55:26.379Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-linux-arm64-musl"
-  },
-  {
-    "name": "opencode-mem",
-    "version": "3.3.0",
-    "description": "OpenCode plugin that gives coding agents persistent memory using local Turso vector search",
+    "name": "@magpie-community/opencode-zen-free-auth",
+    "version": "0.1.40",
+    "description": "OpenCode Zen free models through the public credential, with native streaming protocols",
     "keywords": [
       "opencode",
-      "plugin",
-      "memory",
-      "vector-database",
-      "ai",
-      "coding-agent",
-      "local",
-      "standalone"
+      "opencode-plugin",
+      "zen",
+      "free",
+      "magpie"
     ],
-    "publisher": "zhafron",
-    "downloads": 49884,
-    "date": "2026-12-27T12:16:11.506Z",
-    "repository": "git+https://github.com/tickernelz/opencode-mem.git",
-    "npm": "https://www.npmjs.com/package/opencode-mem"
+    "publisher": "GitHub Actions",
+    "downloads": 142926,
+    "date": "2026-12-29T15:27:27.668Z",
+    "repository": "git+https://github.com/magpie-community/plugins.git",
+    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-zen-free-auth"
   },
   {
     "name": "@boyingliu01/opencode-plugin",
@@ -903,7 +895,7 @@
   },
   {
     "name": "@egbe-ai/opencode",
-    "version": "0.1.301",
+    "version": "0.1.303",
     "description": "Egbe's plugin for OpenCode: the Egbe connector, Egbe's skills and session logging.",
     "keywords": [
       "opencode",
@@ -913,20 +905,9 @@
     ],
     "publisher": "GitHub Actions",
     "downloads": 52911,
-    "date": "2026-12-29T14:20:02.747Z",
+    "date": "2026-12-29T21:07:50.492Z",
     "repository": "git+https://github.com/egbe-ai/egbe-plugins.git",
     "npm": "https://www.npmjs.com/package/@egbe-ai/opencode"
-  },
-  {
-    "name": "@opencode/cli-node-windows-x64",
-    "version": "0.0.0-reserved",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "thdxr",
-    "downloads": 40638,
-    "date": "2026-09-02T21:21:26.395Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-node-windows-x64"
   },
   {
     "name": "@opencode/cli-node-linux-x64",
@@ -934,61 +915,21 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "thdxr",
-    "downloads": 46476,
+    "downloads": 48108,
     "date": "2026-09-02T21:21:15.999Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/cli-node-linux-x64"
   },
   {
-    "name": "opencode-copilot-auth",
-    "version": "0.0.12",
-    "description": "Package on npm: https://www.npmjs.com/package/opencode-copilot-auth",
+    "name": "@opencode/cli-node-windows-x64",
+    "version": "0.0.0-reserved",
+    "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 20815,
-    "date": "2026-01-11T18:57:18.647Z",
-    "repository": "https://www.npmjs.com/package/opencode-copilot-auth",
-    "npm": "https://www.npmjs.com/package/opencode-copilot-auth"
-  },
-  {
-    "name": "@viadee/opencode-installation",
-    "version": "1.17.20",
-    "description": "Installer scripts that set up viadee OpenCode, the viadee sbx kit for OpenCode",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 7694,
-    "date": "2026-12-28T10:28:03.092Z",
-    "repository": "git+https://github.com/viadee-internal/viadee-opencode-kit.git",
-    "npm": "https://www.npmjs.com/package/@viadee/opencode-installation"
-  },
-  {
-    "name": "@goodandready/dsh-opencode-provider",
-    "version": "0.5.57",
-    "description": "OpenCode / OpenCode Go LLM provider plugin for DeepSeek Harness (dsh).",
-    "keywords": [
-      "dsh",
-      "dsh-plugin",
-      "deepseek-harness",
-      "opencode",
-      "opencode-go",
-      "llm-provider"
-    ],
-    "publisher": "goodandready",
-    "downloads": 5054,
-    "date": "2026-12-27T16:50:44.744Z",
-    "repository": "git+https://github.com/GooDAnDReaDY/dsh-opencode-provider.git",
-    "npm": "https://www.npmjs.com/package/@goodandready/dsh-opencode-provider"
-  },
-  {
-    "name": "@opencode/pty-darwin-arm64",
-    "version": "0.6.1",
-    "description": "OpenCode persistent PTY service for darwin-arm64",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 135963,
-    "date": "2026-12-11T22:50:04.974Z",
+    "publisher": "thdxr",
+    "downloads": 42198,
+    "date": "2026-09-02T21:21:26.395Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/pty-darwin-arm64"
+    "npm": "https://www.npmjs.com/package/@opencode/cli-node-windows-x64"
   },
   {
     "name": "@claudexor/harness-opencode",
@@ -1002,23 +943,50 @@
     "npm": "https://www.npmjs.com/package/@claudexor/harness-opencode"
   },
   {
-    "name": "@codemem/opencode-plugin",
-    "version": "0.54.0",
-    "description": "Codemem plugin for OpenCode",
+    "name": "@joe-broadhead/opencode-artifacts",
+    "version": "0.8.0",
+    "description": "OpenCode plugin for toqan artifacts: Studio's tools, skill and default permissions in one install",
     "keywords": [
-      "codemem",
-      "memory",
-      "ai",
-      "coding",
-      "agent",
       "opencode",
-      "plugin"
+      "opencode-plugin",
+      "toqan",
+      "artifacts"
+    ],
+    "publisher": "deevans",
+    "downloads": 88810,
+    "date": "2026-11-23T11:24:19.383Z",
+    "repository": "git+https://github.com/we-the-rebel-alliance/artifacts.git",
+    "npm": "https://www.npmjs.com/package/@joe-broadhead/opencode-artifacts"
+  },
+  {
+    "name": "@agentproto/adapter-opencode",
+    "version": "1.15.1",
+    "description": "@agentproto/adapter-opencode — AIP-45 AGENT-CLI adapter for anomalyco/opencode. Spawns `opencode acp` (via npx -y @opencode/cli) and drives OpenCode as an agentproto agent CLI over stdio JSON-RPC.",
+    "keywords": [
+      "agentproto",
+      "aip-45",
+      "opencode",
+      "sst",
+      "acp",
+      "agent-cli",
+      "adapter"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 8805,
-    "date": "2026-12-28T16:26:25.383Z",
-    "repository": "git+https://github.com/kunickiaj/codemem.git",
-    "npm": "https://www.npmjs.com/package/@codemem/opencode-plugin"
+    "downloads": 24894,
+    "date": "2026-12-29T17:04:11.741Z",
+    "repository": "git+https://github.com/agentproto/ts.git",
+    "npm": "https://www.npmjs.com/package/@agentproto/adapter-opencode"
+  },
+  {
+    "name": "@opencode/cli-node-windows-arm64",
+    "version": "0.0.0-reserved",
+    "description": "OpenCode package bootstrap — not a functional release",
+    "keywords": [],
+    "publisher": "thdxr",
+    "downloads": 47197,
+    "date": "2026-09-02T21:21:22.201Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/cli-node-windows-arm64"
   },
   {
     "name": "@tarquinen/opencode-dcp",
@@ -1040,6 +1008,23 @@
     "npm": "https://www.npmjs.com/package/@tarquinen/opencode-dcp"
   },
   {
+    "name": "@magpie-community/opencode-devin-auth",
+    "version": "0.1.60",
+    "description": "Devin subscriptions (the devin CLI's account) in OpenCode and magpie",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "magpie",
+      "devin",
+      "windsurf"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 73010,
+    "date": "2026-12-27T22:59:56.964Z",
+    "repository": "git+https://github.com/magpie-community/plugins.git",
+    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-devin-auth"
+  },
+  {
     "name": "@magpie-community/opencode-cursor-auth",
     "version": "0.2.89",
     "description": "Cursor subscriptions (Pro, Pro+, Ultra, Teams) in OpenCode and magpie, through the API cursor-agent talks to",
@@ -1056,26 +1041,95 @@
     "npm": "https://www.npmjs.com/package/@magpie-community/opencode-cursor-auth"
   },
   {
-    "name": "opencode-gemini-auth",
-    "version": "2.0.1",
-    "description": "![License](https://img.shields.io/npm/l/opencode-gemini-auth) ![Version](https://img.shields.io/npm/v/opencode-gemini-auth)",
-    "keywords": [],
-    "publisher": "jenslys",
-    "downloads": 19471,
-    "date": "2026-09-23T08:46:12.806Z",
-    "repository": "git+https://github.com/jenslys/opencode-gemini-auth.git",
-    "npm": "https://www.npmjs.com/package/opencode-gemini-auth"
-  },
-  {
-    "name": "@opencode/cli-node-windows-arm64",
+    "name": "@opencode/cli-node-darwin-arm64",
     "version": "0.0.0-reserved",
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "thdxr",
-    "downloads": 42295,
-    "date": "2026-09-02T21:21:22.201Z",
+    "downloads": 36299,
+    "date": "2026-09-02T21:21:09.902Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-node-windows-arm64"
+    "npm": "https://www.npmjs.com/package/@opencode/cli-node-darwin-arm64"
+  },
+  {
+    "name": "@anthonyhaussman/opencode-agy-auth",
+    "version": "1.6.5",
+    "description": "[![npm version](https://img.shields.io/npm/v/@anthonyhaussman/opencode-agy-auth)](https://www.npmjs.com/package/@anthonyhaussman/opencode-agy-auth) [![npm downloads](https://img.shields.io/npm/dw/@anthonyhaussman/opencode-agy-auth)](https://www.npmjs.com/",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "gemini",
+      "antigravity",
+      "agy",
+      "google-gemini",
+      "ai-coding",
+      "gemini-flash"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 18317,
+    "date": "2026-12-29T06:21:42.840Z",
+    "repository": "git+https://github.com/anthonyhaussman/opencode-agy-auth.git",
+    "npm": "https://www.npmjs.com/package/@anthonyhaussman/opencode-agy-auth"
+  },
+  {
+    "name": "akm-opencode-v2",
+    "version": "0.10.261217",
+    "description": "OpenCode 2 plugin for AKM: the five AKM tools, automatic recall, and automatic session extraction. For OpenCode 1, use akm-opencode.",
+    "keywords": [
+      "opencode",
+      "opencode-2",
+      "opencode-plugin",
+      "akm",
+      "ai-agent",
+      "developer-tools",
+      "plugin"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 6516,
+    "date": "2026-12-20T19:40:58.498Z",
+    "repository": "git+https://github.com/itlackey/akm-plugins.git",
+    "npm": "https://www.npmjs.com/package/akm-opencode-v2"
+  },
+  {
+    "name": "dsh-opencode-go",
+    "version": "0.7.15",
+    "description": "OpenCode Go model provider and settings UI for DeepSeek Harness",
+    "keywords": [
+      "deepseek-harness",
+      "dsh-plugin",
+      "dsh",
+      "opencode",
+      "opencode-go",
+      "llm",
+      "cordis"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 27298,
+    "date": "2026-12-28T13:18:25.347Z",
+    "repository": "git+https://github.com/Duskriver/dsh-opencode-go.git",
+    "npm": "https://www.npmjs.com/package/dsh-opencode-go"
+  },
+  {
+    "name": "@opencode/cli-linux-arm64-musl",
+    "version": "2.7.0",
+    "description": "OpenCode package bootstrap — not a functional release",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 270362,
+    "date": "2026-12-29T07:55:26.379Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/cli-linux-arm64-musl"
+  },
+  {
+    "name": "@opencode-ai/cli-node-linux-arm64",
+    "version": "0.0.0",
+    "description": "Reserved for OpenCode.",
+    "keywords": [],
+    "publisher": "thdxr",
+    "downloads": 10200,
+    "date": "2026-07-17T16:12:07.213Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode-ai/cli-node-linux-arm64"
   },
   {
     "name": "@tryvira/opencode",
@@ -1100,27 +1154,10 @@
     "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 119531,
+    "downloads": 119280,
     "date": "2026-12-29T07:57:20.756Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/ui"
-  },
-  {
-    "name": "@magpie-community/opencode-devin-auth",
-    "version": "0.1.60",
-    "description": "Devin subscriptions (the devin CLI's account) in OpenCode and magpie",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "magpie",
-      "devin",
-      "windsurf"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 73010,
-    "date": "2026-12-27T22:59:56.964Z",
-    "repository": "git+https://github.com/magpie-community/plugins.git",
-    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-devin-auth"
   },
   {
     "name": "@opencode/pty-linux-x64-musl",
@@ -1134,15 +1171,15 @@
     "npm": "https://www.npmjs.com/package/@opencode/pty-linux-x64-musl"
   },
   {
-    "name": "@opencode-ai/cli-node-linux-x64",
-    "version": "0.0.0",
-    "description": "Reserved for OpenCode.",
+    "name": "@opencode/cli-node-linux-arm64",
+    "version": "0.0.0-reserved",
+    "description": "OpenCode package bootstrap — not a functional release",
     "keywords": [],
     "publisher": "thdxr",
-    "downloads": 10639,
-    "date": "2026-07-17T16:12:09.101Z",
+    "downloads": 39918,
+    "date": "2026-09-02T21:21:13.593Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode-ai/cli-node-linux-x64"
+    "npm": "https://www.npmjs.com/package/@opencode/cli-node-linux-arm64"
   },
   {
     "name": "@opencode-ai/cli-node-darwin-arm64",
@@ -1156,58 +1193,8 @@
     "npm": "https://www.npmjs.com/package/@opencode-ai/cli-node-darwin-arm64"
   },
   {
-    "name": "@opencode/cli-node-linux-arm64",
-    "version": "0.0.0-reserved",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "thdxr",
-    "downloads": 39918,
-    "date": "2026-09-02T21:21:13.593Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-node-linux-arm64"
-  },
-  {
-    "name": "@anthonyhaussman/opencode-agy-auth",
-    "version": "1.6.5",
-    "description": "[![npm version](https://img.shields.io/npm/v/@anthonyhaussman/opencode-agy-auth)](https://www.npmjs.com/package/@anthonyhaussman/opencode-agy-auth) [![npm downloads](https://img.shields.io/npm/dw/@anthonyhaussman/opencode-agy-auth)](https://www.npmjs.com/",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "gemini",
-      "antigravity",
-      "agy",
-      "google-gemini",
-      "ai-coding",
-      "gemini-flash"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 18317,
-    "date": "2026-12-29T06:21:42.840Z",
-    "repository": "git+https://github.com/anthonyhaussman/opencode-agy-auth.git",
-    "npm": "https://www.npmjs.com/package/@anthonyhaussman/opencode-agy-auth"
-  },
-  {
-    "name": "dsh-opencode-go",
-    "version": "0.7.15",
-    "description": "OpenCode Go model provider and settings UI for DeepSeek Harness",
-    "keywords": [
-      "deepseek-harness",
-      "dsh-plugin",
-      "dsh",
-      "opencode",
-      "opencode-go",
-      "llm",
-      "cordis"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 27298,
-    "date": "2026-12-28T13:18:25.347Z",
-    "repository": "git+https://github.com/Duskriver/dsh-opencode-go.git",
-    "npm": "https://www.npmjs.com/package/dsh-opencode-go"
-  },
-  {
     "name": "@assistant-ui/react-opencode",
-    "version": "0.2.42",
+    "version": "0.2.43",
     "description": "OpenCode runtime adapter for assistant-ui",
     "keywords": [
       "opencode",
@@ -1218,10 +1205,39 @@
       "agents"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 15831,
-    "date": "2026-12-24T14:24:37.944Z",
+    "downloads": 16488,
+    "date": "2026-12-29T14:42:35.231Z",
     "repository": "git+https://github.com/assistant-ui/assistant-ui.git",
     "npm": "https://www.npmjs.com/package/@assistant-ui/react-opencode"
+  },
+  {
+    "name": "@opencode-ai/cli-node-linux-x64",
+    "version": "0.0.0",
+    "description": "Reserved for OpenCode.",
+    "keywords": [],
+    "publisher": "thdxr",
+    "downloads": 10639,
+    "date": "2026-07-17T16:12:09.101Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode-ai/cli-node-linux-x64"
+  },
+  {
+    "name": "@goodandready/dsh-opencode-provider",
+    "version": "0.5.60",
+    "description": "OpenCode / OpenCode Go LLM provider plugin for DeepSeek Harness (dsh).",
+    "keywords": [
+      "dsh",
+      "dsh-plugin",
+      "deepseek-harness",
+      "opencode",
+      "opencode-go",
+      "llm-provider"
+    ],
+    "publisher": "goodandready",
+    "downloads": 5445,
+    "date": "2026-12-29T20:02:18.387Z",
+    "repository": "git+https://github.com/GooDAnDReaDY/dsh-opencode-provider.git",
+    "npm": "https://www.npmjs.com/package/@goodandready/dsh-opencode-provider"
   },
   {
     "name": "@opencode-ai/cli-node-windows-arm64",
@@ -1235,72 +1251,54 @@
     "npm": "https://www.npmjs.com/package/@opencode-ai/cli-node-windows-arm64"
   },
   {
-    "name": "@opencode/cli-node-darwin-arm64",
-    "version": "0.0.0-reserved",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "thdxr",
-    "downloads": 34016,
-    "date": "2026-09-02T21:21:09.902Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-node-darwin-arm64"
-  },
-  {
-    "name": "@agentproto/adapter-opencode",
-    "version": "1.15.0",
-    "description": "@agentproto/adapter-opencode — AIP-45 AGENT-CLI adapter for anomalyco/opencode. Spawns `opencode acp` (via npx -y @opencode/cli) and drives OpenCode as an agentproto agent CLI over stdio JSON-RPC.",
+    "name": "oh-my-agent-opencode",
+    "version": "29.22.1",
+    "description": "oh-my-agent hook bridge for OpenCode and Kilo Code",
     "keywords": [
-      "agentproto",
-      "aip-45",
       "opencode",
-      "sst",
-      "acp",
-      "agent-cli",
-      "adapter"
+      "opencode-plugin",
+      "kilo",
+      "kilocode",
+      "oh-my-agent"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 24894,
-    "date": "2026-12-26T19:18:59.467Z",
-    "repository": "git+https://github.com/agentproto/ts.git",
-    "npm": "https://www.npmjs.com/package/@agentproto/adapter-opencode"
+    "downloads": 26975,
+    "date": "2026-12-29T03:40:52.422Z",
+    "repository": "git+https://github.com/first-fluke/oh-my-agent.git",
+    "npm": "https://www.npmjs.com/package/oh-my-agent-opencode"
   },
   {
-    "name": "opencode-chrome-devtools",
-    "version": "1.0.4",
-    "description": "Browser automation plugin for OpenCode using direct Chrome DevTools Protocol connections.",
-    "keywords": [
-      "opencode",
-      "browser",
-      "automation",
-      "cdp",
-      "chrome",
-      "plugin",
-      "devtools"
-    ],
-    "publisher": "benjaminshafii",
-    "downloads": 16861,
-    "date": "2026-05-16T17:08:06.340Z",
-    "repository": "git+https://github.com/different-ai/opencode-browser.git",
-    "npm": "https://www.npmjs.com/package/opencode-chrome-devtools"
+    "name": "opencode-copilot-auth",
+    "version": "0.0.12",
+    "description": "Package on npm: https://www.npmjs.com/package/opencode-copilot-auth",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 20815,
+    "date": "2026-01-11T18:57:18.647Z",
+    "repository": "https://www.npmjs.com/package/opencode-copilot-auth",
+    "npm": "https://www.npmjs.com/package/opencode-copilot-auth"
   },
   {
-    "name": "@bakers-build/addon-opencode",
-    "version": "0.36.0",
-    "description": "bakers.build, the open source AI software factory: agent plugin for the OpenCode CLI.",
-    "keywords": [
-      "software-factory",
-      "ai-software-factory",
-      "open-source",
-      "ticket-driven",
-      "ai-agents",
-      "coding-agents",
-      "opencode"
-    ],
-    "publisher": "christianwiedemann",
-    "downloads": 27133,
-    "date": "2026-12-29T14:02:05.101Z",
-    "repository": "git+https://github.com/bakers-build/bakers-build.git",
-    "npm": "https://www.npmjs.com/package/@bakers-build/addon-opencode"
+    "name": "@viadee/opencode-installation",
+    "version": "1.17.20",
+    "description": "Installer scripts that set up viadee OpenCode, the viadee sbx kit for OpenCode",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 7694,
+    "date": "2026-12-28T10:28:03.092Z",
+    "repository": "git+https://github.com/viadee-internal/viadee-opencode-kit.git",
+    "npm": "https://www.npmjs.com/package/@viadee/opencode-installation"
+  },
+  {
+    "name": "@opencode/pty-darwin-arm64",
+    "version": "0.6.1",
+    "description": "OpenCode persistent PTY service for darwin-arm64",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 135963,
+    "date": "2026-12-11T22:50:04.974Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/pty-darwin-arm64"
   },
   {
     "name": "@opencode-ai/server",
@@ -1342,61 +1340,6 @@
     "npm": "https://www.npmjs.com/package/@magpie-community/opencode-grok-auth"
   },
   {
-    "name": "akm-opencode-v2",
-    "version": "0.10.261217",
-    "description": "OpenCode 2 plugin for AKM: the five AKM tools, automatic recall, and automatic session extraction. For OpenCode 1, use akm-opencode.",
-    "keywords": [
-      "opencode",
-      "opencode-2",
-      "opencode-plugin",
-      "akm",
-      "ai-agent",
-      "developer-tools",
-      "plugin"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 6516,
-    "date": "2026-12-20T19:40:58.498Z",
-    "repository": "git+https://github.com/itlackey/akm-plugins.git",
-    "npm": "https://www.npmjs.com/package/akm-opencode-v2"
-  },
-  {
-    "name": "oh-my-agent-opencode",
-    "version": "29.22.1",
-    "description": "oh-my-agent hook bridge for OpenCode and Kilo Code",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "kilo",
-      "kilocode",
-      "oh-my-agent"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 26975,
-    "date": "2026-12-29T03:40:52.422Z",
-    "repository": "git+https://github.com/first-fluke/oh-my-agent.git",
-    "npm": "https://www.npmjs.com/package/oh-my-agent-opencode"
-  },
-  {
-    "name": "opencode-skills-collection",
-    "version": "5.0.17",
-    "description": "OpenCode CLI plugin that automatically downloads and keeps skills up to date.",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "skills",
-      "skills-collection",
-      "skills-pointer",
-      "ai",
-      "agent"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 21981,
-    "date": "2026-12-29T06:56:10.135Z",
-    "repository": "git+https://github.com/FrancoStino/opencode-skills-collection.git",
-    "npm": "https://www.npmjs.com/package/opencode-skills-collection"
-  },
-  {
     "name": "opencode-agent-harness",
     "version": "0.9.32",
     "description": "Reusable multi-agent harness for OpenCode: personas, skills, operating rules, model routing, and QA gates. Deploy into any project with `npx opencode-agent-harness init`.",
@@ -1418,50 +1361,23 @@
     "npm": "https://www.npmjs.com/package/opencode-agent-harness"
   },
   {
-    "name": "@opencode-ai/pty-linux-x64-gnu",
-    "version": "0.3.1",
-    "description": "OpenCode persistent PTY service for linux-x64-gnu",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 169725,
-    "date": "2026-10-16T21:03:43.095Z",
-    "repository": "git+https://github.com/anomalyco/opencode-pty.git",
-    "npm": "https://www.npmjs.com/package/@opencode-ai/pty-linux-x64-gnu"
-  },
-  {
-    "name": "@fro.bot/opencode-plugin",
-    "version": "0.3.21",
-    "description": "Fro Bot's OpenCode V2 plugin: session history tools and the subagent session-reuse guard",
+    "name": "opencode-skills-collection",
+    "version": "5.0.17",
+    "description": "OpenCode CLI plugin that automatically downloads and keeps skills up to date.",
     "keywords": [
       "opencode",
       "opencode-plugin",
-      "fro-bot"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 24180,
-    "date": "2026-12-25T03:50:50.492Z",
-    "repository": "git+https://github.com/fro-bot/agent.git",
-    "npm": "https://www.npmjs.com/package/@fro.bot/opencode-plugin"
-  },
-  {
-    "name": "opencode-swarm",
-    "version": "7.208.8",
-    "description": "Architect-centric agentic swarm plugin for OpenCode - hub-and-spoke orchestration with SME consultation, code generation, and QA review",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
+      "skills",
+      "skills-collection",
+      "skills-pointer",
       "ai",
-      "agents",
-      "orchestration",
-      "swarm",
-      "multi-agent",
-      "llm"
+      "agent"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 34683,
-    "date": "2026-12-28T21:50:10.654Z",
-    "repository": "git+https://github.com/ZaxbyHub/opencode-swarm.git",
-    "npm": "https://www.npmjs.com/package/opencode-swarm"
+    "downloads": 21981,
+    "date": "2026-12-29T06:56:10.135Z",
+    "repository": "git+https://github.com/FrancoStino/opencode-skills-collection.git",
+    "npm": "https://www.npmjs.com/package/opencode-skills-collection"
   },
   {
     "name": "@opencode/pty-win32-x64",
@@ -1473,133 +1389,6 @@
     "date": "2026-12-11T22:50:39.228Z",
     "repository": "git+https://github.com/anomalyco/opencode.git",
     "npm": "https://www.npmjs.com/package/@opencode/pty-win32-x64"
-  },
-  {
-    "name": "opencode-orchestrator",
-    "version": "2.0.21",
-    "description": "Mission continuity for OpenCode: an OpenCode 2 plugin that keeps a task and its unfinished work connected across turns until it is verified.",
-    "keywords": [
-      "opencode",
-      "ai",
-      "agent",
-      "orchestrator",
-      "llm",
-      "plugin"
-    ],
-    "publisher": "agnusdei12071207",
-    "downloads": 6586,
-    "date": "2026-10-29T07:51:04.414Z",
-    "repository": "git+https://github.com/agnusdei1207/opencode-orchestrator.git",
-    "npm": "https://www.npmjs.com/package/opencode-orchestrator"
-  },
-  {
-    "name": "@max10240/opencode-plugin-unicorn",
-    "version": "1.0.74",
-    "description": "OpenCode plugin collection with independently configurable features",
-    "keywords": [
-      "opencode",
-      "opencode-plugin"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 7244,
-    "date": "2026-12-29T09:32:42.155Z",
-    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
-    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-unicorn"
-  },
-  {
-    "name": "opencode-supermemory",
-    "version": "2.3.0",
-    "description": "OpenCode plugin that gives coding agents persistent memory using Supermemory",
-    "keywords": [
-      "ai",
-      "coding-agent",
-      "memory",
-      "opencode",
-      "opencode-plugin",
-      "opencode-v2",
-      "plugin",
-      "supermemory"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 12254,
-    "date": "2026-11-25T21:15:03.543Z",
-    "repository": "git+https://github.com/supermemoryai/opencode-supermemory.git",
-    "npm": "https://www.npmjs.com/package/opencode-supermemory"
-  },
-  {
-    "name": "@opencode/pty-linux-arm64-gnu",
-    "version": "0.6.1",
-    "description": "OpenCode persistent PTY service for linux-arm64-gnu",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 256040,
-    "date": "2026-12-11T22:50:14.819Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/pty-linux-arm64-gnu"
-  },
-  {
-    "name": "opencode-rules",
-    "version": "2.0.0",
-    "description": "OpenCode plugin that discovers and injects markdown rules into system prompts",
-    "keywords": [
-      "opencode",
-      "plugin",
-      "rules",
-      "system-prompt",
-      "typescript"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 15971,
-    "date": "2026-10-20T14:34:35.766Z",
-    "repository": "git+https://github.com/frap129/opencode-rules.git",
-    "npm": "https://www.npmjs.com/package/opencode-rules"
-  },
-  {
-    "name": "opencode-landstrip",
-    "version": "0.27.20",
-    "description": "Restrict file and network access and limit resource use for OpenCode shell commands",
-    "keywords": [
-      "kvm",
-      "landstrip",
-      "opencode-plugin",
-      "sandbox"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 15929,
-    "date": "2026-12-28T18:35:24.010Z",
-    "repository": "git+https://github.com/landstrip/landstrip.git",
-    "npm": "https://www.npmjs.com/package/opencode-landstrip"
-  },
-  {
-    "name": "@opencode/cli-darwin-x64",
-    "version": "2.7.0",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 136089,
-    "date": "2026-12-29T07:59:24.740Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-darwin-x64"
-  },
-  {
-    "name": "opencode-plugboard",
-    "version": "0.69.0",
-    "description": "Use the ChatGPT, Claude, Copilot and OpenCode Go logins in your OpenCode server from any app: an OpenCode V2 plugin serving OpenAI, Anthropic and Gemini compatible APIs.",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "openai",
-      "openai-compatible",
-      "chat-completions",
-      "responses-api",
-      "llm-gateway",
-      "llm-proxy"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 3357,
-    "date": "2026-12-01T15:42:59.915Z",
-    "repository": "git+https://github.com/jjjermiah/opencode-plugboard.git",
-    "npm": "https://www.npmjs.com/package/opencode-plugboard"
   },
   {
     "name": "opencode-models-discovery",
@@ -1623,6 +1412,160 @@
     "npm": "https://www.npmjs.com/package/opencode-models-discovery"
   },
   {
+    "name": "opencode-supermemory",
+    "version": "2.3.0",
+    "description": "OpenCode plugin that gives coding agents persistent memory using Supermemory",
+    "keywords": [
+      "ai",
+      "coding-agent",
+      "memory",
+      "opencode",
+      "opencode-plugin",
+      "opencode-v2",
+      "plugin",
+      "supermemory"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 12254,
+    "date": "2026-11-25T21:15:03.543Z",
+    "repository": "git+https://github.com/supermemoryai/opencode-supermemory.git",
+    "npm": "https://www.npmjs.com/package/opencode-supermemory"
+  },
+  {
+    "name": "opencode-swarm",
+    "version": "7.208.8",
+    "description": "Architect-centric agentic swarm plugin for OpenCode - hub-and-spoke orchestration with SME consultation, code generation, and QA review",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "ai",
+      "agents",
+      "orchestration",
+      "swarm",
+      "multi-agent",
+      "llm"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 34683,
+    "date": "2026-12-28T21:50:10.654Z",
+    "repository": "git+https://github.com/ZaxbyHub/opencode-swarm.git",
+    "npm": "https://www.npmjs.com/package/opencode-swarm"
+  },
+  {
+    "name": "@opencode/cli-darwin-x64",
+    "version": "2.7.0",
+    "description": "OpenCode package bootstrap — not a functional release",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 141719,
+    "date": "2026-12-29T07:59:24.740Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/cli-darwin-x64"
+  },
+  {
+    "name": "@opencode/pty-linux-arm64-gnu",
+    "version": "0.6.1",
+    "description": "OpenCode persistent PTY service for linux-arm64-gnu",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 256040,
+    "date": "2026-12-11T22:50:14.819Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/pty-linux-arm64-gnu"
+  },
+  {
+    "name": "opencode-chrome-devtools",
+    "version": "1.0.4",
+    "description": "Browser automation plugin for OpenCode using direct Chrome DevTools Protocol connections.",
+    "keywords": [
+      "opencode",
+      "browser",
+      "automation",
+      "cdp",
+      "chrome",
+      "plugin",
+      "devtools"
+    ],
+    "publisher": "benjaminshafii",
+    "downloads": 16861,
+    "date": "2026-05-16T17:08:06.340Z",
+    "repository": "git+https://github.com/different-ai/opencode-browser.git",
+    "npm": "https://www.npmjs.com/package/opencode-chrome-devtools"
+  },
+  {
+    "name": "opencode-rules",
+    "version": "2.0.0",
+    "description": "OpenCode plugin that discovers and injects markdown rules into system prompts",
+    "keywords": [
+      "opencode",
+      "plugin",
+      "rules",
+      "system-prompt",
+      "typescript"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 15971,
+    "date": "2026-10-20T14:34:35.766Z",
+    "repository": "git+https://github.com/frap129/opencode-rules.git",
+    "npm": "https://www.npmjs.com/package/opencode-rules"
+  },
+  {
+    "name": "@opencode-ai/ui",
+    "version": "1.19.6",
+    "description": "Reserved for the OpenCode UI package",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 43040,
+    "date": "2026-11-17T07:23:21.637Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode-ai/ui"
+  },
+  {
+    "name": "opencode-landstrip",
+    "version": "0.27.21",
+    "description": "Restrict file and network access and limit resource use for OpenCode shell commands",
+    "keywords": [
+      "kvm",
+      "landstrip",
+      "opencode-plugin",
+      "sandbox"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 16507,
+    "date": "2026-12-29T22:00:42.086Z",
+    "repository": "git+https://github.com/landstrip/landstrip.git",
+    "npm": "https://www.npmjs.com/package/opencode-landstrip"
+  },
+  {
+    "name": "opencode-plugin-langfuse",
+    "version": "0.1.8",
+    "description": "Langfuse observability plugin for OpenCode - LLM tracing, prompt versioning, and cost tracking",
+    "keywords": [
+      "opencode",
+      "langfuse",
+      "observability",
+      "llm",
+      "tracing",
+      "ai"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 16833,
+    "date": "2026-01-21T09:42:21.524Z",
+    "repository": "git+https://github.com/omercnet/opencode-plugin-langfuse.git",
+    "npm": "https://www.npmjs.com/package/opencode-plugin-langfuse"
+  },
+  {
+    "name": "@opencode/cli-windows-arm64",
+    "version": "2.7.0",
+    "description": "OpenCode package bootstrap — not a functional release",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 81186,
+    "date": "2026-12-29T07:55:22.392Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/cli-windows-arm64"
+  },
+  {
     "name": "opencode-studio-server",
     "version": "2.6.0",
     "description": "Backend server for OpenCode Studio - manages opencode configurations",
@@ -1639,8 +1582,46 @@
     "npm": "https://www.npmjs.com/package/opencode-studio-server"
   },
   {
+    "name": "@bakers-build/addon-opencode",
+    "version": "0.36.0",
+    "description": "bakers.build, the open source AI software factory: agent plugin for the OpenCode CLI.",
+    "keywords": [
+      "software-factory",
+      "ai-software-factory",
+      "open-source",
+      "ticket-driven",
+      "ai-agents",
+      "coding-agents",
+      "opencode"
+    ],
+    "publisher": "christianwiedemann",
+    "downloads": 27133,
+    "date": "2026-12-29T14:02:05.101Z",
+    "repository": "git+https://github.com/bakers-build/bakers-build.git",
+    "npm": "https://www.npmjs.com/package/@bakers-build/addon-opencode"
+  },
+  {
+    "name": "@magpie-community/opencode-trae-auth",
+    "version": "0.2.109",
+    "description": "OpenCode provider plugins for Trae: Trae CN (trae.cn) and Trae Global (trae.ai), free tier included, with Trae's own browser sign-in",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "magpie",
+      "trae",
+      "trae-cn",
+      "trae-global",
+      "bytedance"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 541183,
+    "date": "2026-12-29T21:30:17.480Z",
+    "repository": "git+https://github.com/magpie-community/plugins.git",
+    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-trae-auth"
+  },
+  {
     "name": "@magpie-community/opencode-commandcode-auth",
-    "version": "0.1.41",
+    "version": "0.1.42",
     "description": "Command Code plans (Pro, GOAT, Max, Ultra, Go, Teams) in OpenCode and magpie",
     "keywords": [
       "opencode",
@@ -1649,10 +1630,41 @@
       "commandcode"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 67257,
-    "date": "2026-12-27T22:59:47.807Z",
+    "downloads": 65709,
+    "date": "2026-12-29T18:34:41.418Z",
     "repository": "git+https://github.com/magpie-community/plugins.git",
     "npm": "https://www.npmjs.com/package/@magpie-community/opencode-commandcode-auth"
+  },
+  {
+    "name": "@magpie-community/opencode-qoder-auth",
+    "version": "0.2.114",
+    "description": "Qoder and QwenWork (千问办公) subscriptions in OpenCode and magpie: qoder.com, qoder.cn, gateway.qwenwork.cn, qwenwork.ai (QwenWork Intl) and the enterprise flagship, VPC and dedicated domains",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "magpie",
+      "qoder",
+      "qoder-cn",
+      "qwenwork",
+      "qwenwork-intl",
+      "千问办公"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 528825,
+    "date": "2026-12-24T08:33:43.609Z",
+    "repository": "git+https://github.com/magpie-community/plugins.git",
+    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-qoder-auth"
+  },
+  {
+    "name": "@opencode/pty-darwin-x64",
+    "version": "0.6.1",
+    "description": "OpenCode persistent PTY service for darwin-x64",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 113121,
+    "date": "2026-12-11T22:49:51.428Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/pty-darwin-x64"
   },
   {
     "name": "opencode-windows-arm64",
@@ -1666,15 +1678,42 @@
     "npm": "https://www.npmjs.com/package/opencode-windows-arm64"
   },
   {
-    "name": "@opencode/pty-darwin-x64",
-    "version": "0.6.1",
-    "description": "OpenCode persistent PTY service for darwin-x64",
-    "keywords": [],
+    "name": "opencode-qwen-cli-auth",
+    "version": "3.1.2",
+    "description": "Qwen OAuth authentication plugin for opencode - use your Qwen account instead of API keys",
+    "keywords": [
+      "opencode",
+      "qwen",
+      "alibaba",
+      "dashscope",
+      "oauth",
+      "qwen-cli",
+      "qwen-coder",
+      "plugin",
+      "auth"
+    ],
+    "publisher": "tranvandau",
+    "downloads": 39994,
+    "date": "2026-04-08T10:05:33.996Z",
+    "repository": "git+https://github.com/TVD-00/opencode-qwen-cli-auth.git",
+    "npm": "https://www.npmjs.com/package/opencode-qwen-cli-auth"
+  },
+  {
+    "name": "opencode-self-improvement",
+    "version": "0.59.13",
+    "description": "Durable memory for opencode: remember facts, decisions, and commands across sessions, plus a one-command per-repo setup (/repo-init).",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "plugin",
+      "memory",
+      "ai-agent"
+    ],
     "publisher": "GitHub Actions",
-    "downloads": 113121,
-    "date": "2026-12-11T22:49:51.428Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/pty-darwin-x64"
+    "downloads": 48660,
+    "date": "2026-12-29T22:15:23.653Z",
+    "repository": "git+https://github.com/abogartz/opencode-self-improvement.git",
+    "npm": "https://www.npmjs.com/package/opencode-self-improvement"
   },
   {
     "name": "opencode-router",
@@ -1713,55 +1752,46 @@
     "npm": "https://www.npmjs.com/package/@geohar/opencode-mcp-combiner"
   },
   {
-    "name": "@paperclipai/adapter-opencode-local",
-    "version": "2026.1221.0",
-    "description": "`prepareOpenCodeRuntimeConfig` stages an isolated OpenCode configuration directory on the host for both local and remote execution targets. It copies the operator configuration and applies the runtime provider and permission settings. Its returned `XDG_CO",
+    "name": "opencode-antigravity-auth",
+    "version": "2.1.2",
+    "description": "Google Antigravity OAuth for OpenCode, with account rotation, live models, and quota management",
+    "keywords": [
+      "opencode",
+      "google",
+      "antigravity",
+      "gemini",
+      "oauth",
+      "plugin",
+      "auth",
+      "claude"
+    ],
+    "publisher": "dopesalmon",
+    "downloads": 19428,
+    "date": "2026-10-27T17:27:40.486Z",
+    "repository": "git+https://github.com/NoeFabris/opencode-antigravity-auth.git",
+    "npm": "https://www.npmjs.com/package/opencode-antigravity-auth"
+  },
+  {
+    "name": "@choirbus/opencode",
+    "version": "0.133.0",
+    "description": "Choirbus as an OpenCode plugin (plugin API V2, OpenCode 2.x): see adapters/opencode.md",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 408945,
-    "date": "2026-12-22T00:24:29.488Z",
-    "repository": "git+https://github.com/paperclipai/paperclip.git",
-    "npm": "https://www.npmjs.com/package/@paperclipai/adapter-opencode-local"
+    "downloads": 5016,
+    "date": "2026-12-28T22:02:23.989Z",
+    "repository": "git+https://github.com/dembaca/choirbus.git",
+    "npm": "https://www.npmjs.com/package/@choirbus/opencode"
   },
   {
-    "name": "opencode-qwen-cli-auth",
-    "version": "3.1.2",
-    "description": "Qwen OAuth authentication plugin for opencode - use your Qwen account instead of API keys",
-    "keywords": [
-      "opencode",
-      "qwen",
-      "alibaba",
-      "dashscope",
-      "oauth",
-      "qwen-cli",
-      "qwen-coder",
-      "plugin",
-      "auth"
-    ],
-    "publisher": "tranvandau",
-    "downloads": 39994,
-    "date": "2026-04-08T10:05:33.996Z",
-    "repository": "git+https://github.com/TVD-00/opencode-qwen-cli-auth.git",
-    "npm": "https://www.npmjs.com/package/opencode-qwen-cli-auth"
-  },
-  {
-    "name": "@magpie-community/opencode-trae-auth",
-    "version": "0.2.106",
-    "description": "OpenCode provider plugins for Trae: Trae CN (trae.cn) and Trae Global (trae.ai), free tier included, with Trae's own browser sign-in",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "magpie",
-      "trae",
-      "trae-cn",
-      "trae-global",
-      "bytedance"
-    ],
+    "name": "@cortexkit/opencode-claustrum-auth",
+    "version": "0.7.4",
+    "description": "Claustrum vault credentials for OpenCode 1 and OpenCode 2",
+    "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 541183,
-    "date": "2026-12-29T12:49:59.839Z",
-    "repository": "git+https://github.com/magpie-community/plugins.git",
-    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-trae-auth"
+    "downloads": 4280,
+    "date": "2026-12-29T22:08:11.296Z",
+    "repository": "git+https://github.com/cortexkit/claustrum-auth.git",
+    "npm": "https://www.npmjs.com/package/@cortexkit/opencode-claustrum-auth"
   },
   {
     "name": "@opencode/console",
@@ -1806,15 +1836,92 @@
     "npm": "https://www.npmjs.com/package/@opencode/pty-win32-arm64"
   },
   {
-    "name": "@choirbus/opencode",
-    "version": "0.133.0",
-    "description": "Choirbus as an OpenCode plugin (plugin API V2, OpenCode 2.x): see adapters/opencode.md",
+    "name": "@opencode-ai/pty-linux-x64-gnu",
+    "version": "0.3.1",
+    "description": "OpenCode persistent PTY service for linux-x64-gnu",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 5016,
-    "date": "2026-12-28T22:02:23.989Z",
-    "repository": "git+https://github.com/dembaca/choirbus.git",
-    "npm": "https://www.npmjs.com/package/@choirbus/opencode"
+    "downloads": 169725,
+    "date": "2026-10-16T21:03:43.095Z",
+    "repository": "git+https://github.com/anomalyco/opencode-pty.git",
+    "npm": "https://www.npmjs.com/package/@opencode-ai/pty-linux-x64-gnu"
+  },
+  {
+    "name": "@fro.bot/opencode-plugin",
+    "version": "0.3.21",
+    "description": "Fro Bot's OpenCode V2 plugin: session history tools and the subagent session-reuse guard",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "fro-bot"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 24180,
+    "date": "2026-12-25T03:50:50.492Z",
+    "repository": "git+https://github.com/fro-bot/agent.git",
+    "npm": "https://www.npmjs.com/package/@fro.bot/opencode-plugin"
+  },
+  {
+    "name": "@aryaminus/controlkeel-opencode",
+    "version": "0.4.42",
+    "description": "ControlKeel OpenCode adapter bundle",
+    "keywords": [
+      "controlkeel",
+      "opencode",
+      "plugin",
+      "governance",
+      "mcp"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 2761,
+    "date": "2026-11-24T03:58:10.635Z",
+    "repository": "git+https://github.com/aryaminus/controlkeel.git",
+    "npm": "https://www.npmjs.com/package/@aryaminus/controlkeel-opencode"
+  },
+  {
+    "name": "opencode-subagent-statusline",
+    "version": "2.1.2",
+    "description": "OpenCode plugin that exposes subagent session statusline state",
+    "keywords": [
+      "opencode",
+      "plugin",
+      "statusline",
+      "subagent"
+    ],
+    "publisher": "joaquinvesapa",
+    "downloads": 7182,
+    "date": "2026-12-15T19:21:13.402Z",
+    "repository": "git+https://github.com/Joaquinvesapa/sub-agent-statusline.git",
+    "npm": "https://www.npmjs.com/package/opencode-subagent-statusline"
+  },
+  {
+    "name": "@opencode/cli-darwin-x64-baseline",
+    "version": "2.7.0",
+    "description": "OpenCode package bootstrap — not a functional release",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 79364,
+    "date": "2026-12-29T07:54:50.634Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode/cli-darwin-x64-baseline"
+  },
+  {
+    "name": "opencode-orchestrator",
+    "version": "2.0.21",
+    "description": "Mission continuity for OpenCode: an OpenCode 2 plugin that keeps a task and its unfinished work connected across turns until it is verified.",
+    "keywords": [
+      "opencode",
+      "ai",
+      "agent",
+      "orchestrator",
+      "llm",
+      "plugin"
+    ],
+    "publisher": "agnusdei12071207",
+    "downloads": 6586,
+    "date": "2026-10-29T07:51:04.414Z",
+    "repository": "git+https://github.com/agnusdei1207/opencode-orchestrator.git",
+    "npm": "https://www.npmjs.com/package/opencode-orchestrator"
   },
   {
     "name": "@khalilgharbaoui/opencode-claude-code-plugin",
@@ -1834,24 +1941,471 @@
     "npm": "https://www.npmjs.com/package/@khalilgharbaoui/opencode-claude-code-plugin"
   },
   {
-    "name": "opencode-antigravity-auth",
-    "version": "2.1.2",
-    "description": "Google Antigravity OAuth for OpenCode, with account rotation, live models, and quota management",
+    "name": "@max10240/opencode-plugin-recomended-opencode-config",
+    "version": "1.0.74",
+    "description": "Merge recommended OpenCode rules and disable OpenAI response storage",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 8923,
+    "date": "2026-12-29T09:31:07.507Z",
+    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
+    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-recomended-opencode-config"
+  },
+  {
+    "name": "@opencode-ai/util",
+    "version": "0.0.0-bootstrap.0",
+    "description": "OpenCode package namespace bootstrap",
+    "keywords": [],
+    "publisher": "thdxr",
+    "downloads": 22686,
+    "date": "2026-07-22T00:27:48.313Z",
+    "repository": "git+https://github.com/anomalyco/opencode.git",
+    "npm": "https://www.npmjs.com/package/@opencode-ai/util"
+  },
+  {
+    "name": "@dbx-tools/opencode",
+    "version": "0.11.107",
+    "description": "OpenCode installation and dbx-tools plugin configuration",
+    "keywords": [],
+    "publisher": "reggie-db",
+    "downloads": 7575,
+    "date": "2026-12-29T22:10:10.820Z",
+    "repository": "git+https://github.com/reggie-db/dbx-tools.git",
+    "npm": "https://www.npmjs.com/package/@dbx-tools/opencode"
+  },
+  {
+    "name": "@max10240/opencode-plugin-unicorn",
+    "version": "1.0.74",
+    "description": "OpenCode plugin collection with independently configurable features",
     "keywords": [
       "opencode",
-      "google",
-      "antigravity",
-      "gemini",
-      "oauth",
-      "plugin",
-      "auth",
-      "claude"
+      "opencode-plugin"
     ],
-    "publisher": "dopesalmon",
-    "downloads": 19428,
-    "date": "2026-10-27T17:27:40.486Z",
-    "repository": "git+https://github.com/NoeFabris/opencode-antigravity-auth.git",
-    "npm": "https://www.npmjs.com/package/opencode-antigravity-auth"
+    "publisher": "GitHub Actions",
+    "downloads": 7244,
+    "date": "2026-12-29T09:32:42.155Z",
+    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
+    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-unicorn"
+  },
+  {
+    "name": "@aiprimitivesstudio/opencode-mistral-vibe",
+    "version": "6.3.2",
+    "description": "Mistral Vibe model integration for OpenCode V2",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "mistral",
+      "vibe",
+      "coding-agent",
+      "model-provider",
+      "llm"
+    ],
+    "publisher": "vicentepastor",
+    "downloads": 7261,
+    "date": "2026-12-29T12:19:55.430Z",
+    "repository": "git+https://github.com/AiPrimitivesStudio/Opencode-Provider-Mistral-Vibe.git",
+    "npm": "https://www.npmjs.com/package/@aiprimitivesstudio/opencode-mistral-vibe"
+  },
+  {
+    "name": "@multiwoven-user/opencode-plugin-otel",
+    "version": "2.0.2",
+    "description": "OpenTelemetry telemetry plugin for opencode CLI",
+    "keywords": [
+      "opentelemetry",
+      "otel",
+      "telemetry",
+      "opencode",
+      "plugin",
+      "observability"
+    ],
+    "publisher": "multiwoven-user",
+    "downloads": 7142,
+    "date": "2026-10-27T19:13:54.932Z",
+    "repository": "git+https://github.com/DEVtheOPS/opencode-plugin-otel.git",
+    "npm": "https://www.npmjs.com/package/@multiwoven-user/opencode-plugin-otel"
+  },
+  {
+    "name": "opencode-plugboard",
+    "version": "0.69.0",
+    "description": "Use the ChatGPT, Claude, Copilot and OpenCode Go logins in your OpenCode server from any app: an OpenCode V2 plugin serving OpenAI, Anthropic and Gemini compatible APIs.",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "openai",
+      "openai-compatible",
+      "chat-completions",
+      "responses-api",
+      "llm-gateway",
+      "llm-proxy"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 3357,
+    "date": "2026-12-01T15:42:59.915Z",
+    "repository": "git+https://github.com/jjjermiah/opencode-plugboard.git",
+    "npm": "https://www.npmjs.com/package/opencode-plugboard"
+  },
+  {
+    "name": "opencode-readseek",
+    "version": "0.15.9",
+    "description": "OpenCode plugin for anchored file operations and structural code navigation",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "readseek",
+      "structural-search"
+    ],
+    "publisher": "GitLab CI/CD",
+    "downloads": 6885,
+    "date": "2026-12-28T23:06:41.113Z",
+    "repository": "git+https://gitlab.com/jarkkojs/readseek.git",
+    "npm": "https://www.npmjs.com/package/opencode-readseek"
+  },
+  {
+    "name": "@ex-machina/opencode-anthropic-auth",
+    "version": "1.8.6",
+    "description": "[![OpenCode v1 — npm latest tag](https://img.shields.io/npm/v/%40ex-machina%2Fopencode-anthropic-auth/latest?label=OpenCode%20v1%20(latest))](https://www.npmjs.com/package/@ex-machina/opencode-anthropic-auth?activeTab=versions) [![OpenCode v2 — npm next t",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 7969,
+    "date": "2026-09-29T20:26:47.418Z",
+    "repository": "git+https://github.com/ex-machina-co/opencode-anthropic-auth.git",
+    "npm": "https://www.npmjs.com/package/@ex-machina/opencode-anthropic-auth"
+  },
+  {
+    "name": "opencode-apex",
+    "version": "2.4.45",
+    "description": "Plugin for OpenCode V2 that adds what OpenCode lacks: secret redaction, a permission advisor, specialist subagents, automations, memory and voice. The core protections work on install; the rest you turn on when you want it.",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "opencode-v2",
+      "plugin",
+      "ai-agents",
+      "coding-agent",
+      "secret-redaction",
+      "secrets",
+      "credentials",
+      "permissions",
+      "permission-advisor",
+      "subagents",
+      "plan",
+      "memory",
+      "automation",
+      "webhooks",
+      "opentunnel",
+      "voice"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 16518,
+    "date": "2026-12-29T07:31:09.787Z",
+    "repository": "git+https://github.com/aorizondo/opencode-apex.git",
+    "npm": "https://www.npmjs.com/package/opencode-apex"
+  },
+  {
+    "name": "@kompassdev/opencode",
+    "version": "0.17.4",
+    "description": "OpenCode plugin for navigating repos with fewer wrong turns",
+    "keywords": [
+      "opencode",
+      "coding-agent",
+      "ai-agent",
+      "developer-tools",
+      "workflow",
+      "code-review",
+      "pull-request",
+      "ticketing",
+      "automation",
+      "kompass"
+    ],
+    "publisher": "dbpolito",
+    "downloads": 5592,
+    "date": "2026-08-04T19:50:29.010Z",
+    "repository": "git+https://github.com/kompassdev/kompass.git",
+    "npm": "https://www.npmjs.com/package/@kompassdev/opencode"
+  },
+  {
+    "name": "@me0wo/opencode",
+    "version": "2.7.0-beta.9b0d00707cf1",
+    "description": "OpenCode fork JS bundle",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 13891,
+    "date": "2026-12-29T22:44:57.859Z",
+    "repository": "git+https://github.com/Sn0wo2/opencode.git",
+    "npm": "https://www.npmjs.com/package/@me0wo/opencode"
+  },
+  {
+    "name": "@mstar-harness/opencode-v2",
+    "version": "6.6.0",
+    "description": "Morning Star harness OpenCode V2 native plugin (@opencode/plugin 2.5.1) — skills bootstrap + engine-backed runtime gates.",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 8837,
+    "date": "2026-12-26T09:54:59.300Z",
+    "repository": "git+https://github.com/btspoony/mstar-harness.git",
+    "npm": "https://www.npmjs.com/package/@mstar-harness/opencode-v2"
+  },
+  {
+    "name": "@paperclipai/adapter-opencode-local",
+    "version": "2026.1221.0",
+    "description": "`prepareOpenCodeRuntimeConfig` stages an isolated OpenCode configuration directory on the host for both local and remote execution targets. It copies the operator configuration and applies the runtime provider and permission settings. Its returned `XDG_CO",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 408945,
+    "date": "2026-12-22T00:24:29.488Z",
+    "repository": "git+https://github.com/paperclipai/paperclip.git",
+    "npm": "https://www.npmjs.com/package/@paperclipai/adapter-opencode-local"
+  },
+  {
+    "name": "opencode-grokbuild-provider",
+    "version": "0.18.0",
+    "description": "Use Grok Build subscription models in OpenCode 2",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "grokbuild",
+      "grok-build",
+      "ai-sdk",
+      "provider",
+      "plugin"
+    ],
+    "publisher": "doomsday616",
+    "downloads": 4898,
+    "date": "2026-12-29T22:22:20.884Z",
+    "repository": "git+https://github.com/lazyalex616/grokbuild-opencode-provider.git",
+    "npm": "https://www.npmjs.com/package/opencode-grokbuild-provider"
+  },
+  {
+    "name": "@magpie-community/opencode-factory-auth",
+    "version": "0.1.78",
+    "description": "Sign in to a Factory (Droid) subscription from OpenCode or magpie",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "magpie",
+      "factory",
+      "droid"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 26659,
+    "date": "2026-12-29T19:14:06.238Z",
+    "repository": "git+https://github.com/magpie-community/plugins.git",
+    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-factory-auth"
+  },
+  {
+    "name": "opencode-pi",
+    "version": "1.6.0",
+    "description": "Bridge OpenCode CLI free models into Pi without OpenCode login",
+    "keywords": [
+      "pi-package",
+      "pi",
+      "opencode",
+      "free-models",
+      "custom-provider"
+    ],
+    "publisher": "luong.nguyen",
+    "downloads": 1716,
+    "date": "2026-12-08T13:15:38.939Z",
+    "repository": "git+https://github.com/luongnv89/pi-extensions.git",
+    "npm": "https://www.npmjs.com/package/opencode-pi"
+  },
+  {
+    "name": "opencode-work-context",
+    "version": "0.19.4",
+    "description": "Filesystem work-context core and OpenCode adapter",
+    "keywords": [
+      "opencode",
+      "work-context",
+      "workflow",
+      "developer-tools"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 4729,
+    "date": "2026-12-10T09:13:32.412Z",
+    "repository": "git+https://github.com/mosiyash/opencode-work-context.git",
+    "npm": "https://www.npmjs.com/package/opencode-work-context"
+  },
+  {
+    "name": "oh-my-opencode-linux-x64",
+    "version": "5.1.203",
+    "description": "Platform-specific binary for oh-my-opencode (linux-x64)",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 137458,
+    "date": "2026-12-29T11:45:18.371Z",
+    "repository": "git+https://github.com/code-yeongyu/oh-my-openagent.git",
+    "npm": "https://www.npmjs.com/package/oh-my-opencode-linux-x64"
+  },
+  {
+    "name": "@shivaedev/agent-opencode",
+    "version": "0.7.10",
+    "description": "OpenCode integration for Effect applications",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 5820,
+    "date": "2026-12-22T18:56:57.148Z",
+    "repository": "git+https://github.com/ShivaeDev/platform.git",
+    "npm": "https://www.npmjs.com/package/@shivaedev/agent-opencode"
+  },
+  {
+    "name": "claude-opencode-multiuser",
+    "version": "0.5.5",
+    "description": "Run multiple isolated Claude Code CLI accounts in OpenCode 2, with session resumption, OpenCode approvals, and quota tracking.",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "claude",
+      "claude-code",
+      "multiuser"
+    ],
+    "publisher": "walkmanxy",
+    "downloads": 5218,
+    "date": "2026-12-29T03:28:14.141Z",
+    "repository": "git+https://github.com/WALKMANxy/claude_OCP_multiuser.git",
+    "npm": "https://www.npmjs.com/package/claude-opencode-multiuser"
+  },
+  {
+    "name": "opencode-statboard",
+    "version": "2.10.48",
+    "description": "Real-time dashboard for opencode token usage and cost statistics",
+    "keywords": [
+      "opencode",
+      "dashboard",
+      "tokens",
+      "usage",
+      "statistics",
+      "tui"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 6626,
+    "date": "2026-12-06T11:12:54.188Z",
+    "repository": "git+https://github.com/thumb2086/opencode-usage-dashboard.git",
+    "npm": "https://www.npmjs.com/package/opencode-statboard"
+  },
+  {
+    "name": "@mohak34/opencode-notifier",
+    "version": "1.4.0",
+    "description": "OpenCode plugin that sends system notifications and plays sounds when permission is needed, generation completes, or errors occur",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "notifications",
+      "sound",
+      "alerts"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 26827,
+    "date": "2026-12-13T17:04:28.703Z",
+    "repository": "git+https://github.com/mohak34/opencode-notifier.git",
+    "npm": "https://www.npmjs.com/package/@mohak34/opencode-notifier"
+  },
+  {
+    "name": "@opencode-ai/theme",
+    "version": "0.0.0",
+    "description": "OpenCode theme definitions",
+    "keywords": [],
+    "publisher": "thdxr",
+    "downloads": 12166,
+    "date": "2026-07-28T21:30:57.654Z",
+    "repository": "https://www.npmjs.com/package/@opencode-ai/theme",
+    "npm": "https://www.npmjs.com/package/@opencode-ai/theme"
+  },
+  {
+    "name": "opencode-cmd-provider",
+    "version": "2.5.1",
+    "description": "Command Code provider + plugin for opencode",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "commandcode",
+      "provider",
+      "ai-sdk"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 3869,
+    "date": "2026-12-15T19:25:50.923Z",
+    "repository": "git+https://github.com/rashidrazak/opencode-cmd-provider.git",
+    "npm": "https://www.npmjs.com/package/opencode-cmd-provider"
+  },
+  {
+    "name": "opencode-snippets",
+    "version": "3.7.0",
+    "description": "Hashtag-based snippet expansion plugin for OpenCode - instant inline text shortcuts",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "plugin",
+      "snippets",
+      "templates",
+      "shortcuts",
+      "ai",
+      "coding-assistant"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 5414,
+    "date": "2026-12-24T15:50:59.285Z",
+    "repository": "git+https://github.com/JosXa/opencode-snippets.git",
+    "npm": "https://www.npmjs.com/package/opencode-snippets"
+  },
+  {
+    "name": "@raindrop-ai/opencode-plugin",
+    "version": "0.3.5",
+    "description": "Raindrop observability plugin for OpenCode — automatic session/event/span tracing",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 14587,
+    "date": "2026-12-03T11:31:07.512Z",
+    "repository": "git+https://github.com/raindrop-ai/raindrop-js.git",
+    "npm": "https://www.npmjs.com/package/@raindrop-ai/opencode-plugin"
+  },
+  {
+    "name": "@grinev/opencode-telegram-bot",
+    "version": "0.32.1",
+    "description": "Telegram bot client for OpenCode to run and monitor coding tasks from chat.",
+    "keywords": [
+      "opencode",
+      "telegram",
+      "telegram-bot",
+      "grammy",
+      "developer-tools",
+      "cli"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 13037,
+    "date": "2026-12-27T19:32:54.438Z",
+    "repository": "git+https://github.com/grinev/opencode-telegram-bot.git",
+    "npm": "https://www.npmjs.com/package/@grinev/opencode-telegram-bot"
+  },
+  {
+    "name": "opencode-proxy",
+    "version": "2.0.5",
+    "description": "Per-provider proxy configuration for OpenCode - Route different AI providers through different proxies",
+    "keywords": [
+      "opencode",
+      "plugin",
+      "proxy",
+      "http-proxy",
+      "socks-proxy",
+      "ai",
+      "llm",
+      "provider"
+    ],
+    "publisher": "thirteen1996",
+    "downloads": 7387,
+    "date": "2026-01-30T11:21:43.259Z",
+    "repository": "git+https://github.com/yourusername/opencode-proxy.git",
+    "npm": "https://www.npmjs.com/package/opencode-proxy"
+  },
+  {
+    "name": "@cotal-ai/connector-opencode",
+    "version": "0.249.2",
+    "description": "Cotal connector for OpenCode: a native in-process plugin that joins a session to the mesh.",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 40733,
+    "date": "2026-12-29T18:24:30.214Z",
+    "repository": "https://github.com/Cotal-AI/Cotal.git",
+    "npm": "https://www.npmjs.com/package/@cotal-ai/connector-opencode"
   },
   {
     "name": "@kud/mcp-opencode",
@@ -1889,490 +2443,6 @@
     "npm": "https://www.npmjs.com/package/opencode-tweaks"
   },
   {
-    "name": "@opencode-ai/util",
-    "version": "0.0.0-bootstrap.0",
-    "description": "OpenCode package namespace bootstrap",
-    "keywords": [],
-    "publisher": "thdxr",
-    "downloads": 22686,
-    "date": "2026-07-22T00:27:48.313Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode-ai/util"
-  },
-  {
-    "name": "opencode-plugin-langfuse",
-    "version": "0.1.8",
-    "description": "Langfuse observability plugin for OpenCode - LLM tracing, prompt versioning, and cost tracking",
-    "keywords": [
-      "opencode",
-      "langfuse",
-      "observability",
-      "llm",
-      "tracing",
-      "ai"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 16833,
-    "date": "2026-01-21T09:42:21.524Z",
-    "repository": "git+https://github.com/omercnet/opencode-plugin-langfuse.git",
-    "npm": "https://www.npmjs.com/package/opencode-plugin-langfuse"
-  },
-  {
-    "name": "@opencode-ai/ui",
-    "version": "1.19.6",
-    "description": "Reserved for the OpenCode UI package",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 43040,
-    "date": "2026-11-17T07:23:21.637Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode-ai/ui"
-  },
-  {
-    "name": "@magpie-community/opencode-qoder-auth",
-    "version": "0.2.114",
-    "description": "Qoder and QwenWork (千问办公) subscriptions in OpenCode and magpie: qoder.com, qoder.cn, gateway.qwenwork.cn, qwenwork.ai (QwenWork Intl) and the enterprise flagship, VPC and dedicated domains",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "magpie",
-      "qoder",
-      "qoder-cn",
-      "qwenwork",
-      "qwenwork-intl",
-      "千问办公"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 528825,
-    "date": "2026-12-24T08:33:43.609Z",
-    "repository": "git+https://github.com/magpie-community/plugins.git",
-    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-qoder-auth"
-  },
-  {
-    "name": "@magpie-community/opencode-factory-auth",
-    "version": "0.1.77",
-    "description": "Sign in to a Factory (Droid) subscription from OpenCode or magpie",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "magpie",
-      "factory",
-      "droid"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 32046,
-    "date": "2026-12-27T23:00:05.524Z",
-    "repository": "git+https://github.com/magpie-community/plugins.git",
-    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-factory-auth"
-  },
-  {
-    "name": "@multiwoven-user/opencode-plugin-otel",
-    "version": "2.0.2",
-    "description": "OpenTelemetry telemetry plugin for opencode CLI",
-    "keywords": [
-      "opentelemetry",
-      "otel",
-      "telemetry",
-      "opencode",
-      "plugin",
-      "observability"
-    ],
-    "publisher": "multiwoven-user",
-    "downloads": 7142,
-    "date": "2026-10-27T19:13:54.932Z",
-    "repository": "git+https://github.com/DEVtheOPS/opencode-plugin-otel.git",
-    "npm": "https://www.npmjs.com/package/@multiwoven-user/opencode-plugin-otel"
-  },
-  {
-    "name": "@opencode/cli-windows-arm64",
-    "version": "2.7.0",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 81186,
-    "date": "2026-12-29T07:55:22.392Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-windows-arm64"
-  },
-  {
-    "name": "@deathbeam/pi-opencode",
-    "version": "0.0.11",
-    "description": "OpenCode models through the built-in opencode provider for Pi",
-    "keywords": [],
-    "publisher": "deathbeam",
-    "downloads": 1955,
-    "date": "2026-12-13T17:02:58.318Z",
-    "repository": "git+https://github.com/deathbeam/pi-packages.git",
-    "npm": "https://www.npmjs.com/package/@deathbeam/pi-opencode"
-  },
-  {
-    "name": "@cortexkit/opencode-claustrum-auth",
-    "version": "0.7.2",
-    "description": "Claustrum vault credentials for OpenCode 1 and OpenCode 2",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 3637,
-    "date": "2026-12-25T21:29:05.244Z",
-    "repository": "git+https://github.com/cortexkit/claustrum-auth.git",
-    "npm": "https://www.npmjs.com/package/@cortexkit/opencode-claustrum-auth"
-  },
-  {
-    "name": "opencode-apex",
-    "version": "2.4.45",
-    "description": "Plugin for OpenCode V2 that adds what OpenCode lacks: secret redaction, a permission advisor, specialist subagents, automations, memory and voice. The core protections work on install; the rest you turn on when you want it.",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "opencode-v2",
-      "plugin",
-      "ai-agents",
-      "coding-agent",
-      "secret-redaction",
-      "secrets",
-      "credentials",
-      "permissions",
-      "permission-advisor",
-      "subagents",
-      "plan",
-      "memory",
-      "automation",
-      "webhooks",
-      "opentunnel",
-      "voice"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 16518,
-    "date": "2026-12-29T07:31:09.787Z",
-    "repository": "git+https://github.com/aorizondo/opencode-apex.git",
-    "npm": "https://www.npmjs.com/package/opencode-apex"
-  },
-  {
-    "name": "@aiprimitivesstudio/opencode-mistral-vibe",
-    "version": "6.3.2",
-    "description": "Mistral Vibe model integration for OpenCode V2",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "mistral",
-      "vibe",
-      "coding-agent",
-      "model-provider",
-      "llm"
-    ],
-    "publisher": "vicentepastor",
-    "downloads": 7261,
-    "date": "2026-12-29T12:19:55.430Z",
-    "repository": "git+https://github.com/AiPrimitivesStudio/Opencode-Provider-Mistral-Vibe.git",
-    "npm": "https://www.npmjs.com/package/@aiprimitivesstudio/opencode-mistral-vibe"
-  },
-  {
-    "name": "opencode-self-improvement",
-    "version": "0.59.7",
-    "description": "Durable memory for opencode: remember facts, decisions, and commands across sessions, plus a one-command per-repo setup (/repo-init).",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "plugin",
-      "memory",
-      "ai-agent"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 48660,
-    "date": "2026-12-29T11:14:10.320Z",
-    "repository": "git+https://github.com/abogartz/opencode-self-improvement.git",
-    "npm": "https://www.npmjs.com/package/opencode-self-improvement"
-  },
-  {
-    "name": "@me0wo/opencode",
-    "version": "2.6.7-beta.5df9d1d9ba46",
-    "description": "OpenCode fork JS bundle",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 13891,
-    "date": "2026-12-29T11:06:43.796Z",
-    "repository": "git+https://github.com/Sn0wo2/opencode.git",
-    "npm": "https://www.npmjs.com/package/@me0wo/opencode"
-  },
-  {
-    "name": "opencode-subagent-statusline",
-    "version": "2.1.2",
-    "description": "OpenCode plugin that exposes subagent session statusline state",
-    "keywords": [
-      "opencode",
-      "plugin",
-      "statusline",
-      "subagent"
-    ],
-    "publisher": "joaquinvesapa",
-    "downloads": 6712,
-    "date": "2026-12-15T19:21:13.402Z",
-    "repository": "git+https://github.com/Joaquinvesapa/sub-agent-statusline.git",
-    "npm": "https://www.npmjs.com/package/opencode-subagent-statusline"
-  },
-  {
-    "name": "opencode-work-context",
-    "version": "0.19.4",
-    "description": "Filesystem work-context core and OpenCode adapter",
-    "keywords": [
-      "opencode",
-      "work-context",
-      "workflow",
-      "developer-tools"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 4729,
-    "date": "2026-12-10T09:13:32.412Z",
-    "repository": "git+https://github.com/mosiyash/opencode-work-context.git",
-    "npm": "https://www.npmjs.com/package/opencode-work-context"
-  },
-  {
-    "name": "oh-my-opencode-linux-x64",
-    "version": "5.1.203",
-    "description": "Platform-specific binary for oh-my-opencode (linux-x64)",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 137458,
-    "date": "2026-12-29T11:45:18.371Z",
-    "repository": "git+https://github.com/code-yeongyu/oh-my-openagent.git",
-    "npm": "https://www.npmjs.com/package/oh-my-opencode-linux-x64"
-  },
-  {
-    "name": "@mstar-harness/opencode-v2",
-    "version": "6.6.0",
-    "description": "Morning Star harness OpenCode V2 native plugin (@opencode/plugin 2.5.1) — skills bootstrap + engine-backed runtime gates.",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 8837,
-    "date": "2026-12-26T09:54:59.300Z",
-    "repository": "git+https://github.com/btspoony/mstar-harness.git",
-    "npm": "https://www.npmjs.com/package/@mstar-harness/opencode-v2"
-  },
-  {
-    "name": "@dbx-tools/opencode",
-    "version": "0.11.105",
-    "description": "OpenCode installation and dbx-tools plugin configuration",
-    "keywords": [],
-    "publisher": "reggie-db",
-    "downloads": 7184,
-    "date": "2026-12-29T09:19:00.353Z",
-    "repository": "git+https://github.com/reggie-db/dbx-tools.git",
-    "npm": "https://www.npmjs.com/package/@dbx-tools/opencode"
-  },
-  {
-    "name": "@shivaedev/agent-opencode",
-    "version": "0.7.10",
-    "description": "OpenCode integration for Effect applications",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 5820,
-    "date": "2026-12-22T18:56:57.148Z",
-    "repository": "git+https://github.com/ShivaeDev/platform.git",
-    "npm": "https://www.npmjs.com/package/@shivaedev/agent-opencode"
-  },
-  {
-    "name": "opencode-readseek",
-    "version": "0.15.9",
-    "description": "OpenCode plugin for anchored file operations and structural code navigation",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "readseek",
-      "structural-search"
-    ],
-    "publisher": "GitLab CI/CD",
-    "downloads": 6885,
-    "date": "2026-12-28T23:06:41.113Z",
-    "repository": "git+https://gitlab.com/jarkkojs/readseek.git",
-    "npm": "https://www.npmjs.com/package/opencode-readseek"
-  },
-  {
-    "name": "@ex-machina/opencode-anthropic-auth",
-    "version": "1.8.6",
-    "description": "[![OpenCode v1 — npm latest tag](https://img.shields.io/npm/v/%40ex-machina%2Fopencode-anthropic-auth/latest?label=OpenCode%20v1%20(latest))](https://www.npmjs.com/package/@ex-machina/opencode-anthropic-auth?activeTab=versions) [![OpenCode v2 — npm next t",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 7969,
-    "date": "2026-09-29T20:26:47.418Z",
-    "repository": "git+https://github.com/ex-machina-co/opencode-anthropic-auth.git",
-    "npm": "https://www.npmjs.com/package/@ex-machina/opencode-anthropic-auth"
-  },
-  {
-    "name": "claude-opencode-multiuser",
-    "version": "0.5.5",
-    "description": "Run multiple isolated Claude Code CLI accounts in OpenCode 2, with session resumption, OpenCode approvals, and quota tracking.",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "claude",
-      "claude-code",
-      "multiuser"
-    ],
-    "publisher": "walkmanxy",
-    "downloads": 5218,
-    "date": "2026-12-29T03:28:14.141Z",
-    "repository": "git+https://github.com/WALKMANxy/claude_OCP_multiuser.git",
-    "npm": "https://www.npmjs.com/package/claude-opencode-multiuser"
-  },
-  {
-    "name": "@opencode-ai/theme",
-    "version": "0.0.0",
-    "description": "OpenCode theme definitions",
-    "keywords": [],
-    "publisher": "thdxr",
-    "downloads": 12166,
-    "date": "2026-07-28T21:30:57.654Z",
-    "repository": "https://www.npmjs.com/package/@opencode-ai/theme",
-    "npm": "https://www.npmjs.com/package/@opencode-ai/theme"
-  },
-  {
-    "name": "opencode-pi",
-    "version": "1.6.0",
-    "description": "Bridge OpenCode CLI free models into Pi without OpenCode login",
-    "keywords": [
-      "pi-package",
-      "pi",
-      "opencode",
-      "free-models",
-      "custom-provider"
-    ],
-    "publisher": "luong.nguyen",
-    "downloads": 1596,
-    "date": "2026-12-08T13:15:38.939Z",
-    "repository": "git+https://github.com/luongnv89/pi-extensions.git",
-    "npm": "https://www.npmjs.com/package/opencode-pi"
-  },
-  {
-    "name": "opencode-cmd-provider",
-    "version": "2.5.1",
-    "description": "Command Code provider + plugin for opencode",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "commandcode",
-      "provider",
-      "ai-sdk"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 3869,
-    "date": "2026-12-15T19:25:50.923Z",
-    "repository": "git+https://github.com/rashidrazak/opencode-cmd-provider.git",
-    "npm": "https://www.npmjs.com/package/opencode-cmd-provider"
-  },
-  {
-    "name": "@raindrop-ai/opencode-plugin",
-    "version": "0.3.5",
-    "description": "Raindrop observability plugin for OpenCode — automatic session/event/span tracing",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 14587,
-    "date": "2026-12-03T11:31:07.512Z",
-    "repository": "git+https://github.com/raindrop-ai/raindrop-js.git",
-    "npm": "https://www.npmjs.com/package/@raindrop-ai/opencode-plugin"
-  },
-  {
-    "name": "@mohak34/opencode-notifier",
-    "version": "1.4.0",
-    "description": "OpenCode plugin that sends system notifications and plays sounds when permission is needed, generation completes, or errors occur",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "notifications",
-      "sound",
-      "alerts"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 28696,
-    "date": "2026-12-13T17:04:28.703Z",
-    "repository": "git+https://github.com/mohak34/opencode-notifier.git",
-    "npm": "https://www.npmjs.com/package/@mohak34/opencode-notifier"
-  },
-  {
-    "name": "@aexol/opencode-wizard",
-    "version": "0.6.15",
-    "description": "OpenCode plugin for opencode-wizard published skills",
-    "keywords": [
-      "opencode",
-      "plugin",
-      "skills"
-    ],
-    "publisher": "kamil-aexol",
-    "downloads": 966,
-    "date": "2026-06-25T06:09:29.921Z",
-    "repository": "git+https://gitlab.com/aexol/open-source/opencode-wizard.git",
-    "npm": "https://www.npmjs.com/package/@aexol/opencode-wizard"
-  },
-  {
-    "name": "@aryaminus/controlkeel-opencode",
-    "version": "0.4.42",
-    "description": "ControlKeel OpenCode adapter bundle",
-    "keywords": [
-      "controlkeel",
-      "opencode",
-      "plugin",
-      "governance",
-      "mcp"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 2761,
-    "date": "2026-11-24T03:58:10.635Z",
-    "repository": "git+https://github.com/aryaminus/controlkeel.git",
-    "npm": "https://www.npmjs.com/package/@aryaminus/controlkeel-opencode"
-  },
-  {
-    "name": "@max10240/opencode-plugin-recomended-opencode-config",
-    "version": "1.0.74",
-    "description": "Merge recommended OpenCode rules and disable OpenAI response storage",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 8923,
-    "date": "2026-12-29T09:31:07.507Z",
-    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
-    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-recomended-opencode-config"
-  },
-  {
-    "name": "@cotal-ai/connector-opencode",
-    "version": "0.249.0",
-    "description": "Cotal connector for OpenCode: a native in-process plugin that joins a session to the mesh.",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 40733,
-    "date": "2026-12-29T14:32:39.373Z",
-    "repository": "https://github.com/Cotal-AI/Cotal.git",
-    "npm": "https://www.npmjs.com/package/@cotal-ai/connector-opencode"
-  },
-  {
-    "name": "opencode-statboard",
-    "version": "2.10.48",
-    "description": "Real-time dashboard for opencode token usage and cost statistics",
-    "keywords": [
-      "opencode",
-      "dashboard",
-      "tokens",
-      "usage",
-      "statistics",
-      "tui"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 6626,
-    "date": "2026-12-06T11:12:54.188Z",
-    "repository": "git+https://github.com/thumb2086/opencode-usage-dashboard.git",
-    "npm": "https://www.npmjs.com/package/opencode-statboard"
-  },
-  {
-    "name": "@max10240/opencode-plugin-send-message-across-sessions",
-    "version": "1.0.74",
-    "description": "Send user-style messages between OpenCode sessions",
-    "keywords": [
-      "opencode",
-      "opencode-plugin"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 8547,
-    "date": "2026-12-29T09:32:38.398Z",
-    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
-    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-send-message-across-sessions"
-  },
-  {
     "name": "@cmach_socket/opencode-qq-bot",
     "version": "2.8.0",
     "description": "OpenCode V2 plugin bridging a QQ group chat (NapCat via NapLink) to an OpenCode session.",
@@ -2402,15 +2472,36 @@
     "npm": "https://www.npmjs.com/package/@freestyle-sh/with-opencode"
   },
   {
-    "name": "@opencode/cli-darwin-x64-baseline",
-    "version": "2.7.0",
-    "description": "OpenCode package bootstrap — not a functional release",
-    "keywords": [],
+    "name": "@max10240/opencode-plugin-send-message-across-sessions",
+    "version": "1.0.74",
+    "description": "Send user-style messages between OpenCode sessions",
+    "keywords": [
+      "opencode",
+      "opencode-plugin"
+    ],
     "publisher": "GitHub Actions",
-    "downloads": 71240,
-    "date": "2026-12-29T07:54:50.634Z",
-    "repository": "git+https://github.com/anomalyco/opencode.git",
-    "npm": "https://www.npmjs.com/package/@opencode/cli-darwin-x64-baseline"
+    "downloads": 8547,
+    "date": "2026-12-29T09:32:38.398Z",
+    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
+    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-send-message-across-sessions"
+  },
+  {
+    "name": "@finogeeks2026/finshield-opencode",
+    "version": "0.12.10",
+    "description": "FinShield protection for the native OpenCode desktop backend",
+    "keywords": [
+      "opencode-plugin",
+      "opencode",
+      "finshield",
+      "windows",
+      "appcontainer",
+      "security"
+    ],
+    "publisher": "finclipwzh",
+    "downloads": 5728,
+    "date": "2026-12-24T01:56:57.855Z",
+    "repository": "git+https://github.com/finogeeks/finsafe.git",
+    "npm": "https://www.npmjs.com/package/@finogeeks2026/finshield-opencode"
   },
   {
     "name": "opencode-scheduler",
@@ -2433,24 +2524,6 @@
     "npm": "https://www.npmjs.com/package/opencode-scheduler"
   },
   {
-    "name": "@finogeeks2026/finshield-opencode",
-    "version": "0.12.10",
-    "description": "FinShield protection for the native OpenCode desktop backend",
-    "keywords": [
-      "opencode-plugin",
-      "opencode",
-      "finshield",
-      "windows",
-      "appcontainer",
-      "security"
-    ],
-    "publisher": "finclipwzh",
-    "downloads": 5728,
-    "date": "2026-12-24T01:56:57.855Z",
-    "repository": "git+https://github.com/finogeeks/finsafe.git",
-    "npm": "https://www.npmjs.com/package/@finogeeks2026/finshield-opencode"
-  },
-  {
     "name": "@openviking/opencode-plugin",
     "version": "2026.12.29",
     "description": "Unified OpenCode plugin for OpenViking context: repository retrieval, recall and session capture",
@@ -2468,6 +2541,148 @@
     "date": "2026-12-29T08:55:54.754Z",
     "repository": "git+https://github.com/volcengine/OpenViking.git",
     "npm": "https://www.npmjs.com/package/@openviking/opencode-plugin"
+  },
+  {
+    "name": "@max10240/opencode-plugin-prompt-search",
+    "version": "1.0.74",
+    "description": "Fast reverse-search for prompts across OpenCode sessions",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "prompt-search"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 8647,
+    "date": "2026-12-29T09:30:58.458Z",
+    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
+    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-prompt-search"
+  },
+  {
+    "name": "oh-my-opencode-windows-x64",
+    "version": "5.1.203",
+    "description": "Platform-specific binary for oh-my-opencode (windows-x64)",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 84963,
+    "date": "2026-12-29T11:43:05.923Z",
+    "repository": "git+https://github.com/code-yeongyu/oh-my-openagent.git",
+    "npm": "https://www.npmjs.com/package/oh-my-opencode-windows-x64"
+  },
+  {
+    "name": "opencode-plugin-litellm",
+    "version": "2.4.0",
+    "description": "OpenCode 2 CLI and Desktop plugin for LiteLLM proxy support with auto-detection and dynamic model discovery",
+    "keywords": [
+      "opencode",
+      "litellm",
+      "lite-llm",
+      "plugin",
+      "llm-proxy",
+      "openai-compatible"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 21249,
+    "date": "2026-12-25T10:00:57.456Z",
+    "repository": "git+https://github.com/yuseferi/opencode-litellm.git",
+    "npm": "https://www.npmjs.com/package/opencode-plugin-litellm"
+  },
+  {
+    "name": "opencode-next",
+    "version": "2.0.0",
+    "description": "OpenCode-Next v2: Dedicated OpenCode Go subscription provider & usage dashboard for DeepSeek Harness (DSH)",
+    "keywords": [
+      "dsh",
+      "dsh-plugin",
+      "opencode",
+      "opencode-go",
+      "llm-provider",
+      "usage-dashboard"
+    ],
+    "publisher": "kizaki9777",
+    "downloads": 2423,
+    "date": "2026-12-25T12:57:42.285Z",
+    "repository": "git+https://github.com/kizaki-R/OpenCode-Next-for-DSH.git",
+    "npm": "https://www.npmjs.com/package/opencode-next"
+  },
+  {
+    "name": "opencode-conductor",
+    "version": "1.0.6",
+    "description": "OpenCode plugin for Context-Driven Development workflow",
+    "keywords": [
+      "opencode",
+      "plugin",
+      "conductor",
+      "context-driven",
+      "development",
+      "workflow"
+    ],
+    "publisher": "codingincarhartts",
+    "downloads": 3434,
+    "date": "2025-12-19T14:14:13.136Z",
+    "repository": "git+https://github.com/NocturnLabs/opencode-conductor.git",
+    "npm": "https://www.npmjs.com/package/opencode-conductor"
+  },
+  {
+    "name": "@deathbeam/pi-opencode",
+    "version": "0.0.11",
+    "description": "OpenCode models through the built-in opencode provider for Pi",
+    "keywords": [],
+    "publisher": "deathbeam",
+    "downloads": 1955,
+    "date": "2026-12-13T17:02:58.318Z",
+    "repository": "git+https://github.com/deathbeam/pi-packages.git",
+    "npm": "https://www.npmjs.com/package/@deathbeam/pi-opencode"
+  },
+  {
+    "name": "opencode-auto-resume",
+    "version": "1.2.18",
+    "description": "OpenCode plugin that automatically resumes stalled LLM sessions when thinking/streaming freezes mid-generation.",
+    "keywords": [
+      "opencode",
+      "plugin",
+      "auto-resume",
+      "stall-detection",
+      "llm"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 14210,
+    "date": "2026-12-24T11:06:21.540Z",
+    "repository": "git+https://github.com/Mte90/opencode-auto-resume.git",
+    "npm": "https://www.npmjs.com/package/opencode-auto-resume"
+  },
+  {
+    "name": "dsh-opencode-client",
+    "version": "2.3.2",
+    "description": "DeepSeek Harness plugin that acts as an OpenCode client: list, read and continue remote OpenCode sessions, delegate work to them, and use OpenCode as a native subagent. · DSH 的 OpenCode 客户端：跨 server 看板、远端会话读取与委派，并把 OpenCode 注册为 dsh 原生子代理。",
+    "keywords": [
+      "dsh",
+      "dsh-plugin",
+      "deepseek-harness",
+      "opencode",
+      "subagent"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 4495,
+    "date": "2026-12-02T12:19:36.308Z",
+    "repository": "git+https://github.com/yhuan416/dsh-opencode-client.git",
+    "npm": "https://www.npmjs.com/package/dsh-opencode-client"
+  },
+  {
+    "name": "opencode-forge",
+    "version": "1.3.2",
+    "description": "OpenCode Forge - autonomous dev loops, plan storage, and sandboxing for OpenCode",
+    "keywords": [
+      "opencode",
+      "iterative-loops",
+      "ai-agent",
+      "plugin",
+      "forge"
+    ],
+    "publisher": "chriswritescode",
+    "downloads": 1650,
+    "date": "2026-11-16T13:52:21.135Z",
+    "repository": "git+https://github.com/chriswritescode-dev/opencode-forge.git",
+    "npm": "https://www.npmjs.com/package/opencode-forge"
   },
   {
     "name": "opencode-cn",
@@ -2491,116 +2706,6 @@
     "npm": "https://www.npmjs.com/package/opencode-cn"
   },
   {
-    "name": "opencode-next",
-    "version": "2.0.0",
-    "description": "OpenCode-Next v2: Dedicated OpenCode Go subscription provider & usage dashboard for DeepSeek Harness (DSH)",
-    "keywords": [
-      "dsh",
-      "dsh-plugin",
-      "opencode",
-      "opencode-go",
-      "llm-provider",
-      "usage-dashboard"
-    ],
-    "publisher": "kizaki9777",
-    "downloads": 2423,
-    "date": "2026-12-25T12:57:42.285Z",
-    "repository": "git+https://github.com/kizaki-R/OpenCode-Next-for-DSH.git",
-    "npm": "https://www.npmjs.com/package/opencode-next"
-  },
-  {
-    "name": "opencode-plugin-litellm",
-    "version": "2.4.0",
-    "description": "OpenCode 2 CLI and Desktop plugin for LiteLLM proxy support with auto-detection and dynamic model discovery",
-    "keywords": [
-      "opencode",
-      "litellm",
-      "lite-llm",
-      "plugin",
-      "llm-proxy",
-      "openai-compatible"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 21249,
-    "date": "2026-12-25T10:00:57.456Z",
-    "repository": "git+https://github.com/yuseferi/opencode-litellm.git",
-    "npm": "https://www.npmjs.com/package/opencode-plugin-litellm"
-  },
-  {
-    "name": "opencode-conductor",
-    "version": "1.0.6",
-    "description": "OpenCode plugin for Context-Driven Development workflow",
-    "keywords": [
-      "opencode",
-      "plugin",
-      "conductor",
-      "context-driven",
-      "development",
-      "workflow"
-    ],
-    "publisher": "codingincarhartts",
-    "downloads": 3434,
-    "date": "2025-12-19T14:14:13.136Z",
-    "repository": "git+https://github.com/NocturnLabs/opencode-conductor.git",
-    "npm": "https://www.npmjs.com/package/opencode-conductor"
-  },
-  {
-    "name": "@kompassdev/opencode",
-    "version": "0.17.4",
-    "description": "OpenCode plugin for navigating repos with fewer wrong turns",
-    "keywords": [
-      "opencode",
-      "coding-agent",
-      "ai-agent",
-      "developer-tools",
-      "workflow",
-      "code-review",
-      "pull-request",
-      "ticketing",
-      "automation",
-      "kompass"
-    ],
-    "publisher": "dbpolito",
-    "downloads": 5369,
-    "date": "2026-08-04T19:50:29.010Z",
-    "repository": "git+https://github.com/kompassdev/kompass.git",
-    "npm": "https://www.npmjs.com/package/@kompassdev/opencode"
-  },
-  {
-    "name": "opencode-auto-resume",
-    "version": "1.2.18",
-    "description": "OpenCode plugin that automatically resumes stalled LLM sessions when thinking/streaming freezes mid-generation.",
-    "keywords": [
-      "opencode",
-      "plugin",
-      "auto-resume",
-      "stall-detection",
-      "llm"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 14210,
-    "date": "2026-12-24T11:06:21.540Z",
-    "repository": "git+https://github.com/Mte90/opencode-auto-resume.git",
-    "npm": "https://www.npmjs.com/package/opencode-auto-resume"
-  },
-  {
-    "name": "opencode-forge",
-    "version": "1.3.2",
-    "description": "OpenCode Forge - autonomous dev loops, plan storage, and sandboxing for OpenCode",
-    "keywords": [
-      "opencode",
-      "iterative-loops",
-      "ai-agent",
-      "plugin",
-      "forge"
-    ],
-    "publisher": "chriswritescode",
-    "downloads": 1650,
-    "date": "2026-11-16T13:52:21.135Z",
-    "repository": "git+https://github.com/chriswritescode-dev/opencode-forge.git",
-    "npm": "https://www.npmjs.com/package/opencode-forge"
-  },
-  {
     "name": "@sjawhar/opencode-legion-envoy",
     "version": "12.7.1",
     "description": "OpenCode plugin for Legion's Envoy subsystem.",
@@ -2612,23 +2717,44 @@
     "npm": "https://www.npmjs.com/package/@sjawhar/opencode-legion-envoy"
   },
   {
-    "name": "opencode-grokbuild-provider",
-    "version": "0.17.0",
-    "description": "Use Grok Build subscription models in OpenCode 2",
+    "name": "opencode-pty",
+    "version": "0.4.0",
+    "description": "OpenCode plugin for interactive PTY management - run background processes, send input, read output with regex filtering",
     "keywords": [
       "opencode",
       "opencode-plugin",
-      "grokbuild",
-      "grok-build",
-      "ai-sdk",
-      "provider",
+      "pty",
+      "pseudo-terminal",
+      "terminal",
+      "background-process",
+      "interactive",
+      "cli",
+      "shell",
+      "dev-server",
+      "bun"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 9257,
+    "date": "2026-09-18T11:18:30.588Z",
+    "repository": "git+https://github.com/shekohex/opencode-pty.git",
+    "npm": "https://www.npmjs.com/package/opencode-pty"
+  },
+  {
+    "name": "opencode-claude-auth",
+    "version": "3.0.1",
+    "description": "OpenCode 2 plugin that uses your Claude Code credentials — no separate login needed.",
+    "keywords": [
+      "anthropic",
+      "auth",
+      "claude",
+      "opencode",
       "plugin"
     ],
-    "publisher": "doomsday616",
-    "downloads": 4898,
-    "date": "2026-12-29T11:21:39.522Z",
-    "repository": "git+https://github.com/lazyalex616/grokbuild-opencode-provider.git",
-    "npm": "https://www.npmjs.com/package/opencode-grokbuild-provider"
+    "publisher": "himboslice",
+    "downloads": 8143,
+    "date": "2026-11-30T20:23:54.660Z",
+    "repository": "git+https://github.com/griffinmartin/opencode-claude-auth.git",
+    "npm": "https://www.npmjs.com/package/opencode-claude-auth"
   },
   {
     "name": "opencode-chatgpt-web-mcp",
@@ -2648,30 +2774,21 @@
     "npm": "https://www.npmjs.com/package/opencode-chatgpt-web-mcp"
   },
   {
-    "name": "@max10240/opencode-plugin-prompt-search",
-    "version": "1.0.74",
-    "description": "Fast reverse-search for prompts across OpenCode sessions",
+    "name": "@nemoobc/opencode-termux",
+    "version": "1.20.25",
+    "description": "opencode CLI native untuk Termux/Android tanpa proot — membundel binary opencode resmi (upstream opencode 2.3.2) + patch ELF biar jalan native",
     "keywords": [
       "opencode",
-      "opencode-plugin",
-      "prompt-search"
+      "termux",
+      "android",
+      "cli",
+      "ai"
     ],
-    "publisher": "GitHub Actions",
-    "downloads": 8647,
-    "date": "2026-12-29T09:30:58.458Z",
-    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
-    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-prompt-search"
-  },
-  {
-    "name": "@nebis/opencode",
-    "version": "0.6.3",
-    "description": "opencode adapter for nebis — emits a normalized record on session.idle.",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 4091,
-    "date": "2026-12-23T02:50:26.873Z",
-    "repository": "git+https://github.com/CurtisTong/nebis.git",
-    "npm": "https://www.npmjs.com/package/@nebis/opencode"
+    "publisher": "nemoobc",
+    "downloads": 2017,
+    "date": "2026-11-23T05:02:08.906Z",
+    "repository": "git+https://github.com/nemoobc/opencode-termux.git",
+    "npm": "https://www.npmjs.com/package/@nemoobc/opencode-termux"
   },
   {
     "name": "@slkiser/opencode-quota",
@@ -2695,46 +2812,37 @@
     "npm": "https://www.npmjs.com/package/@slkiser/opencode-quota"
   },
   {
-    "name": "@codemieai/codemie-opencode-linux-x64-baseline-musl",
-    "version": "0.0.47",
-    "description": "Platform-specific binary for @codemieai/codemie-opencode",
-    "keywords": [],
-    "publisher": "codemieai",
-    "downloads": 5482,
-    "date": "2026-03-03T09:06:51.112Z",
-    "repository": "git+https://github.com/codemie-ai/codemie-opencode.git",
-    "npm": "https://www.npmjs.com/package/@codemieai/codemie-opencode-linux-x64-baseline-musl"
-  },
-  {
-    "name": "@vasilvestre/opencode-harness",
-    "version": "0.4.3",
-    "description": "One OpenCode plugin that loads the fifteen vasilvestre OpenCode plugins, the agents, commands, session instructions and skills, with per-plugin options and a disable list.",
+    "name": "opencode-auto-approve",
+    "version": "0.8.5",
+    "description": "Sandbox and auto-approval plugin for OpenCode",
     "keywords": [
+      "ai",
       "opencode",
-      "opencode-plugin",
-      "harness"
+      "plugin",
+      "sandbox"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 4759,
-    "date": "2026-12-28T15:06:26.599Z",
-    "repository": "git+https://github.com/vasilvestre/not-oh-my-opencode.git",
-    "npm": "https://www.npmjs.com/package/@vasilvestre/opencode-harness"
+    "downloads": 3208,
+    "date": "2026-12-28T18:59:36.121Z",
+    "repository": "git+https://github.com/Robot-Inventor/opencode-auto-approve.git",
+    "npm": "https://www.npmjs.com/package/opencode-auto-approve"
   },
   {
-    "name": "opencode-opendock",
-    "version": "0.2.0",
-    "description": "The OpenDock plugin market inside OpenCode: browse, search, install, update and remove OpenCode plugins from the terminal, OpenCode Desktop's Settings or by asking the agent.",
+    "name": "@dibs.ai/opencode",
+    "version": "0.1.10",
+    "description": "opencode TUI plugin for dibs: task panel.",
     "keywords": [
       "opencode",
       "opencode-plugin",
-      "plugin-market",
-      "opendock"
+      "dibs",
+      "coding-agent",
+      "task-manager"
     ],
-    "publisher": "qunqin",
-    "downloads": 1951,
-    "date": "2026-12-22T03:46:41.643Z",
-    "repository": "git+https://github.com/qunqin24/opendock.git",
-    "npm": "https://www.npmjs.com/package/opencode-opendock"
+    "publisher": "arobida",
+    "downloads": 2568,
+    "date": "2026-12-23T23:12:49.831Z",
+    "repository": "git+https://github.com/arobida/dibs.git",
+    "npm": "https://www.npmjs.com/package/@dibs.ai/opencode"
   },
   {
     "name": "opencode-session-searcher",
@@ -2749,23 +2857,6 @@
     "date": "2026-11-25T22:12:41.209Z",
     "repository": "git+https://github.com/jflowers/opencode-session-search.git",
     "npm": "https://www.npmjs.com/package/opencode-session-searcher"
-  },
-  {
-    "name": "dsh-opencode-client",
-    "version": "2.3.2",
-    "description": "DeepSeek Harness plugin that acts as an OpenCode client: list, read and continue remote OpenCode sessions, delegate work to them, and use OpenCode as a native subagent. · DSH 的 OpenCode 客户端：跨 server 看板、远端会话读取与委派，并把 OpenCode 注册为 dsh 原生子代理。",
-    "keywords": [
-      "dsh",
-      "dsh-plugin",
-      "deepseek-harness",
-      "opencode",
-      "subagent"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 4495,
-    "date": "2026-12-02T12:19:36.308Z",
-    "repository": "git+https://github.com/yhuan416/dsh-opencode-client.git",
-    "npm": "https://www.npmjs.com/package/dsh-opencode-client"
   },
   {
     "name": "opencode-dashscope-imagegen",
@@ -2798,6 +2889,82 @@
     "npm": "https://www.npmjs.com/package/opencode-dashscope-imagegen"
   },
   {
+    "name": "opencode-opendock",
+    "version": "0.2.0",
+    "description": "The OpenDock plugin market inside OpenCode: browse, search, install, update and remove OpenCode plugins from the terminal, OpenCode Desktop's Settings or by asking the agent.",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "plugin-market",
+      "opendock"
+    ],
+    "publisher": "qunqin",
+    "downloads": 1951,
+    "date": "2026-12-22T03:46:41.643Z",
+    "repository": "git+https://github.com/qunqin24/opendock.git",
+    "npm": "https://www.npmjs.com/package/opencode-opendock"
+  },
+  {
+    "name": "oh-my-opencode-darwin-arm64",
+    "version": "5.1.203",
+    "description": "Platform-specific binary for oh-my-opencode (darwin-arm64)",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 67366,
+    "date": "2026-12-29T11:45:11.875Z",
+    "repository": "git+https://github.com/code-yeongyu/oh-my-openagent.git",
+    "npm": "https://www.npmjs.com/package/oh-my-opencode-darwin-arm64"
+  },
+  {
+    "name": "@defend-tech/opencode-optima",
+    "version": "0.1.295",
+    "description": "> ClickUp-first delivery automation for OpenCode teams.",
+    "keywords": [],
+    "publisher": "defend-tech",
+    "downloads": 6889,
+    "date": "2026-07-16T15:46:00.843Z",
+    "repository": "git+ssh://git@github.com/defend-tech/opencode-optima.git",
+    "npm": "https://www.npmjs.com/package/@defend-tech/opencode-optima"
+  },
+  {
+    "name": "@snoai/mem-opencode",
+    "version": "2.7.8",
+    "description": "Share Sno Station memory with OpenCode.",
+    "keywords": [],
+    "publisher": "larryhope",
+    "downloads": 2875,
+    "date": "2026-12-29T21:46:11.681Z",
+    "repository": "git+https://github.com/sno-ai/sno-station.git",
+    "npm": "https://www.npmjs.com/package/@snoai/mem-opencode"
+  },
+  {
+    "name": "shmem-opencode",
+    "version": "0.3.61",
+    "description": "shmem memory hooks for OpenCode",
+    "keywords": [
+      "shmem",
+      "opencode",
+      "memory",
+      "ai"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 6364,
+    "date": "2026-12-29T19:22:55.622Z",
+    "repository": "git+https://github.com/second-moment-ai/shmem.git",
+    "npm": "https://www.npmjs.com/package/shmem-opencode"
+  },
+  {
+    "name": "@codemieai/codemie-opencode-windows-x64",
+    "version": "0.0.47",
+    "description": "Platform-specific binary for @codemieai/codemie-opencode",
+    "keywords": [],
+    "publisher": "codemieai",
+    "downloads": 5126,
+    "date": "2026-03-03T09:06:51.517Z",
+    "repository": "git+https://github.com/codemie-ai/codemie-opencode.git",
+    "npm": "https://www.npmjs.com/package/@codemieai/codemie-opencode-windows-x64"
+  },
+  {
     "name": "opencode-greenbrain",
     "version": "0.1.26",
     "description": "GreenBrain provider, MCP tools, and energy/cost stats for OpenCode",
@@ -2815,138 +2982,18 @@
     "npm": "https://www.npmjs.com/package/opencode-greenbrain"
   },
   {
-    "name": "@grinev/opencode-telegram-bot",
-    "version": "0.32.1",
-    "description": "Telegram bot client for OpenCode to run and monitor coding tasks from chat.",
+    "name": "@langchain/langsmith-opencode",
+    "version": "0.2.0",
+    "description": "OpenCode plugin for tracing to LangSmith",
     "keywords": [
-      "opencode",
-      "telegram",
-      "telegram-bot",
-      "grammy",
-      "developer-tools",
-      "cli"
+      "langsmith",
+      "opencode"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 13037,
-    "date": "2026-12-27T19:32:54.438Z",
-    "repository": "git+https://github.com/grinev/opencode-telegram-bot.git",
-    "npm": "https://www.npmjs.com/package/@grinev/opencode-telegram-bot"
-  },
-  {
-    "name": "akm-opencode",
-    "version": "0.10.261217",
-    "description": "OpenCode plugin for AKM with discovery tools, feedback, memory, and automatic learning proposals from corrections and recurring workflows.",
-    "keywords": [
-      "opencode",
-      "opencode-ai",
-      "opencode-plugin",
-      "opencode-extensions",
-      "akm",
-      "ai-agent",
-      "developer-tools",
-      "plugin"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 8123,
-    "date": "2026-12-20T19:38:55.942Z",
-    "repository": "git+https://github.com/itlackey/akm-plugins.git",
-    "npm": "https://www.npmjs.com/package/akm-opencode"
-  },
-  {
-    "name": "opencode-snippets",
-    "version": "3.7.0",
-    "description": "Hashtag-based snippet expansion plugin for OpenCode - instant inline text shortcuts",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "plugin",
-      "snippets",
-      "templates",
-      "shortcuts",
-      "ai",
-      "coding-assistant"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 5414,
-    "date": "2026-12-24T15:50:59.285Z",
-    "repository": "git+https://github.com/JosXa/opencode-snippets.git",
-    "npm": "https://www.npmjs.com/package/opencode-snippets"
-  },
-  {
-    "name": "opencode-proxy",
-    "version": "2.0.5",
-    "description": "Per-provider proxy configuration for OpenCode - Route different AI providers through different proxies",
-    "keywords": [
-      "opencode",
-      "plugin",
-      "proxy",
-      "http-proxy",
-      "socks-proxy",
-      "ai",
-      "llm",
-      "provider"
-    ],
-    "publisher": "thirteen1996",
-    "downloads": 7387,
-    "date": "2026-01-30T11:21:43.259Z",
-    "repository": "git+https://github.com/yourusername/opencode-proxy.git",
-    "npm": "https://www.npmjs.com/package/opencode-proxy"
-  },
-  {
-    "name": "@nemoobc/opencode-termux",
-    "version": "1.20.25",
-    "description": "opencode CLI native untuk Termux/Android tanpa proot — membundel binary opencode resmi (upstream opencode 2.3.2) + patch ELF biar jalan native",
-    "keywords": [
-      "opencode",
-      "termux",
-      "android",
-      "cli",
-      "ai"
-    ],
-    "publisher": "nemoobc",
-    "downloads": 2017,
-    "date": "2026-11-23T05:02:08.906Z",
-    "repository": "git+https://github.com/nemoobc/opencode-termux.git",
-    "npm": "https://www.npmjs.com/package/@nemoobc/opencode-termux"
-  },
-  {
-    "name": "@magpie-community/opencode-minimax-auth",
-    "version": "0.2.27",
-    "description": "OpenCode provider plugins for MiniMax Code accounts: their credits and M Plan, China (minimax-code) and international (minimax-code-global), with MiniMax Code's own device sign-in",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "minimax",
-      "mcode",
-      "minimax-code"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 109023,
-    "date": "2026-12-22T23:02:21.237Z",
-    "repository": "git+https://github.com/magpie-community/plugins.git",
-    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-minimax-auth"
-  },
-  {
-    "name": "@codemieai/codemie-opencode-linux-x64",
-    "version": "0.0.47",
-    "description": "Platform-specific binary for @codemieai/codemie-opencode",
-    "keywords": [],
-    "publisher": "codemieai",
-    "downloads": 5453,
-    "date": "2026-03-03T09:06:51.481Z",
-    "repository": "git+https://github.com/codemie-ai/codemie-opencode.git",
-    "npm": "https://www.npmjs.com/package/@codemieai/codemie-opencode-linux-x64"
-  },
-  {
-    "name": "@defend-tech/opencode-optima",
-    "version": "0.1.295",
-    "description": "> ClickUp-first delivery automation for OpenCode teams.",
-    "keywords": [],
-    "publisher": "defend-tech",
-    "downloads": 6889,
-    "date": "2026-07-16T15:46:00.843Z",
-    "repository": "git+ssh://git@github.com/defend-tech/opencode-optima.git",
-    "npm": "https://www.npmjs.com/package/@defend-tech/opencode-optima"
+    "downloads": 3012,
+    "date": "2026-11-13T00:39:19.016Z",
+    "repository": "git+https://github.com/langchain-ai/langsmith-opencode.git",
+    "npm": "https://www.npmjs.com/package/@langchain/langsmith-opencode"
   },
   {
     "name": "opencode-dev-framework",
@@ -2975,51 +3022,65 @@
     "npm": "https://www.npmjs.com/package/opencode-dev-framework"
   },
   {
-    "name": "@langchain/langsmith-opencode",
-    "version": "0.2.0",
-    "description": "OpenCode plugin for tracing to LangSmith",
-    "keywords": [
-      "langsmith",
-      "opencode"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 3012,
-    "date": "2026-11-13T00:39:19.016Z",
-    "repository": "git+https://github.com/langchain-ai/langsmith-opencode.git",
-    "npm": "https://www.npmjs.com/package/@langchain/langsmith-opencode"
+    "name": "@codemieai/codemie-opencode-linux-x64",
+    "version": "0.0.47",
+    "description": "Platform-specific binary for @codemieai/codemie-opencode",
+    "keywords": [],
+    "publisher": "codemieai",
+    "downloads": 5453,
+    "date": "2026-03-03T09:06:51.481Z",
+    "repository": "git+https://github.com/codemie-ai/codemie-opencode.git",
+    "npm": "https://www.npmjs.com/package/@codemieai/codemie-opencode-linux-x64"
   },
   {
-    "name": "shmem-opencode",
-    "version": "0.3.59",
-    "description": "shmem memory hooks for OpenCode",
+    "name": "@softprobe/opencode-plugin",
+    "version": "0.4.0",
+    "description": "OpenCode plugin that sends session telemetry to Softprobe",
     "keywords": [
-      "shmem",
+      "softprobe",
       "opencode",
-      "memory",
-      "ai"
+      "plugin",
+      "observability",
+      "opentelemetry"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 5863,
-    "date": "2026-12-23T20:54:46.851Z",
-    "repository": "git+https://github.com/second-moment-ai/shmem.git",
-    "npm": "https://www.npmjs.com/package/shmem-opencode"
+    "downloads": 3128,
+    "date": "2026-12-27T21:05:23.900Z",
+    "repository": "git+https://github.com/softprobe/softprobe-js.git",
+    "npm": "https://www.npmjs.com/package/@softprobe/opencode-plugin"
   },
   {
-    "name": "@warp-dot-dev/opencode-warp",
-    "version": "0.2.0",
-    "description": "Warp terminal integration for OpenCode - native notifications and more",
+    "name": "oh-my-opencode",
+    "version": "5.1.203",
+    "description": "The Best AI Agent Harness - Batteries-Included OpenCode Plugin with Multi-Model Orchestration, Parallel Background Agents, and Crafted LSP/AST Tools",
     "keywords": [
       "opencode",
-      "opencode-plugin",
-      "warp",
-      "terminal",
-      "notifications"
+      "plugin",
+      "oracle",
+      "agents",
+      "ai",
+      "llm"
     ],
-    "publisher": "bholmeswarp",
-    "downloads": 5801,
-    "date": "2026-10-31T00:18:52.061Z",
-    "repository": "git+https://github.com/warpdotdev/opencode-warp.git",
-    "npm": "https://www.npmjs.com/package/@warp-dot-dev/opencode-warp"
+    "publisher": "GitHub Actions",
+    "downloads": 384205,
+    "date": "2026-12-29T11:54:45.633Z",
+    "repository": "git+https://github.com/code-yeongyu/oh-my-openagent.git",
+    "npm": "https://www.npmjs.com/package/oh-my-opencode"
+  },
+  {
+    "name": "@aexol/opencode-wizard",
+    "version": "0.6.15",
+    "description": "OpenCode plugin for opencode-wizard published skills",
+    "keywords": [
+      "opencode",
+      "plugin",
+      "skills"
+    ],
+    "publisher": "kamil-aexol",
+    "downloads": 966,
+    "date": "2026-06-25T06:09:29.921Z",
+    "repository": "git+https://gitlab.com/aexol/open-source/opencode-wizard.git",
+    "npm": "https://www.npmjs.com/package/@aexol/opencode-wizard"
   },
   {
     "name": "@eduardo191labs/opencode-actions",
@@ -3041,26 +3102,86 @@
     "npm": "https://www.npmjs.com/package/@eduardo191labs/opencode-actions"
   },
   {
+    "name": "opencode-claude-code-acpbridge",
+    "version": "0.20.2",
+    "description": "Use Claude Code inside OpenCode. An OpenCode plugin + model provider that bridges Claude Code over ACP (Agent Client Protocol): run it on your Claude subscription while OpenCode orchestrates the tools, permissions and TUI.",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "claude-code",
+      "claude",
+      "anthropic",
+      "acp",
+      "agent-client-protocol",
+      "ai-sdk",
+      "language-model",
+      "provider",
+      "opencode-v2",
+      "claude-subscription"
+    ],
+    "publisher": "aorizondo",
+    "downloads": 5025,
+    "date": "2026-12-29T15:12:58.166Z",
+    "repository": "git+https://github.com/aorizondo/opencode-claude-code-acpbridge.git",
+    "npm": "https://www.npmjs.com/package/opencode-claude-code-acpbridge"
+  },
+  {
     "name": "@dbx-tools/opencode-model-provider",
-    "version": "0.11.105",
+    "version": "0.11.107",
     "description": "Native OpenCode provider for Databricks workspace models",
     "keywords": [],
     "publisher": "reggie-db",
     "downloads": 7956,
-    "date": "2026-12-29T09:20:49.929Z",
+    "date": "2026-12-29T22:11:32.107Z",
     "repository": "git+https://github.com/reggie-db/dbx-tools.git",
     "npm": "https://www.npmjs.com/package/@dbx-tools/opencode-model-provider"
   },
   {
-    "name": "oh-my-opencode-windows-x64",
-    "version": "5.1.203",
-    "description": "Platform-specific binary for oh-my-opencode (windows-x64)",
+    "name": "@rc312/opencode-directorate",
+    "version": "0.7.0",
+    "description": "Evidence-gated code review for OpenCode",
     "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 84963,
-    "date": "2026-12-29T11:43:05.923Z",
-    "repository": "git+https://github.com/code-yeongyu/oh-my-openagent.git",
-    "npm": "https://www.npmjs.com/package/oh-my-opencode-windows-x64"
+    "publisher": "ryancallahan312",
+    "downloads": 2969,
+    "date": "2026-12-29T22:42:29.428Z",
+    "repository": "git+https://github.com/RyanCallahan312/directorate.git",
+    "npm": "https://www.npmjs.com/package/@rc312/opencode-directorate"
+  },
+  {
+    "name": "@warp-dot-dev/opencode-warp",
+    "version": "0.2.0",
+    "description": "Warp terminal integration for OpenCode - native notifications and more",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "warp",
+      "terminal",
+      "notifications"
+    ],
+    "publisher": "bholmeswarp",
+    "downloads": 5801,
+    "date": "2026-10-31T00:18:52.061Z",
+    "repository": "git+https://github.com/warpdotdev/opencode-warp.git",
+    "npm": "https://www.npmjs.com/package/@warp-dot-dev/opencode-warp"
+  },
+  {
+    "name": "opencode-dir",
+    "version": "1.5.0",
+    "description": "Directory operations for opencode sessions",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "cd",
+      "mv",
+      "add-dir",
+      "directory",
+      "monorepo"
+    ],
+    "publisher": "adilshaikh",
+    "downloads": 1716,
+    "date": "2026-12-27T10:30:57.715Z",
+    "repository": "git+https://github.com/adiled/opencode-dir.git",
+    "npm": "https://www.npmjs.com/package/opencode-dir"
   },
   {
     "name": "@mickaelroger78/opencode-manager",
@@ -3075,7 +3196,7 @@
   },
   {
     "name": "@chenlongapps/opencode-token-usage",
-    "version": "0.5.88",
+    "version": "0.5.89",
     "description": "OpenCode 2 plugin for session-tree token usage, context window monitoring, estimated costs, and performance metrics (TPS, TTFT, run time).",
     "keywords": [
       "opencode",
@@ -3091,38 +3212,9 @@
     ],
     "publisher": "GitHub Actions",
     "downloads": 24576,
-    "date": "2026-12-29T05:27:48.744Z",
+    "date": "2026-12-29T16:13:55.050Z",
     "repository": "git+https://github.com/chenlongapps/opencode-token-usage.git",
     "npm": "https://www.npmjs.com/package/@chenlongapps/opencode-token-usage"
-  },
-  {
-    "name": "@vibecontrols/vibe-plugin-ai-opencode",
-    "version": "2026.1228.1",
-    "description": "OpenCode AI agent provider for VibeControls Agent",
-    "keywords": [
-      "vibecontrols",
-      "vibe",
-      "vibe-plugin",
-      "opencode",
-      "ai",
-      "bun"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 2621,
-    "date": "2026-12-28T05:39:59.483Z",
-    "repository": "git+https://github.com/BurdenOff/vibe-plugin-ai-opencode.git",
-    "npm": "https://www.npmjs.com/package/@vibecontrols/vibe-plugin-ai-opencode"
-  },
-  {
-    "name": "@codemieai/codemie-opencode-linux-x64-baseline",
-    "version": "0.0.47",
-    "description": "Platform-specific binary for @codemieai/codemie-opencode",
-    "keywords": [],
-    "publisher": "codemieai",
-    "downloads": 5508,
-    "date": "2026-03-03T09:06:51.099Z",
-    "repository": "git+https://github.com/codemie-ai/codemie-opencode.git",
-    "npm": "https://www.npmjs.com/package/@codemieai/codemie-opencode-linux-x64-baseline"
   },
   {
     "name": "@max10240/opencode-plugin-image-gen",
@@ -3141,24 +3233,6 @@
     "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-image-gen"
   },
   {
-    "name": "oh-my-opencode",
-    "version": "5.1.203",
-    "description": "The Best AI Agent Harness - Batteries-Included OpenCode Plugin with Multi-Model Orchestration, Parallel Background Agents, and Crafted LSP/AST Tools",
-    "keywords": [
-      "opencode",
-      "plugin",
-      "oracle",
-      "agents",
-      "ai",
-      "llm"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 384205,
-    "date": "2026-12-29T11:54:45.633Z",
-    "repository": "git+https://github.com/code-yeongyu/oh-my-openagent.git",
-    "npm": "https://www.npmjs.com/package/oh-my-opencode"
-  },
-  {
     "name": "@jwitmann/vcc-brain-opencode-v2",
     "version": "2.14.0",
     "description": "VCC Brain adapter for OpenCode V2.",
@@ -3175,71 +3249,6 @@
     "npm": "https://www.npmjs.com/package/@jwitmann/vcc-brain-opencode-v2"
   },
   {
-    "name": "opencode-claude-code-acpbridge",
-    "version": "0.20.1",
-    "description": "Use Claude Code inside OpenCode. An OpenCode plugin + model provider that bridges Claude Code over ACP (Agent Client Protocol): run it on your Claude subscription while OpenCode orchestrates the tools, permissions and TUI.",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "claude-code",
-      "claude",
-      "anthropic",
-      "acp",
-      "agent-client-protocol",
-      "ai-sdk",
-      "language-model",
-      "provider",
-      "opencode-v2",
-      "claude-subscription"
-    ],
-    "publisher": "aorizondo",
-    "downloads": 5025,
-    "date": "2026-12-29T12:49:27.856Z",
-    "repository": "git+https://github.com/aorizondo/opencode-claude-code-acpbridge.git",
-    "npm": "https://www.npmjs.com/package/opencode-claude-code-acpbridge"
-  },
-  {
-    "name": "opencode-pty",
-    "version": "0.4.0",
-    "description": "OpenCode plugin for interactive PTY management - run background processes, send input, read output with regex filtering",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "pty",
-      "pseudo-terminal",
-      "terminal",
-      "background-process",
-      "interactive",
-      "cli",
-      "shell",
-      "dev-server",
-      "bun"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 9257,
-    "date": "2026-09-18T11:18:30.588Z",
-    "repository": "git+https://github.com/shekohex/opencode-pty.git",
-    "npm": "https://www.npmjs.com/package/opencode-pty"
-  },
-  {
-    "name": "opencode-devin",
-    "version": "3.0.1",
-    "description": "Devin (Cognition AI) provider plugin for OpenCode with browser and manual authentication",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "devin",
-      "cognition-ai",
-      "oauth",
-      "pkce"
-    ],
-    "publisher": "joshmiquel",
-    "downloads": 4392,
-    "date": "2026-12-15T17:30:12.956Z",
-    "repository": "git+https://github.com/JoShMiQueL/opencode-devin.git",
-    "npm": "https://www.npmjs.com/package/opencode-devin"
-  },
-  {
     "name": "@bash0816/opencode-termux",
     "version": "2.6.7",
     "description": "Termux wrapper for OpenCode CLI (upstream: @opencode/cli-linux-arm64)",
@@ -3249,23 +3258,6 @@
     "date": "2026-12-26T11:13:24.623Z",
     "repository": "git+https://github.com/bash0816/OpenCode-Termux.git",
     "npm": "https://www.npmjs.com/package/@bash0816/opencode-termux"
-  },
-  {
-    "name": "opencode-claude-auth",
-    "version": "3.0.1",
-    "description": "OpenCode 2 plugin that uses your Claude Code credentials — no separate login needed.",
-    "keywords": [
-      "anthropic",
-      "auth",
-      "claude",
-      "opencode",
-      "plugin"
-    ],
-    "publisher": "himboslice",
-    "downloads": 8143,
-    "date": "2026-11-30T20:23:54.660Z",
-    "repository": "git+https://github.com/griffinmartin/opencode-claude-auth.git",
-    "npm": "https://www.npmjs.com/package/opencode-claude-auth"
   },
   {
     "name": "opencode-rag-plugin",
@@ -3289,44 +3281,68 @@
     "npm": "https://www.npmjs.com/package/opencode-rag-plugin"
   },
   {
-    "name": "agy-opencode-multiuser",
-    "version": "0.4.6",
-    "description": "Run multiple isolated Google Antigravity accounts in OpenCode 2 via agy acp (native and WSL2 on Windows), with OpenCode approvals and quota tracking.",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "antigravity",
-      "acp",
-      "agent-client-protocol",
-      "mcp",
-      "codemode"
-    ],
-    "publisher": "walkmanxy",
-    "downloads": 3037,
-    "date": "2026-12-29T03:28:25.290Z",
-    "repository": "git+https://github.com/WALKMANxy/agy_OCP_multiuser.git",
-    "npm": "https://www.npmjs.com/package/agy-opencode-multiuser"
+    "name": "@codemieai/codemie-opencode-linux-x64-baseline",
+    "version": "0.0.47",
+    "description": "Platform-specific binary for @codemieai/codemie-opencode",
+    "keywords": [],
+    "publisher": "codemieai",
+    "downloads": 5508,
+    "date": "2026-03-03T09:06:51.099Z",
+    "repository": "git+https://github.com/codemie-ai/codemie-opencode.git",
+    "npm": "https://www.npmjs.com/package/@codemieai/codemie-opencode-linux-x64-baseline"
   },
   {
-    "name": "@max10240/opencode-plugin-retry",
-    "version": "1.0.74",
-    "description": "Interrupt the current OpenCode turn and send a configurable Continue prompt",
+    "name": "@dbx-tools/opencode-ai-decide",
+    "version": "0.11.107",
+    "description": "Native OpenCode AI Decide selectors for Databricks models",
+    "keywords": [],
+    "publisher": "reggie-db",
+    "downloads": 7831,
+    "date": "2026-12-29T22:11:37.885Z",
+    "repository": "git+https://github.com/reggie-db/dbx-tools.git",
+    "npm": "https://www.npmjs.com/package/@dbx-tools/opencode-ai-decide"
+  },
+  {
+    "name": "opencode-acp",
+    "version": "1.18.5",
+    "description": "Active Context Pruning — model-driven context management for OpenCode (hardened fork of DCP with 35 bug fixes)",
     "keywords": [
       "opencode",
       "opencode-plugin",
-      "retry",
-      "continue",
-      "interrupt"
+      "plugin",
+      "context",
+      "pruning",
+      "active-context",
+      "optimization",
+      "tokens",
+      "acp"
+    ],
+    "publisher": "ranxianglei",
+    "downloads": 10038,
+    "date": "2026-10-16T07:45:04.889Z",
+    "repository": "git+https://github.com/ranxianglei/opencode-acp.git",
+    "npm": "https://www.npmjs.com/package/opencode-acp"
+  },
+  {
+    "name": "annotaitr-opencode",
+    "version": "1.12.0",
+    "description": "OpenCode plugin for interactive markdown annotation",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "markdown",
+      "annotator",
+      "ai-agent"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 7563,
-    "date": "2026-12-29T09:32:32.162Z",
-    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
-    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-retry"
+    "downloads": 1803,
+    "date": "2026-12-14T12:38:17.029Z",
+    "repository": "git+https://github.com/konradmichalik/annotaitr.git",
+    "npm": "https://www.npmjs.com/package/annotaitr-opencode"
   },
   {
     "name": "@brainervirus/opencode-commandcode",
-    "version": "1.2.18",
+    "version": "1.2.19",
     "description": "Command Code API provider for opencode — use Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM, MiniMax, and Step models via Command Code",
     "keywords": [
       "ai",
@@ -3346,9 +3362,62 @@
     ],
     "publisher": "GitHub Actions",
     "downloads": 19630,
-    "date": "2026-12-29T12:03:40.257Z",
+    "date": "2026-12-29T18:06:29.773Z",
     "repository": "git+https://github.com/BrainerVirus/opencode-commandcode.git",
     "npm": "https://www.npmjs.com/package/@brainervirus/opencode-commandcode"
+  },
+  {
+    "name": "@max10240/opencode-plugin-retry",
+    "version": "1.0.74",
+    "description": "Interrupt the current OpenCode turn and send a configurable Continue prompt",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "retry",
+      "continue",
+      "interrupt"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 7563,
+    "date": "2026-12-29T09:32:32.162Z",
+    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
+    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-retry"
+  },
+  {
+    "name": "@max10240/opencode-plugin-non-blocking",
+    "version": "1.0.74",
+    "description": "Move long-running blocking OpenCode tools to the background",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "non-blocking",
+      "background",
+      "bash",
+      "subagent"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 8309,
+    "date": "2026-12-29T09:30:45.238Z",
+    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
+    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-non-blocking"
+  },
+  {
+    "name": "pantheon-opencode",
+    "version": "2.13.4",
+    "description": "Multi-agent orchestration for OpenCode — 8 canonical agents + on-demand ephemeral workers, TDD, Themis review gates.",
+    "keywords": [
+      "github",
+      "copilot",
+      "agents",
+      "skills",
+      "plugin",
+      "orchestration"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 11023,
+    "date": "2026-12-28T09:29:23.274Z",
+    "repository": "git+https://github.com/ils15/pantheon-opencode.git",
+    "npm": "https://www.npmjs.com/package/pantheon-opencode"
   },
   {
     "name": "opencode-codex-toolkit",
@@ -3368,53 +3437,6 @@
     "date": "2026-12-22T11:32:01.884Z",
     "repository": "git+https://github.com/lubshad/opencode-codex-toolkit.git",
     "npm": "https://www.npmjs.com/package/opencode-codex-toolkit"
-  },
-  {
-    "name": "cursor-oauth-opencode",
-    "version": "0.22.1",
-    "description": "OpenCode plugin that connects Cursor's API to OpenCode via OAuth, model discovery, and a local OpenAI-compatible proxy.",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "cursor",
-      "oauth",
-      "openai-compatible"
-    ],
-    "publisher": "jared.boynton",
-    "downloads": 1912,
-    "date": "2026-08-20T03:22:01.951Z",
-    "repository": "git+https://github.com/jaredboynton/cursor-oauth-opencode.git",
-    "npm": "https://www.npmjs.com/package/cursor-oauth-opencode"
-  },
-  {
-    "name": "opencode-dir",
-    "version": "1.5.0",
-    "description": "Directory operations for opencode sessions",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "cd",
-      "mv",
-      "add-dir",
-      "directory",
-      "monorepo"
-    ],
-    "publisher": "adilshaikh",
-    "downloads": 1716,
-    "date": "2026-12-27T10:30:57.715Z",
-    "repository": "git+https://github.com/adiled/opencode-dir.git",
-    "npm": "https://www.npmjs.com/package/opencode-dir"
-  },
-  {
-    "name": "@codemieai/codemie-opencode-windows-x64",
-    "version": "0.0.47",
-    "description": "Platform-specific binary for @codemieai/codemie-opencode",
-    "keywords": [],
-    "publisher": "codemieai",
-    "downloads": 5809,
-    "date": "2026-03-03T09:06:51.517Z",
-    "repository": "git+https://github.com/codemie-ai/codemie-opencode.git",
-    "npm": "https://www.npmjs.com/package/@codemieai/codemie-opencode-windows-x64"
   },
   {
     "name": "@magpie-community/opencode-zcode-auth",
@@ -3437,84 +3459,84 @@
     "npm": "https://www.npmjs.com/package/@magpie-community/opencode-zcode-auth"
   },
   {
-    "name": "opencode-auto-approve",
-    "version": "0.8.5",
-    "description": "Sandbox and auto-approval plugin for OpenCode",
-    "keywords": [
-      "ai",
-      "opencode",
-      "plugin",
-      "sandbox"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 3208,
-    "date": "2026-12-28T18:59:36.121Z",
-    "repository": "git+https://github.com/Robot-Inventor/opencode-auto-approve.git",
-    "npm": "https://www.npmjs.com/package/opencode-auto-approve"
-  },
-  {
-    "name": "opencode-lazy-mcp",
-    "version": "0.1.23",
-    "description": "OpenCode plugin that keeps MCP servers disconnected until a tool from them is requested",
+    "name": "@vasilvestre/opencode-harness",
+    "version": "0.4.3",
+    "description": "One OpenCode plugin that loads the fifteen vasilvestre OpenCode plugins, the agents, commands, session instructions and skills, with per-plugin options and a disable list.",
     "keywords": [
       "opencode",
       "opencode-plugin",
-      "mcp",
-      "lazy-loading"
-    ],
-    "publisher": "pablobp10",
-    "downloads": 5424,
-    "date": "2026-12-15T19:55:29.428Z",
-    "repository": "git+https://github.com/pablobp10/opencode-lazy-mcp.git",
-    "npm": "https://www.npmjs.com/package/opencode-lazy-mcp"
-  },
-  {
-    "name": "@max10240/opencode-plugin-non-blocking",
-    "version": "1.0.74",
-    "description": "Move long-running blocking OpenCode tools to the background",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "non-blocking",
-      "background",
-      "bash",
-      "subagent"
+      "harness"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 8309,
-    "date": "2026-12-29T09:30:45.238Z",
-    "repository": "git+https://github.com/Max10240/opencode-plugin-unicorn.git",
-    "npm": "https://www.npmjs.com/package/@max10240/opencode-plugin-non-blocking"
+    "downloads": 4759,
+    "date": "2026-12-28T15:06:26.599Z",
+    "repository": "git+https://github.com/vasilvestre/not-oh-my-opencode.git",
+    "npm": "https://www.npmjs.com/package/@vasilvestre/opencode-harness"
   },
   {
-    "name": "opencode-lazers",
-    "version": "0.4.5",
-    "description": "Architect-led task orchestration and live agent panels for OpenCode.",
+    "name": "@nebis/opencode",
+    "version": "0.6.3",
+    "description": "opencode adapter for nebis — emits a normalized record on session.idle.",
     "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 2849,
-    "date": "2026-12-23T05:10:13.998Z",
-    "repository": "git+https://github.com/thejustinwalsh/opencode-lazers.git",
-    "npm": "https://www.npmjs.com/package/opencode-lazers"
+    "downloads": 4091,
+    "date": "2026-12-23T02:50:26.873Z",
+    "repository": "git+https://github.com/CurtisTong/nebis.git",
+    "npm": "https://www.npmjs.com/package/@nebis/opencode"
   },
   {
-    "name": "opencode-q",
-    "version": "1.1.4",
-    "description": "Prompt queue plugin for OpenCode",
+    "name": "@dangerboi/kata-opencode",
+    "version": "3.5.0",
+    "description": "Kata-backed plans and evidence-checked completion for OpenCode",
     "keywords": [
       "opencode",
       "opencode-plugin",
-      "prompt-queue",
-      "ai",
-      "agent",
-      "task-queue",
-      "open-source"
+      "kata"
     ],
-    "publisher": "bae3am",
-    "downloads": 1008,
-    "date": "2026-06-02T06:15:13.758Z",
-    "repository": "git+https://github.com/dev3am/opencode-q.git",
-    "npm": "https://www.npmjs.com/package/opencode-q"
+    "publisher": "GitHub Actions",
+    "downloads": 4303,
+    "date": "2026-12-27T15:44:31.306Z",
+    "repository": "git+https://github.com/Dangerboi/kata-plugin.git",
+    "npm": "https://www.npmjs.com/package/@dangerboi/kata-opencode"
+  },
+  {
+    "name": "@chipschat/opencode",
+    "version": "1.0.38",
+    "description": "OpenCode as a Chips harness, on its V2 server (opencode serve): each OpenCode agent a Chips agent, each room an OpenCode session.",
+    "keywords": [],
+    "publisher": "GitHub Actions",
+    "downloads": 1148,
+    "date": "2026-11-26T06:54:06.395Z",
+    "repository": "git+https://github.com/arjungupta99/chips-opencode.git",
+    "npm": "https://www.npmjs.com/package/@chipschat/opencode"
+  },
+  {
+    "name": "@magpie-community/opencode-minimax-auth",
+    "version": "0.2.27",
+    "description": "OpenCode provider plugins for MiniMax Code accounts: their credits and M Plan, China (minimax-code) and international (minimax-code-global), with MiniMax Code's own device sign-in",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "minimax",
+      "mcode",
+      "minimax-code"
+    ],
+    "publisher": "GitHub Actions",
+    "downloads": 109023,
+    "date": "2026-12-22T23:02:21.237Z",
+    "repository": "git+https://github.com/magpie-community/plugins.git",
+    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-minimax-auth"
+  },
+  {
+    "name": "@codemieai/codemie-opencode-linux-x64-baseline-musl",
+    "version": "0.0.47",
+    "description": "Platform-specific binary for @codemieai/codemie-opencode",
+    "keywords": [],
+    "publisher": "codemieai",
+    "downloads": 5482,
+    "date": "2026-03-03T09:06:51.112Z",
+    "repository": "git+https://github.com/codemie-ai/codemie-opencode.git",
+    "npm": "https://www.npmjs.com/package/@codemieai/codemie-opencode-linux-x64-baseline-musl"
   },
   {
     "name": "opencode-websearch",
@@ -3537,32 +3559,24 @@
     "npm": "https://www.npmjs.com/package/opencode-websearch"
   },
   {
-    "name": "@chipschat/opencode",
-    "version": "1.0.38",
-    "description": "OpenCode as a Chips harness, on its V2 server (opencode serve): each OpenCode agent a Chips agent, each room an OpenCode session.",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 1148,
-    "date": "2026-11-26T06:54:06.395Z",
-    "repository": "git+https://github.com/arjungupta99/chips-opencode.git",
-    "npm": "https://www.npmjs.com/package/@chipschat/opencode"
-  },
-  {
-    "name": "@dibs.ai/opencode",
-    "version": "0.1.10",
-    "description": "opencode TUI plugin for dibs: task panel.",
+    "name": "akm-opencode",
+    "version": "0.10.261217",
+    "description": "OpenCode plugin for AKM with discovery tools, feedback, memory, and automatic learning proposals from corrections and recurring workflows.",
     "keywords": [
       "opencode",
+      "opencode-ai",
       "opencode-plugin",
-      "dibs",
-      "coding-agent",
-      "task-manager"
+      "opencode-extensions",
+      "akm",
+      "ai-agent",
+      "developer-tools",
+      "plugin"
     ],
-    "publisher": "arobida",
-    "downloads": 2568,
-    "date": "2026-12-23T23:12:49.831Z",
-    "repository": "git+https://github.com/arobida/dibs.git",
-    "npm": "https://www.npmjs.com/package/@dibs.ai/opencode"
+    "publisher": "GitHub Actions",
+    "downloads": 8123,
+    "date": "2026-12-20T19:38:55.942Z",
+    "repository": "git+https://github.com/itlackey/akm-plugins.git",
+    "npm": "https://www.npmjs.com/package/akm-opencode"
   },
   {
     "name": "@wakeshift/opencode",
@@ -3582,72 +3596,6 @@
     "npm": "https://www.npmjs.com/package/@wakeshift/opencode"
   },
   {
-    "name": "dsh-opencode-native",
-    "version": "0.4.2",
-    "description": "Expose existing OpenCode sessions as native DeepSeek Harness sessions while OpenCode keeps ownership of turns, tools, permissions, models, context and compaction.",
-    "keywords": [
-      "dsh-plugin",
-      "deepseek-harness",
-      "dsh",
-      "opencode",
-      "native-session",
-      "acp"
-    ],
-    "publisher": "wait-to",
-    "downloads": 2348,
-    "date": "2026-12-28T15:30:42.015Z",
-    "repository": "git+https://github.com/wait-more/dsh-opencode-native.git",
-    "npm": "https://www.npmjs.com/package/dsh-opencode-native"
-  },
-  {
-    "name": "@justjoshn/opencode-pstack",
-    "version": "0.8.2",
-    "description": "Cursor pstack skills and agents for OpenCode V2",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 2623,
-    "date": "2026-12-08T02:51:26.461Z",
-    "repository": "git+https://github.com/just-joshn/opencode-pstack.git",
-    "npm": "https://www.npmjs.com/package/@justjoshn/opencode-pstack"
-  },
-  {
-    "name": "@dangerboi/kata-opencode",
-    "version": "3.5.0",
-    "description": "Kata-backed plans and evidence-checked completion for OpenCode",
-    "keywords": [
-      "opencode",
-      "opencode-plugin",
-      "kata"
-    ],
-    "publisher": "GitHub Actions",
-    "downloads": 4303,
-    "date": "2026-12-27T15:44:31.306Z",
-    "repository": "git+https://github.com/Dangerboi/kata-plugin.git",
-    "npm": "https://www.npmjs.com/package/@dangerboi/kata-opencode"
-  },
-  {
-    "name": "oh-my-opencode-darwin-arm64",
-    "version": "5.1.203",
-    "description": "Platform-specific binary for oh-my-opencode (darwin-arm64)",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 67366,
-    "date": "2026-12-29T11:45:11.875Z",
-    "repository": "git+https://github.com/code-yeongyu/oh-my-openagent.git",
-    "npm": "https://www.npmjs.com/package/oh-my-opencode-darwin-arm64"
-  },
-  {
-    "name": "@tbrandenburg/opencode-a2a-lite",
-    "version": "0.12.2",
-    "description": "OpenCode ACP to A2A gateway for trusted workspaces",
-    "keywords": [],
-    "publisher": "GitHub Actions",
-    "downloads": 4643,
-    "date": "2026-12-09T20:35:09.760Z",
-    "repository": "git+https://github.com/tbrandenburg/opencode-a2a-lite.git",
-    "npm": "https://www.npmjs.com/package/@tbrandenburg/opencode-a2a-lite"
-  },
-  {
     "name": "@opencode-ai/pty-linux-x64-musl",
     "version": "0.3.1",
     "description": "OpenCode persistent PTY service for linux-x64-musl",
@@ -3659,22 +3607,15 @@
     "npm": "https://www.npmjs.com/package/@opencode-ai/pty-linux-x64-musl"
   },
   {
-    "name": "pantheon-opencode",
-    "version": "2.13.4",
-    "description": "Multi-agent orchestration for OpenCode — 8 canonical agents + on-demand ephemeral workers, TDD, Themis review gates.",
-    "keywords": [
-      "github",
-      "copilot",
-      "agents",
-      "skills",
-      "plugin",
-      "orchestration"
-    ],
+    "name": "@tbrandenburg/opencode-a2a-lite",
+    "version": "0.12.2",
+    "description": "OpenCode ACP to A2A gateway for trusted workspaces",
+    "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 11023,
-    "date": "2026-12-28T09:29:23.274Z",
-    "repository": "git+https://github.com/ils15/pantheon-opencode.git",
-    "npm": "https://www.npmjs.com/package/pantheon-opencode"
+    "downloads": 4643,
+    "date": "2026-12-09T20:35:09.760Z",
+    "repository": "git+https://github.com/tbrandenburg/opencode-a2a-lite.git",
+    "npm": "https://www.npmjs.com/package/@tbrandenburg/opencode-a2a-lite"
   },
   {
     "name": "@omp-provider-capabilities/opencode-harness",
@@ -3696,65 +3637,38 @@
     "npm": "https://www.npmjs.com/package/@omp-provider-capabilities/opencode-harness"
   },
   {
-    "name": "@dbx-tools/opencode-ai-decide",
-    "version": "0.11.105",
-    "description": "Native OpenCode AI Decide selectors for Databricks models",
-    "keywords": [],
-    "publisher": "reggie-db",
-    "downloads": 7407,
-    "date": "2026-12-29T09:18:55.455Z",
-    "repository": "git+https://github.com/reggie-db/dbx-tools.git",
-    "npm": "https://www.npmjs.com/package/@dbx-tools/opencode-ai-decide"
-  },
-  {
-    "name": "@softprobe/opencode-plugin",
-    "version": "0.4.0",
-    "description": "OpenCode plugin that sends session telemetry to Softprobe",
+    "name": "@grainboxlimited/spammy",
+    "version": "0.756.0",
+    "description": "Answer Claude Code, Codex and OpenCode questions from a browser tab.",
     "keywords": [
-      "softprobe",
+      "claude-code",
+      "codex",
       "opencode",
-      "plugin",
-      "observability",
-      "opentelemetry"
+      "ask-user-question"
     ],
     "publisher": "GitHub Actions",
-    "downloads": 3128,
-    "date": "2026-12-27T21:05:23.900Z",
-    "repository": "git+https://github.com/softprobe/softprobe-js.git",
-    "npm": "https://www.npmjs.com/package/@softprobe/opencode-plugin"
+    "downloads": 123179,
+    "date": "2026-12-29T20:37:09.666Z",
+    "repository": "git+https://github.com/awojtas/spammy-agent.git",
+    "npm": "https://www.npmjs.com/package/@grainboxlimited/spammy"
   },
   {
-    "name": "opencode-goal-plugin",
-    "version": "0.11.5",
-    "description": "Durable, guarded goal workflows for OpenCode. Maintenance mode: OpenCode 2.2.1+ ships a built-in /goal; this plugin remains for evidence-gated completion, multi-goal sequences and run limits.",
+    "name": "opencode-snip",
+    "version": "3.0.3",
+    "description": "OpenCode plugin that prefixes shell commands with snip to reduce LLM token consumption",
     "keywords": [
       "opencode",
       "opencode-plugin",
-      "agent",
-      "goal"
+      "snip",
+      "llm",
+      "tokens",
+      "cli"
     ],
-    "publisher": "williamricchiuti",
-    "downloads": 5190,
-    "date": "2026-12-28T22:12:26.740Z",
-    "repository": "git+https://github.com/william-ricchiuti/OpenCode-goal-plugin.git",
-    "npm": "https://www.npmjs.com/package/opencode-goal-plugin"
-  },
-  {
-    "name": "opencode-telegram-bot",
-    "version": "1.1.2",
-    "description": "Telegram bot that forwards messages to an OpenCode agent",
-    "keywords": [
-      "opencode",
-      "telegram",
-      "bot",
-      "ai",
-      "agent"
-    ],
-    "publisher": "djannot",
-    "downloads": 3066,
-    "date": "2026-02-16T20:53:36.886Z",
-    "repository": "https://www.npmjs.com/package/opencode-telegram-bot",
-    "npm": "https://www.npmjs.com/package/opencode-telegram-bot"
+    "publisher": "GitHub Actions",
+    "downloads": 5358,
+    "date": "2026-12-29T15:29:33.561Z",
+    "repository": "git+https://github.com/VincentHardouin/opencode-snip.git",
+    "npm": "https://www.npmjs.com/package/opencode-snip"
   },
   {
     "name": "opencode-voice-dictation",
@@ -3781,42 +3695,37 @@
     "npm": "https://www.npmjs.com/package/opencode-voice-dictation"
   },
   {
-    "name": "@magpie-community/opencode-cline-auth",
-    "version": "0.1.21",
-    "description": "Cline (cline.bot) on your own account — usage billing, ClinePass and the free models — in OpenCode and magpie",
+    "name": "opencode-goal-plugin",
+    "version": "0.11.5",
+    "description": "Durable, guarded goal workflows for OpenCode. Maintenance mode: OpenCode 2.2.1+ ships a built-in /goal; this plugin remains for evidence-gated completion, multi-goal sequences and run limits.",
     "keywords": [
       "opencode",
       "opencode-plugin",
-      "magpie",
-      "cline",
-      "clinepass"
+      "agent",
+      "goal"
     ],
-    "publisher": "GitHub Actions",
-    "downloads": 20022,
-    "date": "2026-12-22T23:01:53.950Z",
-    "repository": "git+https://github.com/magpie-community/plugins.git",
-    "npm": "https://www.npmjs.com/package/@magpie-community/opencode-cline-auth"
+    "publisher": "williamricchiuti",
+    "downloads": 5190,
+    "date": "2026-12-28T22:12:26.740Z",
+    "repository": "git+https://github.com/william-ricchiuti/OpenCode-goal-plugin.git",
+    "npm": "https://www.npmjs.com/package/opencode-goal-plugin"
   },
   {
-    "name": "opencode-acp",
-    "version": "1.18.5",
-    "description": "Active Context Pruning — model-driven context management for OpenCode (hardened fork of DCP with 35 bug fixes)",
+    "name": "opencode-conductor-plugin",
+    "version": "1.32.0",
+    "description": "Conductor plugin for OpenCode",
     "keywords": [
       "opencode",
-      "opencode-plugin",
       "plugin",
-      "context",
-      "pruning",
-      "active-context",
-      "optimization",
-      "tokens",
-      "acp"
+      "conductor",
+      "agent",
+      "sisyphus"
     ],
-    "publisher": "ranxianglei",
-    "downloads": 8317,
-    "date": "2026-10-16T07:45:04.889Z",
-    "repository": "git+https://github.com/ranxianglei/opencode-acp.git",
-    "npm": "https://www.npmjs.com/package/opencode-acp"
+    "publisher": "derekbarrera",
+    "downloads": 1497,
+    "date": "2026-03-02T04:55:38.856Z",
+    "repository": "git+https://github.com/derekbar90/opencode-conductor.git",
+    "npm": "https://www.npmjs.com/package/opencode-conductor-plugin"
   },
   {
     "name": "opencode-go-bar",
@@ -3837,17 +3746,94 @@
     "npm": "https://www.npmjs.com/package/opencode-go-bar"
   },
   {
-    "name": "memcue-opencode",
-    "version": "0.41.8",
-    "description": "memcue long-term memory for OpenCode: native tools, repository pitfalls and opt-in subagent memory",
+    "name": "opencode-telegram-bot",
+    "version": "1.1.2",
+    "description": "Telegram bot that forwards messages to an OpenCode agent",
     "keywords": [
-      "opencode-plugin",
-      "memory"
+      "opencode",
+      "telegram",
+      "bot",
+      "ai",
+      "agent"
     ],
+    "publisher": "djannot",
+    "downloads": 3066,
+    "date": "2026-02-16T20:53:36.886Z",
+    "repository": "https://www.npmjs.com/package/opencode-telegram-bot",
+    "npm": "https://www.npmjs.com/package/opencode-telegram-bot"
+  },
+  {
+    "name": "@agentapprove/opencode",
+    "version": "0.1.28",
+    "description": "Agent Approve plugin for OpenCode - approve or deny AI agent tool calls from your iPhone and Apple Watch",
+    "keywords": [
+      "opencode",
+      "agentapprove",
+      "agent-approve",
+      "approval",
+      "governance",
+      "ai-safety",
+      "iphone",
+      "apple-watch",
+      "tool-approval"
+    ],
+    "publisher": "jbeno",
+    "downloads": 7357,
+    "date": "2026-11-13T22:04:55.062Z",
+    "repository": "https://www.npmjs.com/package/@agentapprove/opencode",
+    "npm": "https://www.npmjs.com/package/@agentapprove/opencode"
+  },
+  {
+    "name": "opencode-factorio",
+    "version": "0.5.0",
+    "description": "Use opencode from inside Factorio. opencode plugin (and optional standalone app) for the \"opencode HUD\" Factorio mod.",
+    "keywords": [
+      "opencode",
+      "opencode-plugin",
+      "factorio"
+    ],
+    "publisher": "cfryerdev",
+    "downloads": 1014,
+    "date": "2026-12-14T00:12:14.773Z",
+    "repository": "https://www.npmjs.com/package/opencode-factorio",
+    "npm": "https://www.npmjs.com/package/opencode-factorio"
+  },
+  {
+    "name": "@mnmal-ai/cortext-opencode",
+    "version": "2.18.0",
+    "description": "Cortext — the OpenCode skin: cold-start injection via experimental.chat.system.transform, bundling the @mnmal-ai/synoptic host into a committed dist artifact. Installed as an OpenCode plugin (\"plugin\": [\"@mnmal-ai/cortext-opencode\"]). Published to npm, no",
+    "keywords": [],
     "publisher": "GitHub Actions",
-    "downloads": 4023,
-    "date": "2026-12-10T00:47:03.171Z",
-    "repository": "git+https://github.com/juev/memcue.git",
-    "npm": "https://www.npmjs.com/package/memcue-opencode"
+    "downloads": 5234,
+    "date": "2026-12-21T15:35:13.522Z",
+    "repository": "git+https://github.com/mnmal-ai/synoptic.git",
+    "npm": "https://www.npmjs.com/package/@mnmal-ai/cortext-opencode"
+  },
+  {
+    "name": "opencode-lazy-loader",
+    "version": "1.0.4",
+    "description": "OpenCode plugin for lazy-loading skill-embedded MCP servers",
+    "keywords": [
+      "opencode",
+      "plugin",
+      "mcp",
+      "skill"
+    ],
+    "publisher": "keybrdist",
+    "downloads": 3498,
+    "date": "2026-08-02T05:53:16.069Z",
+    "repository": "git+https://github.com/keybrdist/opencode-lazy-loader.git",
+    "npm": "https://www.npmjs.com/package/opencode-lazy-loader"
+  },
+  {
+    "name": "@codemieai/codemie-opencode-windows-x64-baseline",
+    "version": "0.0.47",
+    "description": "Platform-specific binary for @codemieai/codemie-opencode",
+    "keywords": [],
+    "publisher": "codemieai",
+    "downloads": 5522,
+    "date": "2026-03-03T09:06:51.863Z",
+    "repository": "git+https://github.com/codemie-ai/codemie-opencode.git",
+    "npm": "https://www.npmjs.com/package/@codemieai/codemie-opencode-windows-x64-baseline"
   }
 ]
