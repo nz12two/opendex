@@ -3446,8 +3446,8 @@
     "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
     "context_length": 128000,
     "pricing": {
-      "prompt": "0.0000002",
-      "completion": "0.0000009"
+      "prompt": "0.0000001",
+      "completion": "0.00000045"
     },
     "architecture": {
       "modality": "text->text",
@@ -6316,9 +6316,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.000000225",
-      "input_cache_read": "0.0000000375"
+      "prompt": "0.00000006375",
+      "completion": "0.00000019125",
+      "input_cache_read": "0.000000031875"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -6414,9 +6414,9 @@
     "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000006",
-      "completion": "0.0000001",
-      "input_cache_read": "0.00000003"
+      "prompt": "0.00000008",
+      "completion": "0.000000133",
+      "input_cache_read": "0.00000004"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7585,6 +7585,7 @@
     "pricing": {
       "prompt": "0.000004",
       "completion": "0.00002",
+      "web_search": "0.0025",
       "input_cache_read": "0.0000002"
     },
     "architecture": {
@@ -7605,7 +7606,7 @@
     "top_provider": {
       "context_length": 1048576,
       "max_completion_tokens": 943718,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -7775,9 +7776,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000075",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015",
       "overrides": [
         {
           "utc_start": 1500,
@@ -8609,9 +8610,9 @@
     "description": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000008892",
-      "completion": "0.0000043",
-      "input_cache_read": "0.0000002099"
+      "prompt": "0.00000063",
+      "completion": "0.0000035",
+      "input_cache_read": "0.00000015"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -14246,9 +14247,8 @@
     "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000014",
-      "completion": "0.0000008",
-      "input_cache_read": "0.00000005"
+      "prompt": "0.00000009",
+      "completion": "0.00000055"
     },
     "architecture": {
       "modality": "text->text",
@@ -14263,7 +14263,7 @@
     },
     "top_provider": {
       "context_length": 262144,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 16384,
       "is_moderated": false
     }
   },
@@ -14412,8 +14412,8 @@
     "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006"
+      "prompt": "0.00000007",
+      "completion": "0.00000028"
     },
     "architecture": {
       "modality": "text->text",
@@ -14429,7 +14429,7 @@
     "top_provider": {
       "context_length": 262144,
       "max_completion_tokens": 235929,
-      "is_moderated": true
+      "is_moderated": false
     }
   },
   {
@@ -16436,8 +16436,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 1000000,
-      "max_completion_tokens": 64000,
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
