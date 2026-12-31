@@ -28,7 +28,7 @@
     "top_provider": {
       "context_length": 1000000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -1910,7 +1910,7 @@
     "top_provider": {
       "context_length": 1000000,
       "max_completion_tokens": 128000,
-      "is_moderated": false
+      "is_moderated": true
     },
     "reasoning": {
       "mandatory": true,
@@ -4071,9 +4071,9 @@
     "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000089908",
-      "completion": "0.00000179816",
-      "input_cache_read": "0.00000007448"
+      "prompt": "0.0000013",
+      "completion": "0.0000026",
+      "input_cache_read": "0.0000001"
     },
     "architecture": {
       "modality": "text->text",
@@ -4088,7 +4088,7 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 943718,
       "is_moderated": false
     },
     "reasoning": {
@@ -4144,9 +4144,9 @@
     "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000013",
-      "completion": "0.00000059",
-      "input_cache_read": "0.000000002"
+      "prompt": "0.00000005",
+      "completion": "0.00000024",
+      "input_cache_read": "0.000000024"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6451,8 +6451,9 @@
     "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000005",
-      "completion": "0.0000001"
+      "prompt": "0.00000004",
+      "completion": "0.00000005",
+      "input_cache_read": "0.00000002"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6468,7 +6469,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 117964,
       "is_moderated": false
     }
   },
@@ -6478,9 +6479,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000455",
-      "completion": "0.000000221",
-      "input_cache_read": "0.00000002275"
+      "prompt": "0.000000032878",
+      "completion": "0.000000120553",
+      "input_cache_read": "0.000000009225"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -6576,9 +6577,9 @@
     "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000087",
-      "completion": "0.000000146",
-      "input_cache_read": "0.000000044"
+      "prompt": "0.000000107",
+      "completion": "0.00000018",
+      "input_cache_read": "0.000000054"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7938,9 +7939,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000075",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015",
       "overrides": [
         {
           "utc_start": 1500,
@@ -11742,7 +11743,7 @@
     "top_provider": {
       "context_length": 1050000,
       "max_completion_tokens": 128000,
-      "is_moderated": true
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
@@ -13450,7 +13451,8 @@
     "context_length": 131072,
     "pricing": {
       "prompt": "0.0000000296",
-      "completion": "0.000000136"
+      "completion": "0.000000136",
+      "input_cache_read": "0.0000000148"
     },
     "architecture": {
       "modality": "text->text",
@@ -13557,7 +13559,8 @@
     "context_length": 131072,
     "pricing": {
       "prompt": "0.000000024",
-      "completion": "0.000000112"
+      "completion": "0.000000112",
+      "input_cache_read": "0.000000012"
     },
     "architecture": {
       "modality": "text->text",
@@ -15553,9 +15556,9 @@
     "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000016",
-      "completion": "0.000002",
-      "input_cache_read": "0.00000004"
+      "prompt": "0.00000012",
+      "completion": "0.0000015",
+      "input_cache_read": "0.00000003"
     },
     "architecture": {
       "modality": "text+image+video->text",
