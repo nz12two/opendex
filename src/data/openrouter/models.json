@@ -6579,9 +6579,9 @@
     "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.000000079",
-      "completion": "0.000000132",
-      "input_cache_read": "0.000000039"
+      "prompt": "0.000000059",
+      "completion": "0.000000098",
+      "input_cache_read": "0.000000029"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7915,9 +7915,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000015",
+      "prompt": "0.000000075",
+      "completion": "0.0000003",
+      "input_cache_read": "0.0000000075",
       "overrides": [
         {
           "utc_start": 1500,
@@ -8123,9 +8123,9 @@
     "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000084",
-      "completion": "0.00000024",
-      "input_cache_read": "0.00000001"
+      "prompt": "0.000000168",
+      "completion": "0.00000048",
+      "input_cache_read": "0.00000002"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -8161,9 +8161,9 @@
     "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000042",
-      "completion": "0.00000012",
-      "input_cache_read": "0.000000005"
+      "prompt": "0.000000084",
+      "completion": "0.00000024",
+      "input_cache_read": "0.00000001"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -8294,7 +8294,8 @@
     "context_length": 262144,
     "pricing": {
       "prompt": "0.0000015",
-      "completion": "0.0000075"
+      "completion": "0.0000075",
+      "input_cache_read": "0.00000015"
     },
     "architecture": {
       "modality": "text+image+file->text",
@@ -8330,7 +8331,8 @@
     "context_length": 262144,
     "pricing": {
       "prompt": "0.00000075",
-      "completion": "0.00000375"
+      "completion": "0.00000375",
+      "input_cache_read": "0.000000075"
     },
     "architecture": {
       "modality": "text+image+file->text",
@@ -16148,6 +16150,33 @@
     "reasoning": {
       "mandatory": false,
       "default_enabled": false
+    }
+  },
+  {
+    "id": "river/river-1-base",
+    "name": "River: River-1 Base",
+    "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+    "context_length": 1048576,
+    "pricing": {
+      "prompt": "0.0000005",
+      "completion": "0.0000025",
+      "input_cache_read": "0.00000005"
+    },
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other",
+      "instruct_type": "none"
+    },
+    "top_provider": {
+      "context_length": 1048576,
+      "max_completion_tokens": 131072,
+      "is_moderated": false
     }
   },
   {
