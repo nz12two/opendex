@@ -4146,9 +4146,9 @@
     "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.00000013",
-      "completion": "0.00000059",
-      "input_cache_read": "0.000000002"
+      "prompt": "0.00000005",
+      "completion": "0.00000024",
+      "input_cache_read": "0.000000024"
     },
     "architecture": {
       "modality": "text+image->text",
@@ -6481,9 +6481,9 @@
     "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.0000000455",
-      "completion": "0.000000221",
-      "input_cache_read": "0.00000002275"
+      "prompt": "0.000000032878",
+      "completion": "0.000000120553",
+      "input_cache_read": "0.000000009225"
     },
     "architecture": {
       "modality": "text+image+video->text",
@@ -7180,8 +7180,9 @@
     "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
     "context_length": 131072,
     "pricing": {
-      "prompt": "0.00000002",
-      "completion": "0.00000004"
+      "prompt": "0.00000005",
+      "completion": "0.00000008",
+      "input_cache_read": "0.000000025"
     },
     "architecture": {
       "modality": "text->text",
@@ -7196,7 +7197,7 @@
     },
     "top_provider": {
       "context_length": 131072,
-      "max_completion_tokens": 16384,
+      "max_completion_tokens": 117964,
       "is_moderated": false
     }
   },
@@ -7405,8 +7406,8 @@
     },
     "top_provider": {
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "is_moderated": true
+      "max_completion_tokens": 524288,
+      "is_moderated": false
     },
     "reasoning": {
       "mandatory": true,
@@ -7915,9 +7916,9 @@
     "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
     "context_length": 1048576,
     "pricing": {
-      "prompt": "0.000000075",
-      "completion": "0.0000003",
-      "input_cache_read": "0.0000000075",
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000015",
       "overrides": [
         {
           "utc_start": 1500,
@@ -8200,7 +8201,8 @@
     "context_length": 262144,
     "pricing": {
       "prompt": "0.0000005",
-      "completion": "0.0000015"
+      "completion": "0.0000015",
+      "input_cache_read": "0.00000005"
     },
     "architecture": {
       "modality": "text+image+file->text",
@@ -8218,7 +8220,7 @@
     "top_provider": {
       "context_length": 262144,
       "max_completion_tokens": 209715,
-      "is_moderated": true
+      "is_moderated": false
     }
   },
   {
@@ -14499,8 +14501,8 @@
     "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
     "context_length": 262144,
     "pricing": {
-      "prompt": "0.00000007",
-      "completion": "0.00000028"
+      "prompt": "0.00000015",
+      "completion": "0.0000006"
     },
     "architecture": {
       "modality": "text->text",
@@ -14516,7 +14518,7 @@
     "top_provider": {
       "context_length": 262144,
       "max_completion_tokens": 235929,
-      "is_moderated": false
+      "is_moderated": true
     }
   },
   {
@@ -18118,9 +18120,9 @@
     "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
     "context_length": 204800,
     "pricing": {
-      "prompt": "0.00000195",
-      "completion": "0.0000062",
-      "input_cache_read": "0.000000312"
+      "prompt": "0.00000119",
+      "completion": "0.00000374",
+      "input_cache_read": "0.0000006"
     },
     "architecture": {
       "modality": "text->text",
@@ -18134,8 +18136,8 @@
       "instruct_type": null
     },
     "top_provider": {
-      "context_length": 202752,
-      "max_completion_tokens": 65535,
+      "context_length": 204800,
+      "max_completion_tokens": 131072,
       "is_moderated": false
     },
     "reasoning": {
